@@ -26,7 +26,7 @@
       "constat": "Couverture I1 « Le projet d'abord. L'argent ensuite. » : sur le profil perso, le titre colle au bord gauche et se lit mal. LinkedIn affiche les images en mosaïque et recadre la couverture au centre, ce qui supprime la marge gauche. Deux titres se concurrencent (encart « 4 réponses » au-dessus du titre) et le sous-titre lavande sur fond bleu manque de contraste.",
       "recommandation": "Composer toute couverture et tout visuel Facebook en ZONE SÛRE : logo et textes dans le carré central (170 px libres en haut et en bas sur un 1200x1500), au moins 12 % de marge latérale, titre centré, UN seul titre dominant (compteur ou encart en dessous, plus petit), sous-titre blanc ou or. Contrôler l'aperçu recadré en carré avant la mise en file.",
       "preuve": "Capture envoyée par JM le 18/11/2026 ; source public/slides/W44/01-couverture-projet-dabord.png ; mémoire feedback_typographie_carrousel.md §8",
-      "statut": "applique",
+      "statut": "clos",
       "applique_dans": "mardi-2026-11-24",
       "occurrences": 1,
       "historique": [
@@ -44,8 +44,14 @@
           "le": "2026-11-23T09:11:18+11:00",
           "evenement": "applique",
           "detail": "mardi-2026-11-24 : Couverture 01 et 00-facebook recomposées en zone sûre : titre centré, un seul titre dominant, sous-titre blanc, aperçus carré et mosaïque contrôlés"
+        },
+        {
+          "le": "2026-11-29T09:32:14+11:00",
+          "evenement": "verifie_corrige",
+          "detail": "Couverture 24/11 (01-couverture-sept-questions.png) : titre centré dans la zone sûre, un seul titre dominant, sous-titre blanc, logo au centre."
         }
-      ]
+      ],
+      "clos_le": "2026-11-29T09:32:14+11:00"
     },
     {
       "id": "A-2026-11-18-02",
@@ -61,7 +67,7 @@
       "constat": "Gabarit V2 du jeudi (ex. v2-04-comptez-les-etapes.png, publié le 19/11, repris par Facebook le samedi) : recadré en carré par Facebook, le logo PerfEco en bas à droite disparaît entièrement et le titre touche le bas du carré.",
       "recommandation": "Dans gabarit-v2-performance.html, remonter le bloc titre et le logo dans le carré central (au moins 170 px au-dessus du bas sur un 1200x1500) ; vérifier avec automation-agent/apercu-recadrage.py avant la mise en file.",
       "preuve": "Aperçu carré calculé le 18/11/2026 sur https://www.perfeco.nc/slides/W42/v2-04-comptez-les-etapes.png",
-      "statut": "applique",
+      "statut": "clos",
       "applique_dans": "jeudi-2026-11-26",
       "occurrences": 1,
       "historique": [
@@ -74,8 +80,14 @@
           "le": "2026-11-23T08:46:17+11:00",
           "evenement": "applique",
           "detail": "jeudi-2026-11-26 : Appliqué au jeudi 26/11 (épisode 5/10) par mercredi-creation : zone sûre vérifiée (aperçus carré+mosaïque), carré Facebook dédié, groupe de 4 personnes, logo en pastille 190 px, 5 hashtags, formules d'ouverture variées, textes relus"
+        },
+        {
+          "le": "2026-11-29T09:32:14+11:00",
+          "evenement": "verifie_corrige",
+          "detail": "Carré jeudi 26/11 : logo et titre dans le carré central, rien en bas coupé."
         }
-      ]
+      ],
+      "clos_le": "2026-11-29T09:32:14+11:00"
     },
     {
       "id": "A-2026-11-22-01",
@@ -91,7 +103,7 @@
       "constat": "Visuel du post jeudi 19/11, repris sur Facebook le samedi 21/11 : une seule personne à un bureau, alors que la charte prévoit un groupe de 3 à 6 personnes multiculturel.",
       "recommandation": "Pour un visuel avec personnes, montrer un groupe de 3 à 6 personnes conforme à la charte ; sinon un visuel sans personne isolée.",
       "preuve": "capture Facebook PerfecoNC du 22/11 (post du samedi 21/11 12h45, photo d'un homme seul)",
-      "statut": "applique",
+      "statut": "clos",
       "applique_dans": "jeudi-2026-11-26",
       "occurrences": 1,
       "historique": [
@@ -104,8 +116,14 @@
           "le": "2026-11-23T08:46:17+11:00",
           "evenement": "applique",
           "detail": "jeudi-2026-11-26 : Appliqué au jeudi 26/11 (épisode 5/10) par mercredi-creation : zone sûre vérifiée (aperçus carré+mosaïque), carré Facebook dédié, groupe de 4 personnes, logo en pastille 190 px, 5 hashtags, formules d'ouverture variées, textes relus"
+        },
+        {
+          "le": "2026-11-29T09:32:14+11:00",
+          "evenement": "verifie_corrige",
+          "detail": "Visuel du 26/11 : 4 personnes, groupe multiculturel."
         }
-      ]
+      ],
+      "clos_le": "2026-11-29T09:32:14+11:00"
     },
     {
       "id": "A-2026-11-22-02",
@@ -122,7 +140,7 @@
       "constat": "Même gabarit de post d'une semaine à l'autre : mêmes formules « Notre conseil » et « Le bénéfice », même enchaînement de blocs (19/11 et 20/11). Le lecteur reconnaît la structure avant de lire.",
       "recommandation": "Varier les formules d'ouverture et de transition d'un post à l'autre (sans toucher aux emoji, règle maintenue).",
       "preuve": "texte publié LinkedIn Company le 19/11 et le 20/11, blocs 2 à 5",
-      "statut": "applique",
+      "statut": "rouvert",
       "applique_dans": "jeudi-2026-11-26",
       "occurrences": 1,
       "historique": [
@@ -135,6 +153,11 @@
           "le": "2026-11-23T08:46:17+11:00",
           "evenement": "applique",
           "detail": "jeudi-2026-11-26 : Appliqué au jeudi 26/11 (épisode 5/10) par mercredi-creation : zone sûre vérifiée (aperçus carré+mosaïque), carré Facebook dédié, groupe de 4 personnes, logo en pastille 190 px, 5 hashtags, formules d'ouverture variées, textes relus"
+        },
+        {
+          "le": "2026-11-29T09:32:14+11:00",
+          "evenement": "rouvert",
+          "detail": "Constaté le 29/11 : jeudi 26/11 et vendredi 27/11 gardent le même squelette 📊/✅/⚠️/🔑/💡/👉 avec ✅ reconnaissance puis ⚠️ « mais… » ; seules les formules ont changé."
         }
       ]
     },
@@ -152,7 +175,7 @@
       "constat": "Neuf à dix hashtags en fin de post LinkedIn (19/11 et 20/11), ce qui alourdit la fin du texte.",
       "recommandation": "Ramener à 3 à 5 hashtags par post LinkedIn.",
       "preuve": "page LinkedIn Company, posts du 19/11 et du 20/11",
-      "statut": "applique",
+      "statut": "clos",
       "applique_dans": "mardi-2026-11-24",
       "occurrences": 1,
       "historique": [
@@ -170,8 +193,14 @@
           "le": "2026-11-23T09:11:23+11:00",
           "evenement": "applique",
           "detail": "mardi-2026-11-24 : 4 hashtags par post"
+        },
+        {
+          "le": "2026-11-29T09:32:14+11:00",
+          "evenement": "verifie_corrige",
+          "detail": "Hashtags LinkedIn : 4 (mardi), 5 (jeudi), 5 (vendredi) constatés en ligne."
         }
-      ]
+      ],
+      "clos_le": "2026-11-29T09:32:14+11:00"
     },
     {
       "id": "A-2026-11-22-04",
@@ -222,7 +251,7 @@
       "constat": "Tournures écrites ou orales-écrites qui se lisent deux fois : « Pour la retirer, il en faudrait une autre, et elle se tient rarement » (il/elle flottants), « font le relevé », « C'est ainsi que nous travaillons avec les équipes », « chacune en voit seulement un morceau ».",
       "recommandation": "Nommer le sujet (« il faudrait une autre réunion, et celle-ci se tient rarement ») ; remplacer « faire le relevé » par « noter » ; retirer les formules de communication interne sans contenu.",
       "preuve": "relecteur indépendant du 22/11 : clarté 4, naturel 3 ; passages faibles n°2, 3, 4, 6",
-      "statut": "applique",
+      "statut": "clos",
       "applique_dans": "mardi-2026-11-24",
       "occurrences": 1,
       "historique": [
@@ -240,8 +269,14 @@
           "le": "2026-11-23T09:11:23+11:00",
           "evenement": "applique",
           "detail": "mardi-2026-11-24 : Sujets nommés, aucune tournure à pronom flottant, pas de formule de communication interne"
+        },
+        {
+          "le": "2026-11-29T09:32:14+11:00",
+          "evenement": "verifie_corrige",
+          "detail": "Les tournures citées (« il en faudrait une autre », « font le relevé », « C'est ainsi que nous travaillons ») absentes des posts du 24 au 27/11."
         }
-      ]
+      ],
+      "clos_le": "2026-11-29T09:32:14+11:00"
     },
     {
       "id": "A-2026-11-22-06",
@@ -258,7 +293,7 @@
       "constat": "Profil perso Jean-Michel (constate le 22/11) : les posts du 19/11 et du 20/11 sont ecrits a la voix de la Company (« Notre conseil », « C'est ainsi que nous travaillons avec les equipes », « Nous documenterons ») alors que les posts du perso du mois d'octobre disent « Mon conseil » et « Je ».",
       "recommandation": "Pour le profil perso, ecrire a la premiere personne (« Mon conseil », « je »), reserver « nous / notre » a la Company ; adapter la phrase avant l'envoi au perso.",
       "preuve": "profil LinkedIn perso, posts 19/11 (2 j) et 20/11 (1 j) vs post du 20/10 « Mon conseil »",
-      "statut": "ouvert",
+      "statut": "clos",
       "applique_dans": null,
       "occurrences": 1,
       "historique": [
@@ -266,8 +301,14 @@
           "le": "2026-11-22T09:48:29+11:00",
           "evenement": "ouvert",
           "detail": "Profil perso Jean-Michel (constate le 22/11) : les posts du 19/11 et du 20/11 sont ecrits a la voix de la Company (« Notre conseil », « C'est ainsi que nous travaillons avec les equipes », « Nous documenterons ») alors que les posts du perso du mois d'octobre disent « Mon conseil » et « Je »."
+        },
+        {
+          "le": "2026-11-29T09:32:14+11:00",
+          "evenement": "verifie_corrige",
+          "detail": "Profil perso 24/11 « Mon conseil »/« je », 27/11 « Voici ce que je vous propose » ; aucun « notre » constaté."
         }
-      ]
+      ],
+      "clos_le": "2026-11-29T09:32:14+11:00"
     },
     {
       "id": "A-2026-11-22-07",
@@ -309,7 +350,7 @@
       "constat": "Republication Facebook du 21/11 (visuel V2 « Comptez les étapes ») : le logo PerfEco est trop petit, coincé dans l'angle blanc en bas à droite ; on le remarque à peine.",
       "recommandation": "Agrandir nettement le logo PerfEco sur tous les visuels : au moins 18 % de la largeur (environ 220 px sur 1200), placé DANS la zone sûre (carré central), jamais dans un angle qui sera recadré ; vérifier sa lisibilité sur l'aperçu carré ET sur l'aperçu mosaïque.",
       "preuve": "Capture envoyée par JM le 22/11/2026 (post Facebook du 21/11 à 12h45)",
-      "statut": "applique",
+      "statut": "clos",
       "applique_dans": "mardi-2026-11-24",
       "occurrences": 1,
       "historique": [
@@ -327,8 +368,14 @@
           "le": "2026-11-23T09:11:23+11:00",
           "evenement": "applique",
           "detail": "mardi-2026-11-24 : Logo agrandi (hauteur 200 px, soit environ 19 % de la largeur visible) et placé dans la zone sûre sur la couverture et le carré"
+        },
+        {
+          "le": "2026-11-29T09:32:14+11:00",
+          "evenement": "verifie_corrige",
+          "detail": "Carrés Facebook 24/11 et 26/11 : logo ≈20 % de la largeur, centré dans la zone sûre."
         }
-      ]
+      ],
+      "clos_le": "2026-11-29T09:32:14+11:00"
     },
     {
       "id": "A-2026-11-22-09",
@@ -344,7 +391,7 @@
       "constat": "Sur Facebook (vue Page, ordinateur), le visuel portrait 4:5 s'affiche rétréci au milieu d'un large cadre : grandes bandes bleues à gauche et à droite, photo et titre petits.",
       "recommandation": "Produire pour Facebook une variante CARRÉE dédiée (1200x1200), composée pour ce format (photo plus grande, titre et logo plus gros, rien dans les marges) au lieu de réutiliser le portrait 4:5 ; LinkedIn garde le 4:5. Valable pour le jeudi (republié le samedi), le vendredi et le mardi.",
       "preuve": "Capture envoyée par JM le 22/11/2026",
-      "statut": "applique",
+      "statut": "clos",
       "applique_dans": "mardi-2026-11-24",
       "occurrences": 1,
       "historique": [
@@ -362,6 +409,138 @@
           "le": "2026-11-23T09:11:23+11:00",
           "evenement": "applique",
           "detail": "mardi-2026-11-24 : Variante Facebook CARRÉE 1200x1200 dédiée (00-facebook-carre-sept-questions.png, facebook_image_url)"
+        },
+        {
+          "le": "2026-11-29T09:32:14+11:00",
+          "evenement": "verifie_corrige",
+          "detail": "Variante carrée 1200x1200 dédiée présente pour mardi 24/11 et jeudi 26/11 (fichiers 00-facebook-carre-*), affichée sur la Page Facebook."
+        }
+      ],
+      "clos_le": "2026-11-29T09:32:14+11:00"
+    },
+    {
+      "id": "A-2026-11-29-01",
+      "constate_le": "2026-11-29T09:32:13+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-11-26-jeudi",
+      "canal": "tous",
+      "categorie": "langue",
+      "priorite": "haute",
+      "formats": [
+        "jeudi",
+        "vendredi"
+      ],
+      "constat": "« Cela relève de l'urgence : sur le moment, régler passe avant chercher. » (jeudi 26/11, Company et perso) : formule abstraite et administrative, qui explique après coup ce que la phrase précédente disait déjà ; se lit deux fois.",
+      "recommandation": "Supprimer les phrases qui nomment la catégorie (« cela relève de… », « il s'agit de… ») ; dire la scène : « Sur le moment, on règle d'abord ; chercher la cause attend. »",
+      "preuve": "post jeudi 26/11, bloc ⚠️, 3e phrase, visible sur les 2 profils LinkedIn",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-11-29T09:32:13+11:00",
+          "evenement": "ouvert",
+          "detail": "« Cela relève de l'urgence : sur le moment, régler passe avant chercher. » (jeudi 26/11, Company et perso) : formule abstraite et administrative, qui explique après coup ce que la phrase précédente disait déjà ; se lit deux fois."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-11-29-02",
+      "constate_le": "2026-11-29T09:32:13+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-11-24-mardi",
+      "canal": "linkedin_company",
+      "categorie": "langue",
+      "priorite": "moyenne",
+      "formats": [
+        "mardi"
+      ],
+      "constat": "Liste des sept questions de la version Company : constructions mélangées (« À qui ça sert », « Qui le porte » en questions, « Les règles de l'aide collent-elles au projet » en question inversée, « Comment on saura que ça marche » en phrase), alors que la version perso les glose une à une.",
+      "recommandation": "Écrire une liste parallèle : même construction pour les sept lignes (question courte « À qui ça sert ? » ou groupe nominal), et ajouter à la Company la glose de 3 à 5 mots que porte la version perso.",
+      "preuve": "post Company du 24/11, bloc ✅ Les sept questions (lignes 4️⃣ et 5️⃣)",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-11-29T09:32:13+11:00",
+          "evenement": "ouvert",
+          "detail": "Liste des sept questions de la version Company : constructions mélangées (« À qui ça sert », « Qui le porte » en questions, « Les règles de l'aide collent-elles au projet » en question inversée, « Comment on saura que ça marche » en phrase), alors que la version perso les glose une à une."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-11-29-03",
+      "constate_le": "2026-11-29T09:32:13+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-11-24-mardi",
+      "canal": "facebook",
+      "categorie": "visuel",
+      "priorite": "haute",
+      "formats": [
+        "tous"
+      ],
+      "constat": "Visuels carrés Facebook (mardi 24/11 et jeudi 26/11) : environ le quart bas de l'image est un aplat bleu vide entre le sous-titre et le logo, alors que la photo est reléguée en haut et rognée (front coupé sur le jeudi). Le logo est lisible (≈20 %) mais flotte seul.",
+      "recommandation": "Dans la variante carrée : photo sur 55 à 60 % de la hauteur (visages entiers), titre et sous-titre juste dessous, logo à 8 % du bas ; aucune zone vide supérieure à 10 % de la hauteur.",
+      "preuve": "00-facebook-carre-sept-questions.png et 00-facebook-carre-traiter-la-cause.png (2400x2400), zone y 1500-1700 vide",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-11-29T09:32:13+11:00",
+          "evenement": "ouvert",
+          "detail": "Visuels carrés Facebook (mardi 24/11 et jeudi 26/11) : environ le quart bas de l'image est un aplat bleu vide entre le sous-titre et le logo, alors que la photo est reléguée en haut et rognée (front coupé sur le jeudi). Le logo est lisible (≈20 %) mais flotte seul."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-11-29-04",
+      "constate_le": "2026-11-29T09:32:13+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-11-26-jeudi",
+      "canal": "linkedin_company",
+      "categorie": "typographie",
+      "priorite": "haute",
+      "formats": [
+        "jeudi"
+      ],
+      "constat": "Visuel V2 4:5 du jeudi (v2-05-traiter-la-cause.png) : seule la 1re ligne du titre est grasse ; « PAS SEULEMENT LE SYMPTÔME » est en graisse fine, en capitales, et se lit mal sur téléphone ; les 20 % du bas sont vides ; le logo est dans une pastille blanche qui jure avec le logo blanc direct des autres visuels.",
+      "recommandation": "Gabarit V2 : tout le titre en graisse ≥ 700 (la couleur or suffit à distinguer la 2e partie), casse normale comme sur le carré, logo blanc direct sans pastille, bloc titre centré verticalement dans l'aplat.",
+      "preuve": "v2-05-traiter-la-cause.png (2400x3000) comparé à 00-facebook-carre-traiter-la-cause.png du même post",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-11-29T09:32:13+11:00",
+          "evenement": "ouvert",
+          "detail": "Visuel V2 4:5 du jeudi (v2-05-traiter-la-cause.png) : seule la 1re ligne du titre est grasse ; « PAS SEULEMENT LE SYMPTÔME » est en graisse fine, en capitales, et se lit mal sur téléphone ; les 20 % du bas sont vides ; le logo est dans une pastille blanche qui jure avec le logo blanc direct des autres visuels."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-11-29-05",
+      "constate_le": "2026-11-29T09:32:14+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-11-24-mardi",
+      "canal": "linkedin_perso",
+      "categorie": "visuel",
+      "priorite": "basse",
+      "formats": [
+        "mardi"
+      ],
+      "constat": "Couverture du carrousel du 24/11 : le voile bleu est si opaque que les quatre personnes ne se devinent plus ; la couverture ressemble à un aplat, et le sous-titre se coupe en 2 lignes dont la dernière « sur chacune. » est isolée.",
+      "recommandation": "Réduire l'opacité du voile sur la photo (visages reconnaissables) tout en gardant le contraste du titre ; sous-titre sur une ligne ou coupé au niveau de la phrase.",
+      "preuve": "01-couverture-sept-questions.png",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-11-29T09:32:14+11:00",
+          "evenement": "ouvert",
+          "detail": "Couverture du carrousel du 24/11 : le voile bleu est si opaque que les quatre personnes ne se devinent plus ; la couverture ressemble à un aplat, et le sous-titre se coupe en 2 lignes dont la dernière « sur chacune. » est isolée."
         }
       ]
     }
