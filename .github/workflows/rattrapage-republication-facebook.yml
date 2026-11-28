@@ -1,0 +1,92 @@
+name: PerfEco — Rattrapage ponctuel de la republication Facebook (post du jeudi)
+
+# 29/11/2026 — Jean-Michel : « Tu peux publier ce dimanche si nécessaire ».
+# La republication du samedi 28/11 a été abandonnée : jeudi.json avait été remplacé le vendredi
+# par le contenu du 03/12. Ce workflow rattrape UNE republication, à la demande, en relisant le
+# post EXACTEMENT tel qu'il a été publié (fichier au tag pub-jeudi-<date>).
+#
+# Déclenché par un push de automation-agent/rattrapage-facebook.json :
+#   {"date_nc": "AAAA-MM-JJ" (jour du rattrapage), "jeudi": "AAAA-MM-JJ" (post à reprendre),
+#    "heure": "HHMM" (attente sur place jusqu'à cette heure NC, défaut 1100), "essai": false}
+# Gardes : date_nc = aujourd'hui NC, tag pub-jeudi-<jeudi> présent, date_prevue = jeudi,
+# aucune republication déjà faite (tag pub-samedi de la semaine ou tag pub-rattrapage-fb-<jeudi>),
+# tag anti-doublon pub-rattrapage-fb-<jeudi> posé JUSTE AVANT l'envoi. Facebook uniquement.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'automation-agent/rattrapage-facebook.json'
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: rattrapage-republication-facebook
+  cancel-in-progress: false
+
+jobs:
+  rattrapage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Vérifier la demande et relire le post tel que publié
+        id: prep
+        run: |
+          set -uo pipefail
+          F=automation-agent/rattrapage-facebook.json
+          AUJ=$(TZ=Pacific/Noumea date +%Y-%m-%d)
+          DATE_NC=$(jq -r '.date_nc // empty' "$F"); J=$(jq -r '.jeudi // empty' "$F")
+          HEURE=$(jq -r '.heure // "1100"' "$F"); ESSAI=$(jq -r '.essai // false' "$F")
+          if [ "$DATE_NC" != "$AUJ" ]; then
+            echo "::notice title=Rattrapage::la demande vise le $DATE_NC, nous sommes le $AUJ — rien (sortie normale)."
+            echo "suite=non" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          SAMEDI=$(date -d "$J +2 days" +%Y-%m-%d)
+          for T in "pub-rattrapage-fb-$J" "pub-samedi-$SAMEDI"; do
+            if git ls-remote --exit-code --tags origin "refs/tags/$T" >/dev/null 2>&1; then
+              echo "::notice title=Rattrapage::$T existe déjà — republication déjà faite, rien n'est envoyé."
+              echo "suite=non" >> "$GITHUB_OUTPUT"; exit 0
+            fi
+          done
+          T="pub-jeudi-$J"
+          git fetch --quiet --depth=1 origin "refs/tags/$T:refs/tags/$T" || { echo "::error::tag $T introuvable — le post du $J n'a pas été publié, rien à reprendre."; exit 1; }
+          git show "$T:automation-queue/jeudi.json" > "$RUNNER_TEMP/jeudi-publie.json"
+          DP=$(jq -r '.date_prevue' "$RUNNER_TEMP/jeudi-publie.json")
+          [ "$DP" = "$J" ] || { echo "::error::au tag $T, jeudi.json porte $DP et non $J — abandon."; exit 1; }
+          echo "Post du $J relu au tag $T : $(jq -r '.social_post.message' "$RUNNER_TEMP/jeudi-publie.json" | head -c 90)…"
+          { echo "suite=oui"; echo "jeudi=$J"; echo "heure=$HEURE"; echo "essai=$ESSAI"; echo "fichier=$RUNNER_TEMP/jeudi-publie.json"; } >> "$GITHUB_OUTPUT"
+
+      - name: Attendre l'heure de publication NC
+        if: steps.prep.outputs.suite == 'oui' && steps.prep.outputs.essai != 'true'
+        run: |
+          H="${{ steps.prep.outputs.heure }}"
+          ATT=$(( $(TZ=Pacific/Noumea date -d "today ${H:0:2}:${H:2:2}" +%s) - $(date +%s) ))
+          echo "Attente de ${ATT} s jusqu'à ${H:0:2}h${H:2:2} NC."
+          [ "$ATT" -gt 0 ] && sleep "$ATT" || true
+
+      - name: Facebook — republication EN DIRECT (API Graph)
+        id: fb
+        if: steps.prep.outputs.suite == 'oui'
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          set -uo pipefail
+          FILE="${{ steps.prep.outputs.fichier }}"
+          if [ "${{ steps.prep.outputs.essai }}" = "true" ]; then
+            bash scripts/facebook-photo.sh "$FILE" --dry-run; exit $?
+          fi
+          T="pub-rattrapage-fb-${{ steps.prep.outputs.jeudi }}"
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git tag "$T" && git push origin "refs/tags/$T" || { echo "::notice title=Rattrapage::tag $T déjà posé par un autre run — rien n'est envoyé."; exit 0; }
+          bash scripts/facebook-photo.sh "$FILE"
+
+      - name: Issue « alerte » si le rattrapage a échoué
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          bash scripts/issue-alerte.sh "Rattrapage republication Facebook en échec — $(TZ=Pacific/Noumea date +%Y-%m-%d)" "Le rattrapage ponctuel de la republication Facebook a échoué (workflow \`${{ github.workflow }}\`). Vérifier la Page AVANT tout nouvel envoi (pas de doublon)."

@@ -96,12 +96,6 @@ jobs:
           set -e
           # Pause (registre « suspendu ») : le jeudi de la semaine n'a rien publié, rien à reprendre.
           if bash scripts/creneau-suspendu.sh jeudi "$(TZ="Pacific/Noumea" date -d "-2 days" +%Y-%m-%d)"; then echo "republier=non" >> "$GITHUB_OUTPUT"; exit 0; fi
-          FILE="automation-queue/jeudi.json"
-          if [ ! -f "$FILE" ]; then
-            echo "::error::Fichier $FILE introuvable — rien à republier."
-            exit 1
-          fi
-          DATE_PREVUE=$(jq -r '.date_prevue' "$FILE")
           # Le jeudi de cette semaine = samedi - 2 jours (cas normal)
           THURSDAY_NC=$(TZ="Pacific/Noumea" date -d "-2 days" +%Y-%m-%d)
           # Le mercredi = samedi - 3 jours. Élargi le 21/08/2026 : quand le jeudi est férié
@@ -109,6 +103,27 @@ jobs:
           # semaine du 24/09/2026). Sans ce cas, la republication du samedi 26/09 aurait été
           # abandonnée alors qu'un post court parfaitement valide venait d'être publié.
           WEDNESDAY_NC=$(TZ="Pacific/Noumea" date -d "-3 days" +%Y-%m-%d)
+          # ── 29/11/2026 (Jean-Michel : « Oui, corrige ») ── Le samedi 28/11, jeudi.json avait
+          # déjà été remplacé le vendredi par le contenu du 03/12 : republication abandonnée.
+          # On republie donc le post EXACTEMENT tel qu'il est parti le jeudi : le fichier tel
+          # qu'il était au tag anti-doublon pub-jeudi-<date> posé au moment de la publication.
+          # Repli sur le fichier courant si le tag n'existe pas (contrôle de date inchangé).
+          FILE="automation-queue/jeudi.json"
+          for D in "$THURSDAY_NC" "$WEDNESDAY_NC"; do
+            T="pub-jeudi-$D"
+            if git fetch --quiet --depth=1 origin "refs/tags/$T:refs/tags/$T" 2>/dev/null \
+               && git show "$T:automation-queue/jeudi.json" > "$RUNNER_TEMP/jeudi-publie.json" 2>/dev/null; then
+              FILE="$RUNNER_TEMP/jeudi-publie.json"
+              echo "::notice title=Republication samedi::contenu relu au tag $T (tel que publié), pas dans le fichier courant."
+              break
+            fi
+          done
+          if [ ! -f "$FILE" ]; then
+            echo "::error::Fichier $FILE introuvable — rien à republier."
+            exit 1
+          fi
+          echo "fichier=$FILE" >> "$GITHUB_OUTPUT"
+          DATE_PREVUE=$(jq -r '.date_prevue' "$FILE")
           if [ "$DATE_PREVUE" = "$THURSDAY_NC" ]; then
             echo "Contenu du jeudi $THURSDAY_NC confirmé, prêt à republier sur Facebook."
           elif [ "$DATE_PREVUE" = "$WEDNESDAY_NC" ]; then
@@ -140,7 +155,7 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: |
           RC=0
-          bash scripts/facebook-photo.sh automation-queue/jeudi.json || RC=$?
+          bash scripts/facebook-photo.sh "${{ steps.check.outputs.fichier }}" || RC=$?
           if [ "$RC" = "2" ]; then
             echo "repli=oui" >> "$GITHUB_OUTPUT"
             echo "::warning title=Facebook direct::échec avant publication — repli sur Make (FBONLY, étape suivante)."
@@ -161,7 +176,7 @@ jobs:
           fi
 
           set -e
-          FILE="automation-queue/jeudi.json"
+          FILE="${{ steps.check.outputs.fichier }}"
           MESSAGE=$(jq -r '.social_post.message' "$FILE")
           IMAGE_URL=$(jq -r '.social_post.facebook_image_url // .social_post.image_url' "$FILE")
           SEMAINE=$(jq -r '.semaine' "$FILE")
