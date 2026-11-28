@@ -30,7 +30,7 @@
       "heure_nc": "11:00",
       "file": "automation-queue/mardi.json",
       "prefixe_staging": "automation-queue/mardi-",
-      "routine": "mardi-carrousel-creation",
+      "routine": "creation-mardi-cloud",
       "workflow": "publish-mardi-carrousel.yml",
       "preparation_jours": 8,
       "canaux": [
@@ -51,7 +51,7 @@
       "heure_nc": "11:00",
       "file": "automation-queue/jeudi.json",
       "prefixe_staging": "automation-queue/jeudi-",
-      "routine": "mercredi-creation",
+      "routine": "creation-jeudi-cloud",
       "workflow": "publish-jeudi-post-court.yml",
       "preparation_jours": 8,
       "canaux": [
@@ -72,7 +72,7 @@
       "heure_nc": "11:00",
       "file": "automation-queue/vendredi.json",
       "prefixe_staging": "automation-queue/vendredi-",
-      "routine": "mercredi-creation",
+      "routine": "creation-vendredi-cloud",
       "workflow": "publish-vendredi-veille-eco.yml",
       "preparation_jours": 9,
       "canaux": [
@@ -118,21 +118,13 @@
       "",
       "tolerance_jours : au-delà de ce silence, le contrôle quotidien alerte.",
       "Les tâches one-time n'ont pas de cadence et ne figurent pas ici.",
+      "29/11/2026 : mardi-carrousel-creation et mercredi-creation SUPPRIMÉES (création passée au cloud) ; la création se contrôle par les files (formats.*.routine), pas par le journal.",
       "",
       "remplacee_par (29/11/2026, migration cloud) : la routine locale a une version cloud ;",
       "le contrôle retient la plus récente des deux lignes de journal. Une routine locale",
       "désactivée ne passe donc jamais pour silencieuse tant que sa version cloud écrit.",
       "Les versions cloud écrivent leur ligne avec scripts/journal-cloud.sh (\"moteur\": \"cloud\")."
     ],
-    "mardi-carrousel-creation": {
-      "cadence": "hebdomadaire (lundi 08h08)",
-      "tolerance_jours": 8
-    },
-    "mercredi-creation": {
-      "cadence": "hebdomadaire (mercredi 08h03)",
-      "tolerance_jours": 8,
-      "_note": "Fusion du 10/09/2026 : produit le post court du jeudi (J-8) ET la veille economique du vendredi (J-9) en une seule execution. Remplace jeudi-postcourt-creation et vendredi-veilleeco-creation."
-    },
     "perfeco-rappel-quotidien": {
       "cadence": "quotidienne (17h00)",
       "tolerance_jours": 2
