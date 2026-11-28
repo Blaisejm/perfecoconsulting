@@ -129,6 +129,15 @@ jobs:
           elif [ "$DATE_PREVUE" = "$WEDNESDAY_NC" ]; then
             echo "Contenu du mercredi $WEDNESDAY_NC confirmé (semaine à jeudi férié), prêt à republier sur Facebook."
           else
+            # 29/11/2026 : le 28/11, les 8 runs de rattrapage ont échoué l'un après l'autre pour la
+            # MÊME cause → 8 e-mails « failed » + 8 commentaires d'issue. Une seule alerte par jour :
+            # le premier run pose le tag alerte-samedi-<date> et échoue ; les suivants sortent en silence.
+            ALERTE="alerte-samedi-$(TZ="Pacific/Noumea" date +%Y-%m-%d)"
+            if git ls-remote --exit-code --tags origin "refs/tags/$ALERTE" >/dev/null 2>&1; then
+              echo "::notice title=Republication samedi::même anomalie déjà signalée aujourd'hui ($ALERTE) — sortie sans nouvelle alerte."
+              echo "republier=non" >> "$GITHUB_OUTPUT"; exit 0
+            fi
+            git tag "$ALERTE" && git push -q origin "refs/tags/$ALERTE" || true
             echo "::error::date_prevue=$DATE_PREVUE ne correspond ni au jeudi ($THURSDAY_NC) ni au mercredi ($WEDNESDAY_NC) de cette semaine — contenu périmé, pas encore mis à jour, ou aucune publication de post court cette semaine. Abandon (pas de republication au hasard)."
             exit 1
           fi

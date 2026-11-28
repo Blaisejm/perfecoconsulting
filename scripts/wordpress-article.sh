@@ -58,6 +58,15 @@ if [ "$MODE" = "planifier" ]; then
   [ -n "$DATE_PREVUE" ] || err "date_prevue absente."
   if [[ "$DATE_PREVUE" < "$AUJ" ]]; then echo "date_prevue $DATE_PREVUE passée : rien à planifier."; exit 0; fi
   if [ "$DATE_PREVUE" = "$AUJ" ] && [ "$HEURE" -ge 1045 ]; then
+    # 29/11/2026 : un cron GitHub en retard (jeudi 26/11, 14h00 NC) échouait ici alors que
+    # l'article était déjà planifié par un run précédent et paru à 11h03 → e-mail d'échec inutile.
+    # Déjà planifié ou publié = rien à faire, sortie normale.
+    wp -o "$TMP/exist0.json" "$SITE/posts?slug=$SLUG&status=publish,future&context=edit"
+    E0=$(jq -r '.[0].id // empty' "$TMP/exist0.json" 2>/dev/null)
+    if [ -n "$E0" ]; then
+      echo "::notice title=Article WordPress::article #$E0 déjà $(jq -r '.[0].status' "$TMP/exist0.json") ($(jq -r '.[0].date' "$TMP/exist0.json")) — run tardif, rien à faire."
+      exit 0
+    fi
     err "il est $HEURE NC le jour même : planifier maintenant publierait hors de l'heure prévue (WordPress publie aussitôt une date passée). À traiter à la main."
   fi
   MAX=$(TZ="Pacific/Noumea" date -d "+10 days" +%Y-%m-%d)
