@@ -1,0 +1,66 @@
+name: PerfEco — Surveillance des workflows (remplace perfeco-verif-github-actions)
+
+# 29/11/2026 — migration cloud des routines locales (Jean-Michel : « Oui, lance-la »).
+# Version GitHub de la routine locale perfeco-verif-github-actions (fiche 4 de
+# l'inventaire de migration) : lit le dernier run de chaque workflow de
+# automation-agent/calendrier.json → workflows_surveilles avec ses règles de lecture
+# (scripts/surveillance-workflows.py), ouvre ou complète une issue « alerte » en cas
+# d'anomalie (e-mail GitHub, PC éteint), puis écrit sa ligne dans le journal
+# (scripts/journal-cloud.sh, routine « surveillance-workflows ») : c'est cette ligne que
+# le contrôle nocturne lit pour savoir que la surveillance tourne encore.
+# GITHUB_TOKEN natif : aucun jeton à créer. Ne publie rien.
+
+on:
+  schedule:
+    - cron: '0 1 * * 1-5'   # Lundi → vendredi 12h00 NC (le cron GitHub peut partir en retard : sans gravité ici)
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  checks: read
+  contents: write   # uniquement pour la ligne de journal
+  issues: write
+
+concurrency:
+  group: surveillance-workflows
+  cancel-in-progress: false
+
+jobs:
+  surveiller:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Lire les workflows et appliquer les règles
+        id: lire
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/surveillance-workflows.py
+          echo "anomalies=$(jq -r .anomalies /tmp/surveillance.json)" >> "$GITHUB_OUTPUT"
+          echo "surveilles=$(jq -r .surveilles /tmp/surveillance.json)" >> "$GITHUB_OUTPUT"
+
+      - name: Issue « alerte » si anomalie
+        if: steps.lire.outputs.anomalies != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          AUJ=$(TZ=Pacific/Noumea date +%Y-%m-%d)
+          bash scripts/issue-alerte.sh "Surveillance des workflows — anomalie(s) du $AUJ" "$(cat /tmp/surveillance-issue.md)"
+
+      - name: Journal (preuve que la surveillance a tourné)
+        if: always() && steps.lire.outcome == 'success'
+        run: |
+          N="${{ steps.lire.outputs.anomalies }}"
+          if [ "$N" = "0" ]; then R=rien-a-faire; E="${{ steps.lire.outputs.surveilles }} workflow(s) lus, aucune anomalie"; A=""
+          else R=succes; E="${{ steps.lire.outputs.surveilles }} workflow(s) lus, $N anomalie(s), issue alerte ouverte ou completee"; A="$N anomalie(s) de workflow"; fi
+          bash scripts/journal-cloud.sh surveillance-workflows "$R" "$E" "run ${{ github.run_id }}" "$A"
+
+      - name: Issue « alerte » si la surveillance elle-même a échoué
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          AUJ=$(TZ=Pacific/Noumea date +%Y-%m-%d)
+          bash scripts/issue-alerte.sh "Surveillance des workflows en échec — $AUJ" "La surveillance quotidienne des workflows n'a pas pu s'exécuter : plus personne ne lit l'état des publications aujourd'hui. Voir le run."

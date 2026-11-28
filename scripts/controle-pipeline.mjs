@@ -296,7 +296,11 @@ if (!existsSync(JOURNAL)) {
 
 for (const [nom, r] of Object.entries(calendrier.routines ?? {})) {
   if (nom.startsWith('_')) continue;
-  const e = dernieres.get(nom);
+  // remplacee_par (29/11/2026, migration cloud) : la plus récente des deux lignes fait foi,
+  // pour qu'une routine locale désactivée ne passe pas pour silencieuse.
+  const propre = dernieres.get(nom);
+  const relais = r.remplacee_par ? dernieres.get(r.remplacee_par) : undefined;
+  const e = relais && (!propre || relais.fin_nc > propre.fin_nc) ? relais : propre;
 
   if (!e) {
     alerter(`${nom} — jamais tracée dans le journal (cadence : ${r.cadence}). Soit elle n'écrit pas encore sa ligne de fin, soit elle n'aboutit pas.`);
