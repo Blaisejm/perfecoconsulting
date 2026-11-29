@@ -81,7 +81,16 @@ jobs:
           fi
           T="pub-rattrapage-fb-${{ steps.prep.outputs.jeudi }}"
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git tag "$T" && git push origin "refs/tags/$T" || { echo "::notice title=Rattrapage::tag $T déjà posé par un autre run — rien n'est envoyé."; exit 0; }
+          # 29/11/2026 : le 1er essai réel a pris un échec de push pour « déjà posé » et n'a rien
+          # publié. On distingue désormais : tag présent sur le serveur = déjà fait ; sinon erreur visible.
+          existe() { git ls-remote --exit-code --tags origin "refs/tags/$T" >/dev/null 2>&1; }
+          if existe; then echo "::notice title=Rattrapage::tag $T déjà présent — rien n'est envoyé."; exit 0; fi
+          git tag -f "$T" >/dev/null 2>&1
+          if ! git push origin "refs/tags/$T" 2>"$RUNNER_TEMP/tag-err.txt"; then
+            if existe; then echo "::notice title=Rattrapage::tag $T posé par un autre run — rien n'est envoyé."; exit 0; fi
+            echo "::error title=Rattrapage::impossible de poser $T ($(head -c 300 "$RUNNER_TEMP/tag-err.txt")) — rien n'est envoyé."
+            exit 1
+          fi
           bash scripts/facebook-photo.sh "$FILE"
 
       - name: Issue « alerte » si le rattrapage a échoué
