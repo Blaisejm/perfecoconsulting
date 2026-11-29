@@ -1,0 +1,4 @@
+# 30/11/2026 : le journal ne recoit que des AJOUTS de lignes, par des routines locales ET cloud.
+# Fusion « union » : deux lignes ajoutees en parallele sont gardees toutes les deux, sans conflit
+# (conflit du 30/11 : la veille locale de 07h26 n avait pas pu pousser sa ligne).
+automation-agent/journal-executions.jsonl merge=union
