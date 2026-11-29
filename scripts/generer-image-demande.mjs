@@ -69,8 +69,16 @@ for (const f of demandes) {
   console.log(`Génération ${id} (${format}, ${qualite}) pour ${d.demandeur || "?"}…`);
   try {
     // execFileSync : arguments passés tels quels, sans shell (aucune interprétation du prompt).
-    execFileSync("node", ["production/outils/generate-image.mjs", prompt, id, "generes", format, qualite],
-      { stdio: "inherit", env: { ...process.env, IMAGES_LIBRARY_PATH: "public/slides", OPENAI_IMAGE_MODEL: MODELE } });
+    try {
+      const out = execFileSync("node", ["production/outils/generate-image.mjs", prompt, id, "generes", format, qualite],
+        { stdio: ["ignore", "pipe", "pipe"], encoding: "utf8", env: { ...process.env, IMAGES_LIBRARY_PATH: "public/slides", OPENAI_IMAGE_MODEL: MODELE } });
+      process.stdout.write(out);
+    } catch (e) {
+      // On garde la RÉPONSE d'OpenAI (fin de stderr), jamais la ligne de commande qui recopie le prompt.
+      const brut = [String(e.stderr || ""), String(e.stdout || "")].join("\n").split("\n")
+        .filter(l => l.trim() && !l.includes(prompt.slice(0, 40)));
+      throw new Error(brut.slice(-6).join(" | ") || `code ${e.status}`);
+    }
     const png = path.join(SORTIE, `${id}.png`);
     const taille = fs.existsSync(png) ? fs.statSync(png).size : 0;
     if (taille < 10000) throw new Error(`PNG absent ou trop petit (${taille} octets)`);
