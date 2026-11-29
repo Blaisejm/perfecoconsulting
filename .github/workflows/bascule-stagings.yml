@@ -1,0 +1,70 @@
+name: PerfEco — Bascule des stagings vers la file de publication (sans le PC)
+
+# 29/11/2026 — Jean-Michel : « Oui, fais-le ». Dernier maillon de la publication qui dépendait
+# du PC : la routine cloud de création écrit souvent un staging (<format>-*-pret.json) parce que
+# la file porte encore la publication en cours ; c'était perfeco-rappel-quotidien (local) qui
+# basculait. Ce workflow le fait chaque jour, PC éteint, avec les mêmes règles
+# (scripts/bascule-stagings.sh). Le rappel local reste en double sécurité : le premier qui
+# bascule gagne, l'autre ne trouve plus de staging.
+#
+# Créneaux : 05h30 et 13h30 NC (après la publication de 11h00 et le samedi passé pour le jeudi).
+# La création cloud tourne lundi 10h00 / mercredi 10h00-10h30 : son staging est basculé au
+# plus tard au créneau suivant où la file est libre.
+
+on:
+  schedule:
+    - cron: '30 18 * * *'   # 05h30 NC
+    - cron: '30 2 * * *'    # 13h30 NC
+  workflow_dispatch:
+    inputs:
+      essai:
+        description: "Essai à blanc (rien n'est écrit)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: perfeco-depot
+  cancel-in-progress: false
+
+jobs:
+  bascule:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Bascule (ou essai)
+        id: bascule
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.essai }}" = "true" ]; then
+            bash scripts/bascule-stagings.sh --essai
+          else
+            bash scripts/bascule-stagings.sh
+          fi
+
+      - name: Pousser et vérifier sur origin/main
+        if: always()
+        run: |
+          set -uo pipefail
+          if git diff --cached --quiet; then echo "Rien à pousser."; exit 0; fi
+          git config user.name "bascule-stagings"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "bascule-stagings : $(git diff --cached --name-status | tr '\n' ' ' | head -c 180)"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 20; done
+          git fetch -q origin
+          for f in $(git diff --name-only HEAD~1 HEAD -- automation-queue/mardi.json automation-queue/jeudi.json automation-queue/vendredi.json); do
+            L=$(git show "origin/main:$f" | jq -r '.date_prevue'); W=$(jq -r '.date_prevue' "$f")
+            [ "$L" = "$W" ] || { echo "::error::origin/main porte $L pour $f au lieu de $W — bascule NON prouvée."; exit 1; }
+            echo "::notice title=Bascule::$f porte bien le $L sur origin/main."
+          done
+
+      - name: Issue « alerte » si la bascule a échoué
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          bash scripts/issue-alerte.sh "Bascule des stagings en échec — $(TZ=Pacific/Noumea date +%Y-%m-%d)" "La bascule d'un staging vers la file de publication a échoué (workflow \`${{ github.workflow }}\`). Le staging est gardé, la file inchangée : la prochaine publication de ce format risque de ne pas partir. Détail dans les annotations du run."
