@@ -1,0 +1,10 @@
+{
+ "id": "essai-2026-11-30-gpt-image-2",
+ "statut": "echec",
+ "erreur": "❌ OPENAI_API_KEY manquant",
+ "format": "square",
+ "qualite": "medium",
+ "demandeur": "intervention-manuelle (essai du workflow)",
+ "modele": "gpt-image-2",
+ "fin_utc": "2026-11-29T21:59:18.160Z"
+}
