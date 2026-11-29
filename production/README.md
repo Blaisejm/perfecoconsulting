@@ -15,7 +15,7 @@ ni prospects, ni arbitrages, ni données personnelles, ni comptabilité, ni jeto
 | `images/banque/` | **banque d'images validées** (choix de Jean-Michel du 22/11/2026, pas de génération sauf demande) : 49 photos de groupe déjà publiées, compressées en JPEG ≤ 1400 px, **toutes contrôlées le 22/11/2026 : 3 à 6 personnes, multiculturel Pacifique**. `USAGE.json` : qui a utilisé quoi (pas de réemploi sur 8 publications) | `images-library/linkedin-carousel/*-01.png` + 2 groupes de `personnages/` |
 | `images/personnages/` | portraits et groupes de référence des personnages. **Hors charte pour un visuel** : 7 portraits individuels et un groupe de 2 (`groupe-consultant-client-01`), relevé A-2026-11-22-01. Ne pas utiliser en fond de visuel | `images-library/personnages/` |
 | `outils/export-slides.cjs` | export Puppeteer des slides en PNG, **chemins en arguments** | `outils-ia/perfeco-publisher-mcp/export-slides.cjs` et `export-v2.cjs` |
-| `outils/generate-image.mjs` | génération d'image (gpt-image-1), sortie dans `production/images/` ; exige le secret `OPENAI_API_KEY` | `outils-ia/perfeco-publisher-mcp/generate-image.mjs` |
+| `outils/generate-image.mjs` | génération d'image (gpt-image-2 depuis le 30/11/2026, réglable par OPENAI_IMAGE_MODEL), sortie dans `production/images/` ; exige le secret `OPENAI_API_KEY` | `outils-ia/perfeco-publisher-mcp/generate-image.mjs` |
 | `consignes/` | référentiel V2, règles éditoriales, relecture FR (skill + exemples de calibrage), personnages, stratégie de diffusion des images, gabarits d'article, banque de visuels V2 | `base-connaissance/`, `templates/`, racine |
 
 Déjà dans le dépôt, à leur place historique (non dupliqués) : `automation-agent/apercu-recadrage.py`,
