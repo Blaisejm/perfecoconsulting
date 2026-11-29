@@ -1,0 +1,66 @@
+name: PerfEco — Génération d'image à la demande (routines cloud, PC éteint)
+
+# 30/11/2026 — Jean-Michel : « Oui, fais-le ». Les routines cloud n'ont ni la clé OpenAI ni l'outil
+# generate_image (il vit sur le PC). Elles déposent une demande automation-agent/demandes-images/<id>.json ;
+# ce workflow, qui détient le secret OPENAI_API_KEY, génère l'image avec gpt-image-2, la range dans
+# public/slides/generes/<id>.png (publiée par le site : https://www.perfeco.nc/slides/generes/<id>.png)
+# et écrit <id>.resultat.json, que la routine relit. Détail et garde-fous : scripts/generer-image-demande.mjs.
+# Ne publie RIEN sur les réseaux.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'automation-agent/demandes-images/*.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: perfeco-depot
+  cancel-in-progress: false
+
+jobs:
+  generer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 'lts/*'
+
+      - name: Outil OpenAI
+        run: npm install --no-save openai
+
+      - name: Traiter les demandes
+        id: gen
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: node scripts/generer-image-demande.mjs
+
+      - name: Pousser images et résultats, puis vérifier sur origin/main
+        if: always()
+        run: |
+          set -uo pipefail
+          git add -A automation-agent/demandes-images public/slides/generes 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Rien à pousser."; exit 0; fi
+          git config user.name "generer-image"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "generer-image : $(git diff --cached --name-only | grep resultat | sed 's#.*/##; s#.resultat.json##' | tr '\n' ' ' | head -c 150)"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 15; done
+          git fetch -q origin
+          for f in $(git diff --name-only HEAD~1 HEAD -- automation-agent/demandes-images); do
+            git cat-file -e "origin/main:$f" || { echo "::error::$f absent de origin/main — résultat NON poussé."; exit 1; }
+          done
+          echo "::notice title=Images::résultats présents sur origin/main."
+
+      - name: Issue « alerte » si une génération a échoué
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          bash scripts/issue-alerte.sh "Génération d'image en échec — $(TZ=Pacific/Noumea date +%Y-%m-%d)" "Une demande d'image n'a pas abouti (workflow \`${{ github.workflow }}\`). Le message exact est dans automation-agent/demandes-images/<id>.resultat.json et dans les annotations du run. Causes probables : modèle refusé par OpenAI (changer la variable OPENAI_IMAGE_MODEL), crédit OpenAI épuisé, prompt refusé par la modération."
