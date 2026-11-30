@@ -7,6 +7,12 @@ on:
     # pour couvrir la semaine ISO complète — LinkedIn publie la Company Page avec 2 jours de décalage,
     # un export du dimanche ne couvrait que lundi→vendredi.
   workflow_dispatch:
+  # 30/11/2026 : une routine cloud (sans accès à l'API GitHub) peut demander une collecte
+  # fraîche en poussant ce fichier (contenu libre, ex. {"demande_le": "...", "par": "..."}).
+  push:
+    branches: [main]
+    paths:
+      - 'automation-agent/demande-collecte-stats.json'
 
 permissions:
   contents: write
