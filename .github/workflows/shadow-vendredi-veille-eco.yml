@@ -33,12 +33,11 @@ name: "ESSAI (ne publie rien) — Claude par clé API, veille éco vendredi"
 # ---------------------------------------------------------------------------
 
 on:
+  # 30/11/2026 — Jean-Michel : « Oui, désactive-le ». Essai devenu inutile : la création du
+  # vendredi tourne en production dans la routine cloud creation-vendredi-cloud. Le passage
+  # automatique du mercredi est retiré (il consommait du crédit API Anthropic et ouvrait chaque
+  # semaine une issue « Essai cle API … (succès) »). Reste lançable à la main.
   workflow_dispatch:
-  schedule:
-    # Mercredi 08h00 NC = mardi 21h00 UTC — même créneau que la routine Cowork,
-    # pour que les deux sorties portent sur la même semaine.
-    # (Les cron GitHub partent souvent avec 2-3h de retard : sans importance ici.)
-    - cron: '0 21 * * 2'
 
 permissions:
   contents: read
