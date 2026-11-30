@@ -71,4 +71,7 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
-    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' plausible.io; style-src 'self' 'unsafe-inline' fonts.googleapis.com; font-src 'self' fonts.gstatic.com; img-src 'self' data:; connect-src 'self' plausible.io;"
+    # 30/11/2026 : cette politique bloquait gtag.js depuis la création du site (mai 2026) —
+    # GA4 n'a jamais reçu une seule visite de perfeco.nc. Domaines Google Analytics 4
+    # ajoutés selon la documentation Google (CSP pour Google tag / GA4).
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' plausible.io https://*.googletagmanager.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com; font-src 'self' fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' plausible.io https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com;"
