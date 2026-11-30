@@ -47,7 +47,7 @@
    "canal": "Les deux (LinkedIn image + Facebook image)",
    "date_rediffusion": "12/08/2026",
    "statut": "Publié",
-   "commentaire": "LinkedIn Page (image) + Facebook (image) PUBLIÉS et vérifiés. Mise en place ce jour du scénario Make UNIQUE \"PerfEco Social Publisher\" (Webhook -> Router -> LinkedIn Company Image Post + HTTP Download -> Facebook Upload a Photo), testé tous modules verts. Webhook unique: https://hook.eu1.make.com/bp97dhwfnsx2yxmxr8sguhlvrdjl6kx6 (champs message + image_url + semaine). Anciens scénarios image (Integration Webhooks, LinkedIn / Integration Webhooks Facebook) désactivés. Repli texte (PerfEco LinkedIn Publisher) conservé actif. Correctif clé image: champ image_url (module Create a Company Image Post) et HTTP Download URL=image_url. Doublons de tests nettoyés par JMB. Image: https://perfsystemique.fr/wp-content/uploads/2026/08/performance-durable-mckinsey-2026-1.png"
+   "commentaire": "LinkedIn Page (image) + Facebook (image) PUBLIÉS et vérifiés. Mise en place ce jour du scénario Make UNIQUE \"PerfEco Social Publisher\" (Webhook -> Router -> LinkedIn Company Image Post + HTTP Download -> Facebook Upload a Photo), testé tous modules verts. Webhook unique: [adresse du webhook Make retiree le 30/11/2026 - voir le secret GitHub] (champs message + image_url + semaine). Anciens scénarios image (Integration Webhooks, LinkedIn / Integration Webhooks Facebook) désactivés. Repli texte (PerfEco LinkedIn Publisher) conservé actif. Correctif clé image: champ image_url (module Create a Company Image Post) et HTTP Download URL=image_url. Doublons de tests nettoyés par JMB. Image: https://perfsystemique.fr/wp-content/uploads/2026/08/performance-durable-mckinsey-2026-1.png"
   },
   {
    "date_reperage": "21/08/2026",
