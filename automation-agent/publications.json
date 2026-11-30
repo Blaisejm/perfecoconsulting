@@ -1231,7 +1231,7 @@
                              "date_nc":  "2026-12-08",
                              "heure_nc":  "11:00",
                              "format":  "mardi",
-                             "statut":  "prevu",
+                             "statut":  "en_staging",
                              "source":  "automation-queue/mardi-W50-pret.json",
                              "bascule":  null,
                              "preuve":  null,
@@ -2921,6 +2921,26 @@
                              "semaine":  null
                          },
                          {
+                             "id":  "2027-06-04-vendredi",
+                             "date_nc":  "2027-06-04",
+                             "heure_nc":  "11:00",
+                             "format":  "vendredi",
+                             "libelle":  "Veille économique NC",
+                             "sujet":  "à définir",
+                             "semaine":  null,
+                             "canaux":  [
+                                            "linkedin_company",
+                                            "linkedin_perso",
+                                            "facebook"
+                                        ],
+                             "statut":  "prevu",
+                             "source":  null,
+                             "bascule":  null,
+                             "preuve":  null,
+                             "note":  null,
+                             "arbitrage":  null
+                         },
+                         {
                              "id":  "2027-06-10-jeudi",
                              "date_nc":  "2027-06-10",
                              "heure_nc":  "11:00",
@@ -2961,6 +2981,6 @@
                          }
                      ],
     "_derniere_revue":  "2026-09-22",
-    "derniere_maj":  "2026-11-29",
-    "_horizon":  "2027-05-25"
+    "derniere_maj":  "2026-12-01",
+    "_horizon":  "2027-06-01"
 }
