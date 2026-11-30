@@ -33,5 +33,20 @@
     "photo": "w37-slide3-sujet-revient-01.jpg",
     "date_prevue": "2026-11-26",
     "format": "jeudi"
+  },
+  {
+    "photo": "w40-slide3-pile-de-rapports-01.jpg",
+    "date_prevue": "2026-12-08",
+    "format": "mardi"
+  },
+  {
+    "photo": "w38-slide3-managers-intermediaires-01.jpg",
+    "date_prevue": "2026-12-08",
+    "format": "mardi"
+  },
+  {
+    "photo": "w38-cover-priorites-comex-01.jpg",
+    "date_prevue": "2026-12-08",
+    "format": "mardi"
   }
 ]

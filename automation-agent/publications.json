@@ -1232,19 +1232,19 @@
                              "heure_nc":  "11:00",
                              "format":  "mardi",
                              "statut":  "prevu",
-                             "source":  null,
+                             "source":  "automation-queue/mardi-W50-pret.json",
                              "bascule":  null,
                              "preuve":  null,
                              "libelle":  "Post long / carrousel — Institutions 4/4",
                              "sujet":  "Après la subvention — le reste à charge, l\u0027audit et les justificatifs",
-                             "note":  "SÉRIE INSTITUTIONS 4/4 sur le créneau du mardi. Contenu a produire (aucun fichier source a ce jour). | 27/10/2026 (intervention-manuelle, decision de Jean-Michel) : serie Institutions decalee d une semaine apres la perte du mardi 27/10 (pipeline bloque du 16 au 27/10). I1 03/11, I2 10/11, I3 17/11, I4 24/11. Le 8/8 de la serie 2 est conserve pour plus tard (validation v-2026-10-13-01 close). | SUJET ARRETE le 27/10/2026 par Jean-Michel (en session, intervention-manuelle). Le projet est financé : commencent le reste à charge à couvrir, les dépenses rejetées à l\u0027audit, les jalons contractuels, les indicateurs à produire, la clôture à documenter. Une subvention obtenue et mal exécutée coûte plus cher qu\u0027une subvention refusée. Épisode-pont vers Performance, il referme la série. CTA : revue de portefeuille. Source : PLAN-COMMUNICATION-INSTITUTIONS.md par.8 (PerfEco Consulting NC\\Perfeco-EU Institutions). Onze lignes rouges du par.6 obligatoires avant mise en file. | 18/11/2026 (intervention-manuelle, décision de Jean-Michel, v-2026-11-13-01 option 1) : glissement — reprise au premier épisode non publié (créneau précédemment : Post long / carrousel)",
+                             "note":  "SÉRIE INSTITUTIONS 4/4 sur le créneau du mardi. Contenu a produire (aucun fichier source a ce jour). | 27/10/2026 (intervention-manuelle, decision de Jean-Michel) : serie Institutions decalee d une semaine apres la perte du mardi 27/10 (pipeline bloque du 16 au 27/10). I1 03/11, I2 10/11, I3 17/11, I4 24/11. Le 8/8 de la serie 2 est conserve pour plus tard (validation v-2026-10-13-01 close). | SUJET ARRETE le 27/10/2026 par Jean-Michel (en session, intervention-manuelle). Le projet est financé : commencent le reste à charge à couvrir, les dépenses rejetées à l\u0027audit, les jalons contractuels, les indicateurs à produire, la clôture à documenter. Une subvention obtenue et mal exécutée coûte plus cher qu\u0027une subvention refusée. Épisode-pont vers Performance, il referme la série. CTA : revue de portefeuille. Source : PLAN-COMMUNICATION-INSTITUTIONS.md par.8 (PerfEco Consulting NC\\Perfeco-EU Institutions). Onze lignes rouges du par.6 obligatoires avant mise en file. | 18/11/2026 (intervention-manuelle, décision de Jean-Michel, v-2026-11-13-01 option 1) : glissement — reprise au premier épisode non publié (créneau précédemment : Post long / carrousel) | 30/11/2026 : produit par la routine cloud creation-mardi-cloud le 2026-11-30 (mode production) : carrousel 6 visuels W50 + variante Facebook 4:5 + carré (W50/00-facebook-carre-apres-laccord.png), articles perfeco.nc FR/EN (apres-laccord-du-financeur / after-the-funder-says-yes), bloc wordpress (slug apres-laccord-du-financeur, catégorie 11). Staging mardi-W50-pret.json, à basculer après la publication du 01/12.",
                              "axe":  "institutions",
                              "canaux":  [
                                             "linkedin_company",
                                             "linkedin_perso",
                                             "facebook"
                                         ],
-                             "semaine":  null
+                             "semaine":  "W50"
                          },
                          {
                              "id":  "2026-12-10-jeudi",
