@@ -105,8 +105,10 @@ jobs:
           }' > facebook.json
           cat facebook.json
           jq -r '.erreurs[]' facebook.json | while read -r e; do echo "::warning title=Facebook::$e"; done
-          # Échec seulement si l'essentiel manque (abonnés ET posts) ; les indicateurs de page sont facultatifs.
-          jq -e '(.fan_count != null) and ((.erreurs | map(select(startswith("posts"))) | length) == 0)' facebook.json >/dev/null
+          # Échec seulement si le nombre d'abonnés manque. Le détail des posts exige l'autorisation
+          # « pages_read_user_content » (absente du jeton au 30/11/2026) : simple avertissement,
+          # pour ne pas déclencher un mail d'échec chaque semaine.
+          jq -e '.fan_count != null' facebook.json >/dev/null
 
       - name: Assembler et pousser le fichier de résultats
         if: always()
