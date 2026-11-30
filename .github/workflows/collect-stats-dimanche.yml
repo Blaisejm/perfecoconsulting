@@ -56,26 +56,51 @@ jobs:
         continue-on-error: true
         env:
           GA4_SERVICE_ACCOUNT_JSON: ${{ secrets.GA4_SERVICE_ACCOUNT_JSON }}
-        run: node scripts/ga4-report.cjs > ga4.json && cat ga4.json
+        # 30/11/2026 : les erreurs de Google étaient converties en « 0 session » sans alerte
+        # (8 semaines à 0 sur les deux sites). Elles sont maintenant écrites dans ga4.json
+        # (champ « erreur ») et font échouer l'étape.
+        run: |
+          node scripts/ga4-report.cjs > ga4.json; CODE=$?
+          cat ga4.json
+          jq -r '[.ga4_perfeco.erreur, .ga4_perfsystemique.erreur, .error] | map(select(. != null)) | .[]' ga4.json \
+            | while read -r e; do echo "::error title=GA4::$e"; done
+          exit $CODE
 
-      - name: Facebook — fan_count + insights page (niveau officiel API)
+      - name: Facebook — abonnés, engagement des posts de la semaine (API officielle)
         id: facebook
         continue-on-error: true
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        # 30/11/2026 : `curl -sf` masquait les erreurs, et les indicateurs de page demandés ne sont
+        # plus fournis par Meta → 0 en silence. On garde la réponse d'erreur exacte, et on relève
+        # l'engagement post par post (réactions, commentaires, partages), qui reste disponible.
         run: |
-          PAGE_ID="552866114572775"
-          PAGE_INFO=$(curl -sf "https://graph.facebook.com/v20.0/$PAGE_ID?fields=fan_count,name&access_token=$FB_PAGE_TOKEN" || echo "{}")
-          INSIGHTS=$(curl -sf "https://graph.facebook.com/v20.0/$PAGE_ID/insights?metric=page_post_engagements,page_views_total&period=week&access_token=$FB_PAGE_TOKEN" || echo "{}")
-
-          FAN_COUNT=$(echo "$PAGE_INFO" | jq '.fan_count // 0')
-          ENGAGEMENTS=$(echo "$INSIGHTS" | jq '[.data[]? | select(.name=="page_post_engagements") | .values[-1].value][0] // 0')
-          VIEWS=$(echo "$INSIGHTS" | jq '[.data[]? | select(.name=="page_views_total") | .values[-1].value][0] // 0')
-
-          jq -n --argjson fan "$FAN_COUNT" --argjson eng "$ENGAGEMENTS" --argjson views "$VIEWS" \
-            '{fan_count: $fan, page_post_engagements_week: $eng, page_views_week: $views}' > facebook.json
-
+          set -uo pipefail
+          PAGE_ID="552866114572775"; V="v19.0"
+          G() { curl -s "https://graph.facebook.com/$V/$1&access_token=$FB_PAGE_TOKEN"; }
+          PAGE_INFO=$(G "$PAGE_ID?fields=fan_count,followers_count,name")
+          DEPUIS=$(date -u -d '8 days ago' +%s)
+          POSTS=$(G "$PAGE_ID/posts?fields=id,created_time,message,permalink_url,reactions.summary(true).limit(0),comments.summary(true).limit(0),shares&since=$DEPUIS&limit=25")
+          INSIGHTS=$(G "$PAGE_ID/insights?metric=page_post_engagements,page_views_total&period=week")
+          jq -n --argjson p "$PAGE_INFO" --argjson posts "$POSTS" --argjson ins "$INSIGHTS" '{
+            fan_count: ($p.fan_count // null),
+            followers_count: ($p.followers_count // null),
+            posts_semaine: [ $posts.data[]? | {
+              date: .created_time, lien: .permalink_url,
+              debut: ((.message // "") | .[0:90]),
+              reactions: (.reactions.summary.total_count // 0),
+              commentaires: (.comments.summary.total_count // 0),
+              partages: (.shares.count // 0) } ],
+            page_post_engagements_week: ([ $ins.data[]? | select(.name=="page_post_engagements") | .values[-1].value ][0] // null),
+            page_views_week: ([ $ins.data[]? | select(.name=="page_views_total") | .values[-1].value ][0] // null),
+            erreurs: ([ ($p.error.message // empty | "page : " + .),
+                        ($posts.error.message // empty | "posts : " + .),
+                        ($ins.error.message // empty | "insights (indicateurs de page) : " + .) ])
+          }' > facebook.json
           cat facebook.json
+          jq -r '.erreurs[]' facebook.json | while read -r e; do echo "::warning title=Facebook::$e"; done
+          # Échec seulement si l'essentiel manque (abonnés ET posts) ; les indicateurs de page sont facultatifs.
+          jq -e '(.fan_count != null) and ((.erreurs | map(select(startswith("posts"))) | length) == 0)' facebook.json >/dev/null
 
       - name: Assembler et pousser le fichier de résultats
         if: always()

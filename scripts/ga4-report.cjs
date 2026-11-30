@@ -77,6 +77,16 @@ async function getSiteStats(token, propertyId) {
     dateRanges: [{ startDate: '7daysAgo', endDate: 'yesterday' }],
     metrics: [{ name: 'sessions' }, { name: 'activeUsers' }, { name: 'screenPageViews' }, { name: 'bounceRate' }]
   });
+  // 30/11/2026 : une réponse d'erreur de Google (droits, propriété inconnue…) donnait « 0 session »
+  // en silence pendant des semaines. On l'enregistre désormais telle quelle, et l'étape échoue.
+  if (main && main.error) {
+    stats.erreur = `${main.error.code || ''} ${main.error.status || ''} ${String(main.error.message || '').slice(0, 300)}`.trim();
+    return stats;
+  }
+  if (typeof main !== 'object' || main === null) {
+    stats.erreur = `réponse illisible : ${String(main).slice(0, 200)}`;
+    return stats;
+  }
   if (main.rows && main.rows[0]) {
     const r = main.rows[0].metricValues;
     stats.sessions = parseInt(r[0].value, 10);
@@ -109,8 +119,13 @@ async function getSiteStats(token, propertyId) {
     const perfeco = await getSiteStats(token, PROPERTY_PERFECO);
     const perfsystemique = await getSiteStats(token, PROPERTY_PERFSYSTEMIQUE);
     console.log(JSON.stringify({ ga4_perfeco: perfeco, ga4_perfsystemique: perfsystemique }));
+    for (const [nom, s] of [['perfeco.nc', perfeco], ['perfsystemique.fr', perfsystemique]]) {
+      if (s.erreur) console.error(`::error title=GA4 ${nom}::${s.erreur}`);
+    }
+    if (perfeco.erreur || perfsystemique.erreur) process.exitCode = 1;
   } catch (err) {
     console.error('ERREUR GA4 (non bloquant) :', err.message);
     console.log(JSON.stringify({ ga4_perfeco: null, ga4_perfsystemique: null, error: err.message }));
+    process.exitCode = 1;
   }
 })();
