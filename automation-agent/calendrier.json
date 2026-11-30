@@ -239,7 +239,7 @@
       "note": "filet independant de Cowork - sa panne serait silencieuse, d'ou le controle de fraicheur. ECHEC VOLONTAIRE : ce workflow sort en failure quand son controle trouve une anomalie de CONTENU (c'est ainsi qu'il notifie) - un failure signifie 'il a trouve quelque chose', pas 'il est casse'. Ajoute a la surveillance le 24/08/2026"
     },
     "shadow-vendredi-veille-eco.yml": {
-      "cadence": "hebdomadaire (cron 0 21 * * 2 = mercredi 08h00 NC)",
+      "cadence": "a la main uniquement depuis le 30/11/2026 (passage automatique du mercredi retire, decision JM : essai devenu inutile, creation-vendredi-cloud en production)",
       "publie": false,
       "note": "ESSAI - ne publie rien, ni webhook ni git push ni automation-queue (verifie dans le fichier le 24/08/2026). Banc d'essai de la production par cle API. Ajoute a la surveillance le 24/08/2026"
     },
