@@ -1172,7 +1172,7 @@
                              "date_nc":  "2026-12-01",
                              "heure_nc":  "11:00",
                              "format":  "mardi",
-                             "statut":  "en_file",
+                             "statut":  "echeance_depassee",
                              "source":  "automation-queue/mardi.json",
                              "bascule":  null,
                              "preuve":  null,
@@ -1231,8 +1231,8 @@
                              "date_nc":  "2026-12-08",
                              "heure_nc":  "11:00",
                              "format":  "mardi",
-                             "statut":  "en_staging",
-                             "source":  "automation-queue/mardi-W50-pret.json",
+                             "statut":  "en_file",
+                             "source":  "automation-queue/mardi.json",
                              "bascule":  null,
                              "preuve":  null,
                              "libelle":  "Post long / carrousel — Institutions 4/4",
@@ -2981,6 +2981,6 @@
                          }
                      ],
     "_derniere_revue":  "2026-09-22",
-    "derniere_maj":  "2026-12-01",
+    "derniere_maj":  "2026-12-02",
     "_horizon":  "2027-06-01"
 }
