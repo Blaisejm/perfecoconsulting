@@ -1283,18 +1283,18 @@
                              "heure_nc":  "11:00",
                              "format":  "vendredi",
                              "libelle":  "Veille économique NC",
-                             "sujet":  "à définir",
-                             "semaine":  null,
+                             "sujet":  "IEOM : défaillances d'entreprises -14,4 % en un an en NC (340 à fin septembre 2026) — sortir du mode crise : trier les règles d'urgence, un seuil de dépense sans signature",
+                             "semaine":  "W50",
                              "canaux":  [
                                             "linkedin_company",
                                             "linkedin_perso",
                                             "facebook"
                                         ],
                              "statut":  "prevu",
-                             "source":  null,
+                             "source":  "automation-queue/vendredi-2026-12-11-pret.json",
                              "bascule":  null,
                              "preuve":  null,
-                             "note":  "Veille économique du vendredi — format, sourçage (IEOM/ISEE verifie a la source) et gabarit INCHANGÉS. Produit par mercredi-creation, partie V. La campagne dédiée Performance occupe le créneau du JEUDI, pas celui-ci.",
+                             "note":  "Veille économique du vendredi — format, sourçage (IEOM/ISEE verifie a la source) et gabarit INCHANGÉS. | 02/12/2026 : produit par la routine cloud creation-vendredi-cloud le 2026-12-02 (production). Sources : IEOM, Les défaillances d'entreprises dans les Outre-mer T3 2026 (publiée le 30/11/2026) ; ISEE, Conjoncture économique T3 2026 (30/11/2026). Staging vendredi-2026-12-11-pret.json, images slides/W50/00-facebook-regles-de-crise.png et 00-facebook-carre-regles-de-crise.png (photo banque w37-slide5-ecrire-decision-01).",
                              "axe":  "performance"
                          },
                          {

@@ -48,5 +48,10 @@
     "photo": "w38-cover-priorites-comex-01.jpg",
     "date_prevue": "2026-12-08",
     "format": "mardi"
-  }
+  },
+    {
+        "photo": "w37-slide5-ecrire-decision-01.jpg",
+        "date_prevue": "2026-12-11",
+        "format": "vendredi"
+    }
 ]
