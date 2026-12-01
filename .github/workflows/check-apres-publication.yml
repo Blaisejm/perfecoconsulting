@@ -12,6 +12,21 @@ on:
     - cron: '13 6 * * 1,2,3,4,5,6'  # Lun→Sam 17h13 NC — secours
     - cron: '13 9 * * 1,2,3,4,5,6'  # Lun→Sam 20h13 NC — verdict
   workflow_dispatch:
+  # 02/12/2026 (feu vert de Jean-Michel : « Oui, fiabilise ») — CONTRÔLE ANTICIPÉ.
+  # Le mardi 01/12, les trois créneaux ci-dessus sont tous partis en retard. Le lendemain
+  # matin, bascule-stagings avait déjà remplacé mardi.json par la semaine suivante : le
+  # verdict n'a jamais été rendu et l'échéance est restée « dépassée » alors que les 3 canaux
+  # étaient servis. Désormais le contrôle part aussi 10 min après la FIN de chaque
+  # publication, à l'heure où elle se termine (le déclencheur cloud de 10h45 la lance à l'heure).
+  # Les créneaux horaires restent le filet de sécurité. Voir le job « attendre » et ANTICIPE.
+  # ⚠️ Ces noms doivent rester identiques au champ `name:` des workflows de publication.
+  workflow_run:
+    workflows:
+      - "PerfEco — Publication mardi (carrousel : Company + Facebook + profil perso, tout publié directement)"
+      - "PerfEco — Publication jeudi (post court, webhook unique)"
+      - "PerfEco — Publication vendredi (veille économique, webhook unique)"
+      - "PerfEco — Republication Facebook (samedi, reprise du jeudi)"
+    types: [completed]
 
 # Écriture nécessaire depuis le 13/09/2026 : ce workflow clôt désormais l'échéance
 # dans automation-agent/publications.json quand la publication est confirmée.
@@ -57,13 +72,37 @@ permissions:
 
 # Ajouté le 18/11/2026 (diffusion 100 % cloud, étape 1) — Écrit et pousse publications.json : un seul écrivain du dépôt à la fois (remplace verrou.ps1 côté cloud).
 # cancel-in-progress: false = le run suivant ATTEND, il n'annule jamais celui en cours.
-concurrency:
-  group: perfeco-depot
-  cancel-in-progress: false
+# 02/12/2026 : le groupe passe du niveau workflow au job « check », pour que l'attente de
+# 10 min du contrôle anticipé ne bloque pas les autres écrivains du dépôt.
 
 jobs:
-  check:
+  # Contrôle anticipé : laisser à Make, Facebook et WordPress (article planifié 11h03) le
+  # temps de finir. Sans objet pour les créneaux horaires et les lancements manuels.
+  attendre:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion != 'cancelled' && github.event.workflow_run.conclusion != 'skipped')
     runs-on: ubuntu-latest
+    steps:
+      - name: Attendre que les canaux aient fini (contrôle anticipé seulement)
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_run" ]; then
+            echo "Contrôle anticipé après « ${{ github.event.workflow_run.name }} » (${{ github.event.workflow_run.conclusion }}) : attente de 10 min."
+            sleep 600
+          else
+            echo "Déclenchement ${{ github.event_name }} : pas d'attente."
+          fi
+
+  check:
+    needs: attendre
+    runs-on: ubuntu-latest
+    concurrency:
+      group: perfeco-depot
+      cancel-in-progress: false
+    env:
+      # Contrôle anticipé : un échec n'envoie pas de mail et ne pose pas le verdict. Les
+      # créneaux horaires refont alors le contrôle et rendent le verdict définitif (un article
+      # WordPress en retard de quelques minutes ne doit pas déclencher une fausse alerte).
+      # Un vrai échec de publication est déjà signalé par le workflow de publication lui-même.
+      ANTICIPE: ${{ github.event_name == 'workflow_run' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -483,7 +522,13 @@ jobs:
           fi
 
       - name: Noter le verdict (un seul par publication, les créneaux suivants s'arrêtent)
-        if: always() && steps.day.outputs.publication == 'true'
+        # Contrôle anticipé : verdict posé seulement si tout est confirmé (sinon les créneaux horaires refont le contrôle).
+        if: >-
+          always() && steps.day.outputs.publication == 'true' &&
+          (github.event_name != 'workflow_run' || (
+            steps.fb_check.outcome != 'failure' && steps.wp_check.outcome != 'failure' &&
+            steps.wp_jeudi_check.outcome != 'failure' && steps.perfeco_nc_check.outcome != 'failure' &&
+            steps.social_publisher_check.outcome != 'failure'))
         run: bash scripts/fenetre-controle.sh verdict "${{ steps.day.outputs.format }}" "${{ steps.day.outputs.today_nc }}" poser
 
       - name: Résumé
@@ -499,6 +544,10 @@ jobs:
             echo "::warning::La publication est confirmée mais la clôture du registre a échoué — l'échéance reste ouverte et check-preparation-contenu la signalera. À clore à la main : python3 automation-agent/clore-publication.py <date> <mardi|jeudi|vendredi> \"<preuve>\""
           fi
           if [ "${{ steps.fb_check.outcome }}" = "failure" ] || [ "${{ steps.wp_check.outcome }}" = "failure" ] || [ "${{ steps.wp_jeudi_check.outcome }}" = "failure" ] || [ "${{ steps.perfeco_nc_check.outcome }}" = "failure" ] || [ "${{ steps.social_publisher_check.outcome }}" = "failure" ]; then
+            if [ "$ANTICIPE" = "true" ]; then
+              echo "::warning title=Contrôle anticipé::au moins une publication n'est pas encore confirmée 10 min après la fin du workflow — pas de verdict, les créneaux de 14h13 / 17h13 / 20h13 NC refont le contrôle."
+              exit 0
+            fi
             echo "::error::Au moins une publication attendue aujourd'hui n'est PAS confirmée visible — vérifier manuellement et corriger si besoin."
             exit 1
           fi
