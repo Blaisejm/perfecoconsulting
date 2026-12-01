@@ -1252,7 +1252,7 @@
                              "heure_nc":  "11:00",
                              "format":  "jeudi",
                              "statut":  "prevu",
-                             "source":  "Comm \u0026 Marketing/Communation V2/Octobre 26 — mis au format 1200x1500 le 22/09/2026",
+                             "source":  "automation-queue/jeudi-W50-pret.json",
                              "bascule":  null,
                              "preuve":  null,
                              "arbitrage":  {
@@ -1269,13 +1269,13 @@
                                            },
                              "libelle":  "Campagne dédiée 7/10 — Mieux travailler ensemble",
                              "sujet":  "Aider les collaborateurs à produire un travail plus fiable",
-                             "note":  "CAMPAGNE DÉDIÉE Performance — créneau reserve du jeudi (décision de Jean-Michel du 15/09/2026). Ordre naturel 1/10 a 10/10. Gabarit gabarit-v2-performance.html (bandeau #163D78, accent #FBAA16), texte en \"situation -\u003e conséquence -\u003e méthode -\u003e résultat -\u003e invitation\". Détail : REFERENTIEL-V2-PERFORMANCE.md §4. | CANAUX CORRIGES le 23/09/2026 : le creneau du JEUDI part sur LinkedIn Company + LinkedIn PROFIL PERSO depuis la decision de Jean-Michel du 15/09/2026. Facebook ne recoit plus rien le jeudi (suffixe -NOFB envoye par publish-jeudi-post-court.yml) : il recoit le meme contenu le SAMEDI a 15h30 via publish-samedi-republication-facebook.yml. L\u0027entree portait encore linkedin_company+facebook, heritage d\u0027avant le 15/09. Correction documentaire : aucun automatisme ne derive son comportement de ce champ (seul le controle d\u0027espacement le lit, et il n\u0027y cherche que linkedin_company). | 18/11/2026 (intervention-manuelle, décision de Jean-Michel, v-2026-11-13-01 option 1) : glissement — reprise au premier épisode non publié (créneau précédemment : Campagne dédiée 10/10 — Prouver les résultats — DERNIÈRE de la campagne)",
+                             "note":  "CAMPAGNE DÉDIÉE Performance — créneau reserve du jeudi (décision de Jean-Michel du 15/09/2026). Ordre naturel 1/10 a 10/10. Gabarit gabarit-v2-performance.html (bandeau #163D78, accent #FBAA16), texte en \"situation -\u003e conséquence -\u003e méthode -\u003e résultat -\u003e invitation\". Détail : REFERENTIEL-V2-PERFORMANCE.md §4. | CANAUX CORRIGES le 23/09/2026 : le creneau du JEUDI part sur LinkedIn Company + LinkedIn PROFIL PERSO depuis la decision de Jean-Michel du 15/09/2026. Facebook ne recoit plus rien le jeudi (suffixe -NOFB envoye par publish-jeudi-post-court.yml) : il recoit le meme contenu le SAMEDI a 15h30 via publish-samedi-republication-facebook.yml. L\u0027entree portait encore linkedin_company+facebook, heritage d\u0027avant le 15/09. Correction documentaire : aucun automatisme ne derive son comportement de ce champ (seul le controle d\u0027espacement le lit, et il n\u0027y cherche que linkedin_company). | 18/11/2026 (intervention-manuelle, décision de Jean-Michel, v-2026-11-13-01 option 1) : glissement — reprise au premier épisode non publié (créneau précédemment : Campagne dédiée 10/10 — Prouver les résultats — DERNIÈRE de la campagne) | 02/12/2026 : produit par la routine cloud creation-jeudi-cloud le 2026-12-02 (staging automation-queue/jeudi-W50-pret.json, visuel public/slides/W50/v2-07-montrer-un-travail-reussi.png, carré Facebook 00-facebook-carre-travail-reussi.png, article perfsystemique.fr slug aider-les-collaborateurs-a-produire-un-travail-plus-fiable).",
                              "axe":  "performance",
                              "canaux":  [
                                             "linkedin_company",
                                             "linkedin_perso"
                                         ],
-                             "semaine":  null
+                             "semaine":  "W50"
                          },
                          {
                              "id":  "2026-12-11-vendredi",
