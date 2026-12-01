@@ -204,6 +204,18 @@
    "date_rediffusion": "proposé le 25/11/2026",
    "statut": "Proposé — en attente d'arbitrage JMB",
    "commentaire": "Routine veille-editoriale-comex-mercredi (W48). IMAGE NON GÉNÉRÉE : erreur 400 « model gpt-image-1 does not exist ». Contrôle LinkedIn en ligne impossible (login requis, Chrome non connecté). Relais HR Dive 18/11/2026."
+  },
+  {
+   "date_reperage": "02/12/2026",
+   "source": "IEOM (IEDOM-IEOM) — Note « Les défaillances d'entreprises dans les Outre-mer, 3e trimestre 2026 » (novembre 2026)",
+   "langue": "Français",
+   "theme": "Climat économique NC/PF — défaillances d'entreprises ; angle trésorerie (anticiper pendant l'accalmie)",
+   "resume": "Sur un an à fin septembre 2026, les défaillances d'entreprises reculent de 14,4 % en Nouvelle-Calédonie (340 procédures contre 397), deuxième trimestre consécutif de baisse, touchant presque tous les secteurs. Elles progressent de 6,4 % en Polynésie française (166), de 13,1 % sur l'ensemble des Outre-mer (3 055) et de 4,4 % en France entière (71 139).",
+   "lien": "https://www.ieom.fr/Les-defaillances-des-entreprises-ultramarines-3eme-trimestre-2026",
+   "canal": "Les trois (LinkedIn Page + LinkedIn perso + Facebook)",
+   "date_rediffusion": "proposé le 02/12/2026",
+   "statut": "Proposé — en attente d'arbitrage JMB",
+   "commentaire": "Routine veille-editoriale-comex-cloud (W49). Image : https://www.perfeco.nc/slides/generes/comex-2026-12-02.png. Chiffres vérifiés dans le PDF IEOM d'origine (ieo-ied_-_entreprises_-_defaillances_2026_t3.pdf). Anomalie : réseau de la session limité (mckinsey.com, bain.com, deloitte.com, pwc.com, hbr.org, gartner.com, ey.com, bcg.com… refusés par le proxy) : sources anglophones non vérifiables, d'où le choix d'une source NC/PF. Point de vigilance : le pipeline publie un autre contenu IEOM (surendettement) le 04/12 ; créneau suggéré à partir du 09/12."
   }
  ]
 }
