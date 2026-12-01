@@ -211,6 +211,18 @@
       "cadence": "hebdomadaire (jeudi 11h00 NC) + run mercredi sans publication (decalages feries)",
       "publie": true
     },
+    "bascule-stagings.yml": {
+      "cadence": "quotidienne (05h30 et 13h30 NC) : bascule un staging *-pret.json vers la file de publication",
+      "publie": false
+    },
+    "generer-image.yml": {
+      "cadence": "a la demande (push dans automation-agent/demandes-images/), images des routines cloud",
+      "publie": false
+    },
+    "rattrapage-republication-facebook.yml": {
+      "cadence": "ponctuelle (push de automation-agent/rattrapage-facebook.json) : rattrapage de la republication Facebook du samedi",
+      "publie": true
+    },
     "publish-vendredi-veille-eco.yml": {
       "cadence": "hebdomadaire (vendredi 11h00 NC)",
       "publie": true

@@ -1172,10 +1172,10 @@
                              "date_nc":  "2026-12-01",
                              "heure_nc":  "11:00",
                              "format":  "mardi",
-                             "statut":  "echeance_depassee",
+                             "statut":  "publie",
                              "source":  "automation-queue/mardi.json",
                              "bascule":  null,
-                             "preuve":  null,
+                             "preuve":  "Verifie a la main le 02/12/2026 sur les 3 pages : LinkedIn Company (post du 01/12, page 105618350), LinkedIn perso urn:li:ugcPost:7533319072860585984 (carrousel PDF 6 pages), Facebook 552866114572775_122207197634748730 (00:00:04 UTC) ; run 46539559594 vert. Controle automatique jamais rendu : crons de check-apres-publication du 01/12 en retard, file mardi.json basculee sur W50 avant le controle",
                              "libelle":  "Post long / carrousel — Institutions 3/4",
                              "sujet":  "Vu de l\u0027intérieur : comment un financeur lit un dossier",
                              "note":  "SÉRIE INSTITUTIONS 3/4 sur le créneau du mardi. Contenu a produire (aucun fichier source a ce jour). | 27/10/2026 (intervention-manuelle, decision de Jean-Michel) : serie Institutions decalee d une semaine apres la perte du mardi 27/10 (pipeline bloque du 16 au 27/10). I1 03/11, I2 10/11, I3 17/11, I4 24/11. Le 8/8 de la serie 2 est conserve pour plus tard (validation v-2026-10-13-01 close). | SUJET ARRETE le 27/10/2026 par Jean-Michel (en session, intervention-manuelle). Ce qu\u0027un évaluateur ouvre en premier, ce qui fait écarter une candidature en deux minutes, la différence entre une note de concept qui passe le premier filtre et une qui n\u0027y arrive pas, ce que le comité ne met jamais par écrit. Raconté comme un métier (biographie et pratique), jamais comme un résultat obtenu. AUCUN CTA, volontairement : un épisode par bloc sans appel à l\u0027action rend les autres crédibles. Un mémo vocal de JM sur canal perfeco-institutions enrichirait fortement l\u0027épisode. Source : PLAN-COMMUNICATION-INSTITUTIONS.md par.8 (PerfEco Consulting NC\\Perfeco-EU Institutions). Onze lignes rouges du par.6 obligatoires avant mise en file. | 18/11/2026 (intervention-manuelle, décision de Jean-Michel, v-2026-11-13-01 option 1) : glissement — reprise au premier épisode non publié (créneau précédemment : Post long / carrousel) | 22/11/2026 : PRODUIT par la ROUTINE CLOUD creation-mardi-cloud (ombre du 22/11, branche ombre/mardi-2026-12-01), validé par Jean-Michel (« Oui, en production ») après corrections : accroche de l\u0027article WordPress réécrite (relecteur indépendant 4/4/4/4/5, PUBLIABLE), voile de la version 4:5 éclairci, variante Facebook CARRÉE (W49/00-facebook-carre-financeur-lit-dossier.png, Facebook en direct, Make en -NOFB), titre du document PDF du profil renseigné. Carrousel 6 visuels W49 (photos de la banque groupe-comex-reunion-01, w33-slide3-revue-documents-01, w34-slide3-table-travail-01). Entrées des pages index (ressources.astro, en/resources.astro) à ajouter APRÈS la création locale du 23/11. Staging mardi-W49-pret.json, mis en place par intervention-manuelle-cloud.",
@@ -2981,6 +2981,6 @@
                          }
                      ],
     "_derniere_revue":  "2026-09-22",
-    "derniere_maj":  "2026-12-02",
+    "derniere_maj":  "2026-12-01",
     "_horizon":  "2027-06-01"
 }
