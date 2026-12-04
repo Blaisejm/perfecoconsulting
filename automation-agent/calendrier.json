@@ -230,7 +230,9 @@
     "publish-samedi-republication-facebook.yml": {
       "cadence": "hebdomadaire (samedi, cron 30 4 * * 6)",
       "publie": true,
-      "note": "reprise Facebook du jeudi, filtre Make FBONLY - surveille depuis le 21/08/2026"
+      "note": "reprise Facebook du jeudi, filtre Make FBONLY - surveille depuis le 21/08/2026",
+      "acquitte_runs": [46142349143],
+      "acquitte_note": "samedi 28/11 : crons partis trop tard, republication rattrapee le 29/11 (rattrapage-facebook.json) ; disparait au premier samedi reussi (05/12)."
     },
     "check-avant-publication.yml": {
       "cadence": "hebdomadaire (veille de publication)",
@@ -289,7 +291,8 @@
     "creation-vendredi-ombre.yml": {
       "cadence": "push (mode OMBRE, ne publie rien, pousse sur branche ombre/vendredi-*)",
       "publie": false,
-      "note": "Ajoute le 25/11/2026. Creation cloud de la veille eco du vendredi par Agent SDK, en essai. Un echec n'est jamais une publication perdue : information, pas urgence. Dernier run failure le 21/11 (push)."
+      "note": "Ajoute le 25/11/2026. Creation cloud de la veille eco du vendredi par Agent SDK, en essai. Un echec n'est jamais une publication perdue : information, pas urgence. Dernier run failure le 21/11 (push).",
+      "essai": true
     },
     "diagnostic-acces.yml": {
       "cadence": "manuel / push sur ses propres fichiers (ESSAI ou diagnostic lecture seule)",

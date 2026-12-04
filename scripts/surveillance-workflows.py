@@ -91,8 +91,14 @@ else:
                 anomalies.append(('anomalie', f, f"aucun run depuis {age:.0f} h (seuil {seuil} h) : le cron ne se déclenche plus (workflow désactivé pour inactivité ?).", runs[0]['html_url'], []))
         if not dernier or dernier['conclusion'] != 'failure':
             continue
+        # 04/12/2026 : un échec déjà examiné et traité est inscrit dans calendrier.json
+        # (acquitte_runs = ids de runs) : il passe en information au lieu de rouvrir une
+        # issue chaque jour jusqu'au prochain run réussi (issues #25 et #27).
+        if str(dernier['id']) in {str(x) for x in conf.get('acquitte_runs', [])}:
+            infos.append(('info', f, f"dernier échec déjà traité : {conf.get('acquitte_note', 'acquitté')}", dernier['html_url'], []))
+            continue
         notes = annotations(dernier['id'])
-        if f.startswith('shadow-'):
+        if f.startswith('shadow-') or conf.get('essai'):
             infos.append(('info', f, 'essai sans publication en échec (information, rien de perdu).', dernier['html_url'], notes))
         elif f == 'check-syntaxe.yml':
             anomalies.append(('bloquant', f, 'BLOQUANT : le pipeline ne serait pas exécutable en l\'état (erreur de syntaxe au dernier push).', dernier['html_url'], notes))

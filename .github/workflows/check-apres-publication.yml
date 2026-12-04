@@ -12,6 +12,15 @@ on:
     - cron: '13 6 * * 1,2,3,4,5,6'  # Lun→Sam 17h13 NC — secours
     - cron: '13 9 * * 1,2,3,4,5,6'  # Lun→Sam 20h13 NC — verdict
   workflow_dispatch:
+    # 04/12/2026 : le relais de 10h45 (declencheur-publication.yml) lance ce contrôle avec
+    # anticipe=true. Une publication lancée par le GITHUB_TOKEN ne déclenche PAS workflow_run
+    # (règle GitHub) : vendredi 04/12, publiée par le relais, aucun contrôle anticipé n'est
+    # parti ; jeudi 03/12 il était parti parce que c'est le run cron qui avait publié.
+    inputs:
+      anticipe:
+        description: "Contrôle anticipé : attendre 11h12 NC, pas de mail en cas d'échec"
+        type: boolean
+        default: false
   # 02/12/2026 (feu vert de Jean-Michel : « Oui, fiabilise ») — CONTRÔLE ANTICIPÉ.
   # Le mardi 01/12, les trois créneaux ci-dessus sont tous partis en retard. Le lendemain
   # matin, bascule-stagings avait déjà remplacé mardi.json par la semaine suivante : le
@@ -84,7 +93,13 @@ jobs:
     steps:
       - name: Attendre que les canaux aient fini (contrôle anticipé seulement)
         run: |
-          if [ "${{ github.event_name }}" = "workflow_run" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ format('{0}', inputs.anticipe) }}" = "true" ]; then
+            # Lancé par le relais vers 10h46 NC : attendre 11h12 NC (publication 11h00 + marge), 40 min au plus.
+            CIBLE=$(TZ=Pacific/Noumea date -d "$(TZ=Pacific/Noumea date +%Y-%m-%d) 11:12" +%s); NOW=$(date +%s)
+            D=$(( CIBLE - NOW )); [ "$D" -lt 0 ] && D=0; [ "$D" -gt 2400 ] && D=2400
+            echo "Contrôle anticipé lancé par le relais de 10h45 : attente de $D s (jusqu'à 11h12 NC)."
+            sleep "$D"
+          elif [ "${{ github.event_name }}" = "workflow_run" ]; then
             echo "Contrôle anticipé après « ${{ github.event.workflow_run.name }} » (${{ github.event.workflow_run.conclusion }}) : attente de 10 min."
             sleep 600
           else
@@ -102,7 +117,7 @@ jobs:
       # créneaux horaires refont alors le contrôle et rendent le verdict définitif (un article
       # WordPress en retard de quelques minutes ne doit pas déclencher une fausse alerte).
       # Un vrai échec de publication est déjà signalé par le workflow de publication lui-même.
-      ANTICIPE: ${{ github.event_name == 'workflow_run' }}
+      ANTICIPE: ${{ github.event_name == 'workflow_run' || format('{0}', inputs.anticipe) == 'true' }}
     steps:
       - uses: actions/checkout@v4
 
