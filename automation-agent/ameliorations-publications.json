@@ -216,7 +216,7 @@
       "constat": "« Une étape en moins, ce sont des heures rendues aux équipes, tous les mois, sans investissement. » : promesse non étayée (« tous les mois », « sans investissement ») qu'un DAF ne croit pas, et aucun geste concret.",
       "recommandation": "Remplacer par un geste mesurable : « Une étape en moins, c'est du temps rendu à chaque passage du dossier. Mesurez-le sur le vôtre. » Ne jamais promettre de gain chiffré sans source.",
       "preuve": "relecteur indépendant du 22/11 (verdict À RETOUCHER), texte publié LinkedIn Company 19/11, dernière ligne du bloc 7",
-      "statut": "applique",
+      "statut": "clos",
       "applique_dans": "mardi-2026-11-24",
       "occurrences": 1,
       "historique": [
@@ -234,8 +234,14 @@
           "le": "2026-11-23T09:11:23+11:00",
           "evenement": "applique",
           "detail": "mardi-2026-11-24 : Aucune promesse de gain : formule autorisée sur l'absence de garantie, gestes mesurables (dix lignes, un nom, une date)"
+        },
+        {
+          "le": "2026-12-06T09:10:29+11:00",
+          "evenement": "verifie_corrige",
+          "detail": "Phrase « Une étape en moins, ce sont des heures rendues... » absente du post perso du 24/11 (Sept questions avant de chercher un financement) lu en ligne le 06/12 ; version Company du 24/11 non relue (hors page visible)"
         }
-      ]
+      ],
+      "clos_le": "2026-12-06T09:10:29+11:00"
     },
     {
       "id": "A-2026-11-22-05",
@@ -483,7 +489,7 @@
       "constat": "Visuels carrés Facebook (mardi 24/11 et jeudi 26/11) : environ le quart bas de l'image est un aplat bleu vide entre le sous-titre et le logo, alors que la photo est reléguée en haut et rognée (front coupé sur le jeudi). Le logo est lisible (≈20 %) mais flotte seul.",
       "recommandation": "Dans la variante carrée : photo sur 55 à 60 % de la hauteur (visages entiers), titre et sous-titre juste dessous, logo à 8 % du bas ; aucune zone vide supérieure à 10 % de la hauteur.",
       "preuve": "00-facebook-carre-sept-questions.png et 00-facebook-carre-traiter-la-cause.png (2400x2400), zone y 1500-1700 vide",
-      "statut": "ouvert",
+      "statut": "rouvert",
       "applique_dans": null,
       "occurrences": 1,
       "historique": [
@@ -491,6 +497,11 @@
           "le": "2026-11-29T09:32:13+11:00",
           "evenement": "ouvert",
           "detail": "Visuels carrés Facebook (mardi 24/11 et jeudi 26/11) : environ le quart bas de l'image est un aplat bleu vide entre le sous-titre et le logo, alors que la photo est reléguée en haut et rognée (front coupé sur le jeudi). Le logo est lisible (≈20 %) mais flotte seul."
+        },
+        {
+          "le": "2026-12-06T09:10:29+11:00",
+          "evenement": "rouvert",
+          "detail": "Encore visible le 06/12 sur les carrés Facebook du 03-05/12 : photo en haut, aplat bleu vide d'environ 25 % entre le sous-titre et le logo"
         }
       ]
     },
@@ -508,7 +519,7 @@
       "constat": "Visuel V2 4:5 du jeudi (v2-05-traiter-la-cause.png) : seule la 1re ligne du titre est grasse ; « PAS SEULEMENT LE SYMPTÔME » est en graisse fine, en capitales, et se lit mal sur téléphone ; les 20 % du bas sont vides ; le logo est dans une pastille blanche qui jure avec le logo blanc direct des autres visuels.",
       "recommandation": "Gabarit V2 : tout le titre en graisse ≥ 700 (la couleur or suffit à distinguer la 2e partie), casse normale comme sur le carré, logo blanc direct sans pastille, bloc titre centré verticalement dans l'aplat.",
       "preuve": "v2-05-traiter-la-cause.png (2400x3000) comparé à 00-facebook-carre-traiter-la-cause.png du même post",
-      "statut": "ouvert",
+      "statut": "rouvert",
       "applique_dans": null,
       "occurrences": 1,
       "historique": [
@@ -516,6 +527,11 @@
           "le": "2026-11-29T09:32:13+11:00",
           "evenement": "ouvert",
           "detail": "Visuel V2 4:5 du jeudi (v2-05-traiter-la-cause.png) : seule la 1re ligne du titre est grasse ; « PAS SEULEMENT LE SYMPTÔME » est en graisse fine, en capitales, et se lit mal sur téléphone ; les 20 % du bas sont vides ; le logo est dans une pastille blanche qui jure avec le logo blanc direct des autres visuels."
+        },
+        {
+          "le": "2026-12-06T09:10:29+11:00",
+          "evenement": "rouvert",
+          "detail": "Encore visible le 06/12 sur v2-06 du jeudi 03/12 : seul « NUMÉRISER, » est en gras, le reste en graisse fine capitales, logo dans une pastille blanche, bas vide"
         }
       ]
     },
@@ -541,6 +557,160 @@
           "le": "2026-11-29T09:32:14+11:00",
           "evenement": "ouvert",
           "detail": "Couverture du carrousel du 24/11 : le voile bleu est si opaque que les quatre personnes ne se devinent plus ; la couverture ressemble à un aplat, et le sous-titre se coupe en 2 lignes dont la dernière « sur chacune. » est isolée."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-12-06-01",
+      "constate_le": "2026-12-06T09:10:23+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-12-04-vendredi",
+      "canal": "linkedin_company",
+      "categorie": "langue",
+      "priorite": "haute",
+      "formats": [
+        "vendredi",
+        "jeudi"
+      ],
+      "constat": "Vendredi 04/12, version Company : « Ma recommandation cette semaine : écrivez sur une page votre règle d'avance sur salaire. » La Company parle à la première personne du singulier, comme le profil perso. Jeudi et vendredi, les textes Company et perso sont identiques mot pour mot.",
+      "recommandation": "La Company écrit « Notre recommandation » / « Nous » ; le profil perso garde « Ma » / « Je ». Produire deux versions du texte, au minimum sur la phrase du conseil et l'ouverture.",
+      "preuve": "LinkedIn Company 04/12 : 🔑 « Ma recommandation cette semaine » ; texte perso identique",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-06T09:10:23+11:00",
+          "evenement": "ouvert",
+          "detail": "Vendredi 04/12, version Company : « Ma recommandation cette semaine : écrivez sur une page votre règle d'avance sur salaire. » La Company parle à la première personne du singulier, comme le profil perso. Jeudi et vendredi, les textes Company et perso sont identiques mot pour mot."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-12-06-02",
+      "constate_le": "2026-12-06T09:10:23+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-12-04-vendredi",
+      "canal": "facebook",
+      "categorie": "accroche",
+      "priorite": "haute",
+      "formats": [
+        "jeudi",
+        "vendredi"
+      ],
+      "constat": "Facebook coupe l'aperçu au milieu d'un mot : vendredi « …concernent peut-ê… En voir plus », samedi (reprise jeudi) « …chaque not… En voir plus ». La première phrase dépasse la longueur d'aperçu.",
+      "recommandation": "Sur Facebook, la 1re phrase tient en 110 caractères maximum, suivie d'un retour à la ligne ; mettre le chiffre ou la scène avant le complément (« …peut-être vos salariés » passe après le saut de ligne).",
+      "preuve": "Page PerfEco Consulting NC, publications du 04/12 et 05/12",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-06T09:10:23+11:00",
+          "evenement": "ouvert",
+          "detail": "Facebook coupe l'aperçu au milieu d'un mot : vendredi « …concernent peut-ê… En voir plus », samedi (reprise jeudi) « …chaque not… En voir plus ». La première phrase dépasse la longueur d'aperçu."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-12-06-03",
+      "constate_le": "2026-12-06T09:10:23+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-12-01-mardi",
+      "canal": "linkedin_perso",
+      "categorie": "typographie",
+      "priorite": "haute",
+      "formats": [
+        "mardi"
+      ],
+      "constat": "Carrousel du 01/12 (pages 2 à 5) : le texte courant fait environ 1,5 % de la hauteur de la page et les cartes occupent 70 % de la surface ; sur téléphone (360 px) il passe sous 8 px ; la page 5 a des cartes qui recouvrent la photo, elle-même sombre.",
+      "recommandation": "Texte courant des pages du carrousel à 3 % de la hauteur minimum (≈ 28 px sur 1080), 4 lignes de texte maximum par carte, pas de photo derrière une carte de texte.",
+      "preuve": "Pages 2-5 du carrousel « Comment un financeur lit votre dossier » (6 pages)",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-06T09:10:23+11:00",
+          "evenement": "ouvert",
+          "detail": "Carrousel du 01/12 (pages 2 à 5) : le texte courant fait environ 1,5 % de la hauteur de la page et les cartes occupent 70 % de la surface ; sur téléphone (360 px) il passe sous 8 px ; la page 5 a des cartes qui recouvrent la photo, elle-même sombre."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-12-06-04",
+      "constate_le": "2026-12-06T09:10:23+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-12-04-vendredi",
+      "canal": "tous",
+      "categorie": "langue",
+      "priorite": "haute",
+      "formats": [
+        "jeudi",
+        "vendredi"
+      ],
+      "constat": "Tics d'écriture du relecteur indépendant : chute en « Et… » (jeudi « Et c'est lui qu'on accuse », vendredi « Et chaque demande remonte »), enchaînement ✅ compliment puis ⚠️ défaut identique, « Écrivez sur une page… » et « Annoncez-la à toute l'équipe » dans les deux posts, chute qui répète l'accroche (« saisir chaque note deux fois »). Vendredi : le bloc 🔑 porte 4 idées en 5 phrases et « Rappelez-y » n'a pas de référent.",
+      "recommandation": "Une idée par paragraphe (découper le 🔑 en deux), supprimer toute chute qui répète l'accroche, varier le geste de conseil d'un post à l'autre (écrire, fixer, demander, mesurer) et remplacer « Et… » en début de phrase par une phrase complète.",
+      "preuve": "Posts du 03/12 et du 04/12, notes relecteur : vendredi 3/5 clarté et naturel, verdict À RETOUCHER",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-06T09:10:23+11:00",
+          "evenement": "ouvert",
+          "detail": "Tics d'écriture du relecteur indépendant : chute en « Et… » (jeudi « Et c'est lui qu'on accuse », vendredi « Et chaque demande remonte »), enchaînement ✅ compliment puis ⚠️ défaut identique, « Écrivez sur une page… » et « Annoncez-la à toute l'équipe » dans les deux posts, chute qui répète l'accroche (« saisir chaque note deux fois »). Vendredi : le bloc 🔑 porte 4 idées en 5 phrases et « Rappelez-y » n'a pas de référent."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-12-06-05",
+      "constate_le": "2026-12-06T09:10:23+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-12-01-mardi",
+      "canal": "tous",
+      "categorie": "langue",
+      "priorite": "moyenne",
+      "formats": [
+        "mardi"
+      ],
+      "constat": "« Peu de porteurs de projet le savent. » (formule creuse) ; « Elle n'apparaît dans aucun courrier de refus. Le comité y répond en regardant le calendrier, celui que l'évaluateur a déjà ouvert. » (obscur, deux négations) ; « ② Une action n'a pas de dépense, ou une dépense n'a pas d'action. »",
+      "recommandation": "Supprimer les piques implicites (« peu le savent ») ; écrire les listes de défauts en groupes nominaux affirmatifs (« Une action sans ligne de dépense ») ; pas de proposition relative qui renvoie à une phrase précédente.",
+      "preuve": "Version perso du 01/12, relecteur : naturel 3/5, verdict À RETOUCHER",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-06T09:10:23+11:00",
+          "evenement": "ouvert",
+          "detail": "« Peu de porteurs de projet le savent. » (formule creuse) ; « Elle n'apparaît dans aucun courrier de refus. Le comité y répond en regardant le calendrier, celui que l'évaluateur a déjà ouvert. » (obscur, deux négations) ; « ② Une action n'a pas de dépense, ou une dépense n'a pas d'action. »"
+        }
+      ]
+    },
+    {
+      "id": "A-2026-12-06-06",
+      "constate_le": "2026-12-06T09:10:29+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-12-03-jeudi",
+      "canal": "tous",
+      "categorie": "technique",
+      "priorite": "moyenne",
+      "formats": [
+        "jeudi",
+        "mardi"
+      ],
+      "constat": "Articles perfsystemique.fr du 01/12 (id 169) et du 03/12 (id 171) : featured_media = 0 (aucune image à la une), aucune image ni lien cliquable dans le corps ; l'article du 01/12 ne mentionne ni perfeco.nc ni contact@perfeco.nc.",
+      "recommandation": "Chaque article WordPress : image à la une posée (featured_media), lien vers l'article perfeco.nc et appel à l'action avec contact@perfeco.nc en pied de texte.",
+      "preuve": "API REST wp/v2/posts/169 et 171, le 06/12/2026",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-06T09:10:29+11:00",
+          "evenement": "ouvert",
+          "detail": "Articles perfsystemique.fr du 01/12 (id 169) et du 03/12 (id 171) : featured_media = 0 (aucune image à la une), aucune image ni lien cliquable dans le corps ; l'article du 01/12 ne mentionne ni perfeco.nc ni contact@perfeco.nc."
         }
       ]
     }

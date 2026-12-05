@@ -1251,8 +1251,8 @@
                              "date_nc":  "2026-12-10",
                              "heure_nc":  "11:00",
                              "format":  "jeudi",
-                             "statut":  "en_staging",
-                             "source":  "automation-queue/jeudi-W50-pret.json",
+                             "statut":  "en_file",
+                             "source":  "automation-queue/jeudi.json",
                              "bascule":  null,
                              "preuve":  null,
                              "arbitrage":  {
@@ -2981,6 +2981,6 @@
                          }
                      ],
     "_derniere_revue":  "2026-09-22",
-    "derniere_maj":  "2026-12-05",
+    "derniere_maj":  "2026-12-06",
     "_horizon":  "2027-06-01"
 }
