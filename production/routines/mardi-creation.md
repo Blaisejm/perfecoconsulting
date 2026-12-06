@@ -53,11 +53,17 @@
 - **Typographie et lisibilité** (règles de Jean-Michel, non négociables) : couverture `.main-title`
   64 px / 900, `.subtitle` 24 px / 600 ; logo 150 px sur fond sombre (filtre blanc), 130 px sur fond
   clair, toujours `https://www.perfeco.nc/logo-perfeco.svg` ; marge latérale ≥ 96 px ; `&nbsp;` dans les
-  nombres et avant `%` ; aucun emoji dans le HTML ; encadré conseil dominant (`.callout p` 29 px / 800 /
+  nombres et avant `%` ; aucun emoji dans le HTML ; encadré conseil dominant (`.callout p` 34 px / 800 /
   `#001D9F`, bordure 9 px) ; une seule négation par phrase ; un visuel se lit sans traduction (pas de
   « capacité, pilotage, arbitrage, alignement, levier » ; ni Go/No-Go, PMO, note de concept, reste à
   charge, portage) ; `<br>` aux frontières de sens, jamais un petit mot isolé ; aucune slide à plus de
   40 % de blanc ; couleurs `#001D9F`, `#FBAA16`, `#163D78`, `#EDF4FF` seulement.
+- **Texte courant lisible sur téléphone** (point A-2026-12-06-03, 06/12/2026) : chapeaux, textes des
+  cartes et questions de diagnostic à **30 px minimum** (le modèle est déjà réglé ; une slide de 1200 px
+  s'affiche sur ~360 px : 30 px deviennent 9 px). Le contrôle éditorial (règle §9) bloque en dessous.
+  Si une slide déborde ou qu'un encadré est coupé en bas : **couper du texte ou alléger une carte,
+  jamais réduire la police**. Vérifie sur chaque PNG que le dernier encadré et le pied de page sont
+  entiers.
 - **Zone sûre (couverture ET variante Facebook)** : titre et logo dans le carré central, 170 px libres en
   haut et en bas, marge latérale ≥ 176 px (la mosaïque LinkedIn coupe 140 px de chaque côté), titre
   centré, un seul titre dominant, sous-titre en blanc plein ou en or.
@@ -120,6 +126,14 @@ des articles et l'article WordPress ; **retouche et remesure jusqu'à 4 partout*
 Contrôle : date = mardi de la cible ; 7 PNG présents, relus, aperçus vérifiés ; 6 `image_urls` dans
 l'ordre ; articles FR et EN et index ; bloc `wordpress` complet ; relecture ≥ 4 partout ; **aucune règle
 ni aucun nom confidentiel dans les fichiers produits** (relis-les dans ce but).
+
+**Aperçu Facebook et voix (06/12/2026, points A-2026-12-06-01 et 02)** : le PREMIER PARAGRAPHE de
+`social_post.message` (jusqu'au premier saut de ligne) fait **150 caractères au plus** et forme une
+accroche complète — Facebook coupe l'aperçu vers le 165e caractère, au milieu d'un mot. Et
+`social_post.message` part sur la page Company : le cabinet parle en **« nous »** (« Notre conseil »,
+« Ce que nous vous recommandons »), jamais « je » ni « ma recommandation » ; le « je » est réservé
+au profil personnel. Puis lance `node scripts/controle-editorial.mjs sortie/automation-queue/mardi-W<SS>-pret.json sortie/visuel/carousel-<slug>.html` : **aucune erreur**
+(règles aperçu, voix, §9) ; corrige et relance tant qu'il en reste.
 
 Rapport : cible et axe ; textes (Company, perso) ; articles (titres, slugs, mots) ; relecture (notes
 finales) ; visuel (photos choisies, aperçus) ; améliorations appliquées ; points d'attention.

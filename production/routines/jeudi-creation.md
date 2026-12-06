@@ -138,6 +138,14 @@ Contrôle : `date_prevue` = le jeudi du registre ; post réel ; bloc `wordpress`
 5 parties, slug libre et sans accent, extrait accentué, catégorie 10/11) ; PNG présent et relu ;
 relecture FR faite (ou dite non faite).
 
+**Aperçu Facebook et voix (06/12/2026, points A-2026-12-06-01 et 02)** : le PREMIER PARAGRAPHE de
+`social_post.message` (jusqu'au premier saut de ligne) fait **150 caractères au plus** et forme une
+accroche complète — Facebook coupe l'aperçu vers le 165e caractère, au milieu d'un mot. Le post part
+sur la page Company : le cabinet parle en **« nous »** (« Notre conseil », « Ce que nous vous
+recommandons »), jamais « je » ni « ma recommandation ». Puis lance
+`node scripts/controle-editorial.mjs sortie/automation-queue/jeudi-<date>-pret.json` : **aucune erreur**
+(règles aperçu, voix) ; corrige et relance tant qu'il en reste.
+
 Termine par ce rapport (il devient l'issue GitHub du run) :
 
 ```

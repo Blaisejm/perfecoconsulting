@@ -122,6 +122,14 @@ Relis-le avec `python3 -c "import json;d=json.load(open(...));print(len(d['socia
 Contrôle : `date_prevue` = le vendredi du registre ; texte réel avec source citée ; couple
 indicateur + angle jamais traité ; 2 PNG présents et relus ; relecture FR faite (ou dite non faite).
 
+**Aperçu Facebook et voix (06/12/2026, points A-2026-12-06-01 et 02)** : le PREMIER PARAGRAPHE du
+texte (jusqu'au premier saut de ligne) fait **150 caractères au plus** et forme une accroche complète —
+Facebook coupe l'aperçu vers le 165e caractère, au milieu d'un mot. Le texte part sur la page Company :
+le cabinet parle en **« nous »** (« Notre conseil », « Ce que nous vous recommandons »), jamais « je »
+ni « ma recommandation ». Puis lance
+`node scripts/controle-editorial.mjs sortie/automation-queue/vendredi-<date>-pret.json` : **aucune
+erreur** (règles aperçu, voix) ; corrige et relance tant qu'il en reste.
+
 Termine ta réponse par ce rapport (il devient l'issue GitHub du run) :
 
 ```

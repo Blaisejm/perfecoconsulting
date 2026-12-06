@@ -249,6 +249,23 @@ function regles2et4(html, fichier) {
   if (conseil?.taille && courant?.taille && conseil.taille <= courant.taille) {
     err(fichier, '§4', `L'encadré conseil (${conseil.taille}px) n'est pas plus grand que le texte courant (${courant.taille}px). Le conseil est la raison d'être de la slide : il doit dominer.`, `${conseil.sel} vs ${courant.sel}`);
   }
+
+  // §9 (06/12/2026, revue qualité A-2026-12-06-03) — texte courant lisible sur téléphone.
+  // Slide de 1200 px affichée sur ~360 px : 30 px deviennent 9 px, le minimum lisible.
+  // Le carrousel du 01/12 était à 23-26 px (7 à 8 px sur téléphone). Si ça ne tient pas,
+  // couper du texte ou alléger une carte, jamais réduire la police.
+  for (const [motif, quoi] of [
+    [/\.item \.text\b/, 'texte des cartes'],
+    [/\.index-desc\b/, 'texte des cartes'],
+    [/\.slide-content \.lead\b/, 'chapeau de slide'],
+    [/\.slide-diag \.lead\b/, 'chapeau de la slide diagnostic'],
+    [/\.q-text\b/, 'questions de diagnostic'],
+  ]) {
+    const t = trouver(r, motif);
+    if (t?.taille && t.taille < 30) {
+      err(fichier, '§9', `${quoi} à ${t.taille}px : moins de 9 px sur un téléphone. Minimum 30 px ; si le contenu ne tient plus, couper du texte, jamais réduire la police.`, t.sel);
+    }
+  }
 }
 
 /* ─────────── ANTI-DOUBLON — « même indicateur ET même angle » ───────────
@@ -708,6 +725,20 @@ function traiterJson(chemin) {
     const avecMarqueur = lignes.filter(l => /\p{Extended_Pictographic}|[▪️①-⑳1-9]️?⃣/u.test(l)).length;
     if (lignes.length >= 6 && avecMarqueur / lignes.length < 0.33) {
       avert(nom, 'emojis', `Densité de marqueurs faible : ${avecMarqueur} lignes sur ${lignes.length}. La règle demande un marqueur par idée.`, null);
+    }
+    // 06/12/2026 (revue qualité A-2026-12-06-02) : Facebook coupe l'aperçu vers le
+    // 165e caractère (mesuré : 167 le 04/12, 168 le 05/12), au milieu d'un mot. Le premier
+    // paragraphe doit tenir en entier dans l'aperçu : 150 caractères au plus.
+    const premier = (msg.split('\n').find(l => l.trim()) || '').trim();
+    const long = [...premier].length;
+    if (long > 150) {
+      err(nom, 'aperçu', `Premier paragraphe de ${long} caractères : Facebook le coupe vers 165, au milieu d'un mot. Le ramener à 150 au plus (une accroche complète, puis un saut de ligne).`, premier.slice(0, 90));
+    }
+    // 06/12/2026 (revue qualité A-2026-12-06-01) : social_post part sur la page Company
+    // (et Facebook) : le cabinet parle en « nous ». Le « je » est réservé à linkedin_profil.
+    const je = msg.match(/(?<![\p{L}'’])(je|j['’]|ma recommandation|mon conseil)(?![\p{L}])/iu);
+    if (je) {
+      err(nom, 'voix', `« ${je[0]} » dans le texte de la page Company : le cabinet parle en « nous » (« Notre conseil », « Ce que nous vous recommandons »). Le « je » est réservé au profil personnel.`, msg.slice(Math.max(0, je.index - 30), je.index + 50));
     }
   }
 }

@@ -21,6 +21,9 @@
 - Faire réfléchir
 - Rester crédible
 - Style COMEX : sobre, orienté résultats
+- **Page Company et Facebook : le cabinet parle en « nous »** (« Notre conseil », « Ce que nous vous recommandons ») ; le « je » est réservé au profil personnel (06/12/2026)
+- **Aperçu Facebook** : le premier paragraphe d'un post fait 150 caractères au plus et forme une accroche complète — Facebook coupe vers le 165e caractère, au milieu d'un mot (06/12/2026)
+- **Carrousels** : texte courant (chapeaux, cartes, questions) à 30 px minimum sur une slide de 1200 px ; si ça ne tient pas, couper du texte, jamais réduire la police (06/12/2026)
 
 ---
 
