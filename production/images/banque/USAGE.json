@@ -58,5 +58,20 @@
     "photo": "veille-eco-w36-transmission-savoir-01.jpg",
     "date_prevue": "2026-12-10",
     "format": "jeudi"
+  },
+  {
+    "photo": "w41-slide5-point-semaine-01.jpg",
+    "date_prevue": "2026-12-15",
+    "format": "mardi"
+  },
+  {
+    "photo": "w39-slide3-tour-de-table-01.jpg",
+    "date_prevue": "2026-12-15",
+    "format": "mardi"
+  },
+  {
+    "photo": "w35-slide5-point-court-01.jpg",
+    "date_prevue": "2026-12-15",
+    "format": "mardi"
   }
 ]

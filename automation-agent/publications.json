@@ -1303,19 +1303,19 @@
                              "heure_nc":  "11:00",
                              "format":  "mardi",
                              "statut":  "prevu",
-                             "source":  null,
+                             "source":  "automation-queue/mardi-W51-pret.json",
                              "bascule":  null,
                              "preuve":  null,
                              "libelle":  "Post long / carrousel — Série 2, épisode 8/8 (fin de série)",
                              "sujet":  "Installer le rythme durablement (synthèse + CTA)",
-                             "note":  "Rythme hebdomadaire NORMAL rétabli le 15/09/2026 (2e décision de Jean-Michel le même jour) : l\u0027alternance une semaine sur deux est SUPPRIMÉE. Chaque semaine est identique — mardi post long/série, jeudi post court/campagne dédiée, vendredi post court/veille éco. | 18/11/2026 (intervention-manuelle, décision de Jean-Michel, v-2026-11-13-01 option 1) : glissement — reprise au premier épisode non publié : 8/8 de la série 2 placé après I4 (24/11 I2, 01/12 I3, 08/12 I4, 15/12 8/8).",
+                             "note":  "Rythme hebdomadaire NORMAL rétabli le 15/09/2026 (2e décision de Jean-Michel le même jour) : l\u0027alternance une semaine sur deux est SUPPRIMÉE. Chaque semaine est identique — mardi post long/série, jeudi post court/campagne dédiée, vendredi post court/veille éco. | 18/11/2026 (intervention-manuelle, décision de Jean-Michel, v-2026-11-13-01 option 1) : glissement — reprise au premier épisode non publié : 8/8 de la série 2 placé après I4 (24/11 I2, 01/12 I3, 08/12 I4, 15/12 8/8). | 07/12/2026 : produit par la routine cloud creation-mardi-cloud le 2026-12-07 (staging automation-queue/mardi-W51-pret.json, slides public/slides/W51, articles installer-le-rythme-durablement / keeping-the-rhythm-going).",
                              "axe":  "performance",
                              "canaux":  [
                                             "linkedin_company",
                                             "linkedin_perso",
                                             "facebook"
                                         ],
-                             "semaine":  null,
+                             "semaine":  "W51",
                              "arbitrage":  {
                                                "echeance":  "2026-11-23",
                                                "question":  "[Mis à jour le 18/11/2026 par le glissement : I3 occupe le 01/12, I4 le 08/12, la 8/8 le 15/12 ; la question porte désormais sur les mardis APRÈS le 15/12.] Le creneau du MARDI n\u0027a plus aucun contenu defini a partir du 01/12/2026 : la serie Institutions se termine le 24/11 (4/4, decalee d\u0027une semaine apres la perte du 27/10). Mardis vides : 01/12, 08/12, 15/12, 22/12, 29/12. L\u0027episode 8/8 de la SERIE 2 \u0027Installer le rythme durablement\u0027 est CONSERVE (decision JM du 27/10) et attend un mardi. Option 1 (RECOMMANDEE) : 8/8 le 01/12, puis une SERIE 3 de 8 episodes sur un theme du cadrage COMEX jamais traite en serie - tresorerie/marges, ou competences/succession. Option 2 : 8/8 le 01/12 puis des hors-series independants. Option 3 : prolonger la serie Institutions. DEFAUT sans reponse : option 1 avec tresorerie/marges. (Arbitrage ouvert le 22/09 par perfeco-revue-semestrielle sur le 24/11, deplace et reformule le 27/10 par intervention-manuelle.)",

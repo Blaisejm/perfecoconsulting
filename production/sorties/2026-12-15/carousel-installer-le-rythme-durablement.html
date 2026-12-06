@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Carrousel W51 — Installer le rythme durablement (Le Rythme de Pilotage 8/8)</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Poppins', 'Arial', sans-serif; background: #d0d0d0; }
+
+  .slide {
+    width: 1200px;
+    height: 1500px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    margin: 24px auto;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.22);
+  }
+
+  /* 06/12/2026 : texte courant à 30 px minimum (A-2026-12-06-03). Si une slide déborde : couper du texte, jamais réduire la police. */
+  /* SLIDE 1 — Couverture en ZONE SÛRE (règle du 18/11/2026) : tout dans le carré central,
+     170 px libres en haut et en bas, 176 px de marge latérale, titre centré, un seul titre. */
+  .slide-1 { background: #001D9F; }
+  .slide-1 .bg-photo { position: absolute; inset: 0; z-index: 0; }
+  .slide-1 .bg-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block; }
+  .slide-1 .bg-gradient {
+    position: absolute; inset: 0; z-index: 1;
+    background: radial-gradient(ellipse 66% 40% at 50% 50%, rgba(0,29,159,0.93) 0%, rgba(0,29,159,0.84) 60%, rgba(0,29,159,0.30) 100%);
+  }
+  .slide-1 .content {
+    position: relative; z-index: 2; display: flex; flex-direction: column; height: 100%;
+    padding: 170px 176px; align-items: center; justify-content: center; text-align: center;
+  }
+  .slide-1 .logo-zone img { height: 150px; filter: brightness(0) invert(1); object-fit: contain; }
+  .slide-1 .serie-badge {
+    display: inline-block; background: rgba(251,170,22,0.18); border: 1px solid rgba(251,170,22,0.6); color: #FBAA16;
+    font-size: 16px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; padding: 9px 22px; border-radius: 100px;
+    margin-top: 40px;
+  }
+  .slide-1 .main-title { font-size: 64px; font-weight: 900; color: #FFFFFF; line-height: 1.18; letter-spacing: -0.5px; margin-top: 44px; }
+  .slide-1 .main-title .accent { color: #FBAA16; }
+  .slide-1 .subtitle { font-size: 24px; font-weight: 600; color: #FFFFFF; line-height: 1.6; margin-top: 30px; }
+  .slide-1 .slide-num { position: absolute; bottom: 52px; right: 60px; font-size: 13px; color: rgba(255,255,255,0.35); font-weight: 700; letter-spacing: 3px; z-index: 2; }
+
+  /* SLIDES CONTENU (2, 3, 4) — fond blanc */
+  .slide-content { background: #FFFFFF; color: #163D78; flex-direction: column; }
+  .slide-content .top-bar { display: flex; justify-content: space-between; align-items: center; padding: 44px 96px 0; flex-shrink: 0; }
+  .slide-content .logo-zone img { height: 130px; object-fit: contain; }
+  .slide-content .slide-num { font-size: 14px; color: #163D78; opacity: 0.4; font-weight: 700; letter-spacing: 3px; }
+  .slide-content .deco-bar { height: 5px; background: linear-gradient(to right, #001D9F 0%, #FBAA16 50%, transparent 100%); margin: 28px 96px 0; border-radius: 3px; }
+  .slide-content .slide-tag {
+    display: inline-block; background: #EDF4FF; color: #001D9F; font-size: 14px; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 1.5px; padding: 8px 20px; border-radius: 100px; margin: 28px 96px 0; align-self: flex-start;
+  }
+  .slide-content h2 { font-size: 48px; font-weight: 900; color: #001D9F; line-height: 1.15; padding: 18px 96px 0; letter-spacing: -0.5px; }
+  .slide-content h2 .accent { color: #FBAA16; }
+  .slide-content .lead { font-size: 30px; color: #163D78; padding: 16px 96px 0; line-height: 1.5; }
+  /* Encadrés conseil — DOIVENT dominer la slide (règle du 17/08/2026) */
+  .callout { margin: 30px 96px 12px; background: #EDF4FF; border-left: 9px solid #001D9F; border-radius: 0 14px 14px 0; padding: 30px 36px; box-shadow: 0 3px 14px rgba(0,29,159,0.10); }
+  .callout-label { font-size: 18px; font-weight: 900; text-transform: uppercase; letter-spacing: 2px; color: #001D9F; margin-bottom: 12px; }
+  .callout p { font-size: 34px; color: #001D9F; line-height: 1.42; font-weight: 800; }
+  .item-list { padding: 34px 96px 0; display: flex; flex-direction: column; gap: 22px; flex: 1; justify-content: space-between; }
+  .item { display: flex; align-items: flex-start; gap: 20px; padding: 26px 30px; background: #FFFFFF; border-radius: 14px; border: 2px solid #EDF4FF; }
+  .item.featured { background: #EDF4FF; }
+  .item .icon { width: 52px; height: 52px; background: #001D9F; border-radius: 11px; display: flex; align-items: center; justify-content: center; font-size: 26px; flex-shrink: 0; color: #FFFFFF; font-weight: 900; }
+  .item .icon.gold { background: #FBAA16; color: #001D9F; }
+  .item .label { font-size: 24px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: #001D9F; margin-bottom: 6px; }
+  .item .text { font-size: 31px; color: #163D78; line-height: 1.4; }
+  .slide-content .bottom-bar { margin-top: auto; padding: 24px 96px 40px; border-top: 2px solid #EDF4FF; display: flex; align-items: center; justify-content: space-between; flex-shrink: 0; }
+  .slide-content .bottom-bar .url { font-size: 14px; color: #163D78; opacity: 0.6; font-weight: 500; }
+  .slide-content .bottom-bar .series { font-size: 14px; color: #001D9F; font-weight: 700; letter-spacing: 0.5px; }
+
+  /* Cartes (slide 2) */
+  .index-list { padding: 34px 96px 0; display: flex; flex-direction: column; gap: 24px; flex: 1; justify-content: space-between; }
+  .index-card { background: #FFFFFF; border: 2px solid #EDF4FF; border-left: 6px solid #001D9F; border-radius: 0 14px 14px 0; padding: 34px 36px; }
+  .index-card .index-name { font-size: 33px; font-weight: 800; color: #001D9F; margin-bottom: 10px; }
+  .index-card .index-desc { font-size: 31px; color: #163D78; line-height: 1.45; }
+
+  /* Bande photo (slide 3) */
+  .photo-strip { margin: 30px 96px 0; flex: 1; min-height: 300px; border-radius: 14px; overflow: hidden; }
+  .photo-strip img { width: 100%; height: 100%; object-fit: cover; object-position: center 45%; display: block; }
+
+  /* SLIDE 5 — Diagnostic, photo en fond bas */
+  .slide-diag { background: #FFFFFF; flex-direction: column; }
+  .slide-diag .top-bar { display: flex; justify-content: space-between; align-items: center; padding: 44px 96px 0; flex-shrink: 0; position: relative; z-index: 2; }
+  .slide-diag .logo-zone img { height: 130px; object-fit: contain; }
+  .slide-diag .slide-num { font-size: 14px; color: #163D78; opacity: 0.4; font-weight: 700; letter-spacing: 3px; }
+  .slide-diag .deco-bar { height: 5px; background: linear-gradient(to right, #001D9F, #FBAA16, transparent); margin: 28px 96px 0; border-radius: 3px; position: relative; z-index: 2; }
+  .slide-diag .bg-photo-bottom { position: absolute; bottom: 0; left: 0; right: 0; height: 640px; z-index: 0; overflow: hidden; }
+  .slide-diag .bg-photo-bottom img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; display: block; filter: saturate(0.7) brightness(0.85); }
+  .slide-diag .bg-photo-bottom::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 200px; background: linear-gradient(to bottom, #FFFFFF, transparent); z-index: 1; }
+  .slide-diag .bg-photo-bottom::after { content: ''; position: absolute; inset: 0; background: rgba(0,29,159,0.42); z-index: 1; }
+  .slide-diag .content { position: relative; z-index: 2; display: flex; flex-direction: column; flex: 1; padding: 0 96px; }
+  .slide-diag .slide-tag { display: inline-block; background: #EDF4FF; color: #001D9F; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; padding: 8px 20px; border-radius: 100px; margin-top: 26px; align-self: flex-start; }
+  .slide-diag h2 { font-size: 48px; font-weight: 900; color: #001D9F; line-height: 1.15; margin-top: 18px; letter-spacing: -0.5px; }
+  .slide-diag h2 .accent { color: #FBAA16; }
+  .slide-diag .lead { font-size: 30px; color: #163D78; line-height: 1.5; margin-top: 12px; }
+  .slide-diag .diag-questions { display: flex; flex-direction: column; gap: 16px; margin-top: 24px; }
+  .slide-diag .diag-q { background: rgba(255,255,255,0.97); border-left: 5px solid #001D9F; border-radius: 0 12px 12px 0; padding: 20px 24px; box-shadow: 0 2px 12px rgba(0,29,159,0.08); }
+  .slide-diag .diag-q .q-label { font-size: 18px; font-weight: 800; text-transform: uppercase; letter-spacing: 1.2px; color: #001D9F; margin-bottom: 6px; }
+  .slide-diag .diag-q .q-text { font-size: 30px; color: #163D78; line-height: 1.42; font-weight: 600; }
+  .slide-diag .diag-q.gold-q { border-left-color: #FBAA16; }
+  .slide-diag .diag-callout { margin-top: 22px; background: rgba(255,255,255,0.98); border: 2px solid rgba(251,170,22,0.65); border-left: 9px solid #FBAA16; border-radius: 0 14px 14px 0; padding: 26px 30px; font-size: 32px; color: #001D9F; line-height: 1.42; font-weight: 800; box-shadow: 0 3px 16px rgba(251,170,22,0.22); }
+  .slide-diag .bottom-bar { position: relative; z-index: 2; margin-top: auto; padding: 20px 96px 36px; display: flex; align-items: center; justify-content: space-between; }
+  .slide-diag .bottom-bar .url { font-size: 14px; color: rgba(255,255,255,0.8); font-weight: 500; }
+  .slide-diag .bottom-bar .series { font-size: 14px; color: #FFFFFF; font-weight: 700; }
+
+  /* SLIDE 6 — Conclusion et appel à l'action (fin de série : Diagnostic stratégique 60 minutes) */
+  .slide-6 { background: linear-gradient(155deg, #163D78 0%, #001D9F 70%); color: #FFFFFF; flex-direction: column; }
+  .slide-6 .top-bar { display: flex; justify-content: space-between; align-items: center; padding: 52px 96px 0; }
+  .slide-6 .logo-zone img { height: 150px; filter: brightness(0) invert(1); object-fit: contain; }
+  .slide-6 .slide-num { font-size: 14px; color: rgba(255,255,255,0.35); font-weight: 700; letter-spacing: 3px; }
+  .slide-6 .deco-bar { height: 4px; background: linear-gradient(to right, #FBAA16, rgba(251,170,22,0.2), transparent); margin: 36px 96px 0; border-radius: 3px; }
+  .slide-6 .cta-title { font-size: 66px; font-weight: 900; line-height: 1.15; padding: 100px 96px 0; letter-spacing: -1px; }
+  .slide-6 .cta-title .gold { color: #FBAA16; }
+  .slide-6 .cta-sub { font-size: 32px; color: #FFFFFF; padding: 34px 96px 0; line-height: 1.5; font-weight: 600; }
+  .slide-6 .cta-checks { padding: 70px 96px 0; display: flex; flex-direction: column; gap: 46px; }
+  .slide-6 .check { display: flex; align-items: center; gap: 20px; font-size: 30px; color: rgba(255,255,255,0.92); }
+  .slide-6 .dot { width: 11px; height: 11px; background: #FBAA16; border-radius: 50%; flex-shrink: 0; }
+  .slide-6 .next-box { margin: 96px 96px 0; background: rgba(251,170,22,0.1); border: 1px solid rgba(251,170,22,0.35); border-radius: 18px; padding: 38px 36px; }
+  .slide-6 .next-label { font-size: 16px; color: #FBAA16; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 12px; }
+  .slide-6 .next-info { font-size: 34px; color: #FFFFFF; font-weight: 700; line-height: 1.45; }
+  .slide-6 .next-url { font-size: 22px; color: #FBAA16; margin-top: 10px; }
+  .slide-6 .bottom-bar { margin-top: auto; padding: 0 96px 48px; display: flex; align-items: center; justify-content: space-between; }
+  .slide-6 .series-label { font-size: 14px; color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 2px; }
+
+  /* ZONE SÛRE FACEBOOK — variante couverture (00-facebook), polices agrandies, logo inchangé.
+     Règle du 18/11/2026 : tout dans le carré central, 170 px libres en haut et en bas,
+     marge latérale >= 176 px, titre centré, un seul titre dominant, sous-titre en blanc plein. */
+  .slide-fb .content { padding: 170px 176px; }
+  .slide-fb .serie-badge { font-size: 18px; margin-top: 36px; }
+  .slide-fb .main-title { font-size: 92px; line-height: 1.1; margin-top: 40px; }
+  .slide-fb .subtitle { font-size: 32px; font-weight: 700; line-height: 1.5; margin-top: 30px; }
+  .slide-fb .slide-num { display: none; }
+  /* Voile éclairci le 22/11/2026 (A-2026-11-22-01) : le groupe reste visible autour du texte central. */
+  .slide-fb .bg-gradient { background: radial-gradient(ellipse 62% 46% at 50% 50%, rgba(0,29,159,0.93) 0%, rgba(0,29,159,0.84) 58%, rgba(0,29,159,0.38) 100%); }
+  .slide-6 .contact-box { margin: 80px 96px 0; background: rgba(251,170,22,0.1); border: 1px solid rgba(251,170,22,0.35); border-radius: 18px; padding: 38px 36px; }
+  .slide-6 .contact-label { font-size: 18px; color: #FBAA16; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 12px; }
+  .slide-6 .contact-info { font-size: 34px; color: #FFFFFF; font-weight: 700; line-height: 1.5; }
+  .slide-6 .contact-url { font-size: 24px; color: #FBAA16; margin-top: 10px; }
+  /* 07/12/2026 (A-2026-12-06-03) : aucune photo derrière une carte de texte — la photo passe en bande sous l'encadré. */
+  .slide-diag .content { min-height: 0; }
+  .slide-diag .diag-photo { flex: 1 1 0; min-height: 0; margin-top: 26px; border-radius: 14px; overflow: hidden; }
+  .slide-diag .diag-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 19%; display: block; }
+  .slide-diag .bottom-bar { border-top: 2px solid #EDF4FF; margin-top: 24px; }
+  .slide-diag .bottom-bar .url { color: #163D78; opacity: 0.6; }
+  .slide-diag .bottom-bar .series { color: #001D9F; }
+  .slide-diag .diag-q { padding: 14px 22px; }
+  .slide-diag .diag-questions { gap: 12px; margin-top: 18px; }
+  .slide-diag .diag-callout { padding: 22px 30px; margin-top: 18px; }
+  .slide-diag .diag-photo { margin-top: 20px; }
+  .slide-diag .bottom-bar { margin-top: 18px; padding: 16px 96px 30px; }
+</style>
+</head>
+<body>
+
+<!-- ===== SLIDE 1 — Couverture (zone sûre) ===== -->
+<div class="slide slide-1">
+  <div class="bg-photo">
+    <img src="../../images/banque/w41-slide5-point-semaine-01.jpg" alt="">
+  </div>
+  <div class="bg-gradient"></div>
+  <div class="content">
+    <div class="logo-zone"><img src="https://www.perfeco.nc/logo-perfeco.svg" alt="PerfEco"></div>
+    <span class="serie-badge">Le Rythme de Pilotage · 8/8 · Fin de série</span>
+    <h1 class="main-title">Un rythme<br>qui tient<br><span class="accent">en votre absence</span></h1>
+    <p class="subtitle">La série en une semaine type.<br>Et quatre règles pour la garder.</p>
+  </div>
+  <span class="slide-num">01</span>
+</div>
+
+<!-- ===== SLIDE 2 — Constat : ce que vous avez déjà fait ===== -->
+<div class="slide slide-content">
+  <div class="top-bar">
+    <div class="logo-zone"><img src="https://www.perfeco.nc/logo-perfeco.svg" alt="PerfEco"></div>
+    <span class="slide-num">02</span>
+  </div>
+  <div class="deco-bar"></div>
+  <span class="slide-tag">Ce que vous avez déjà fait</span>
+  <h2>Pièce après pièce,<br>un rythme <span class="accent">installé</span></h2>
+  <p class="lead">Votre équipe se réunit chaque semaine.<br>Ses décisions sont écrites.</p>
+  <div class="index-list">
+    <div class="index-card">
+      <div class="index-name">Le rendez-vous fixé</div>
+      <div class="index-desc">Le même jour, à la même heure.<br>Le point a trouvé sa place.</div>
+    </div>
+    <div class="index-card">
+      <div class="index-name">Les chiffres triés</div>
+      <div class="index-desc">Cinq lignes suivies chaque semaine.<br>Chacune a un nom et une date.</div>
+    </div>
+    <div class="index-card">
+      <div class="index-name">Les décisions écrites</div>
+      <div class="index-desc">Une phrase, un nom, une date.<br>Le même sujet revient moins.</div>
+    </div>
+  </div>
+  <div class="callout">
+    <div class="callout-label">Ce qui reste fragile</div>
+    <p>Tout repose sur une seule personne&nbsp;:<br>celle qui convoque et qui relance.</p>
+  </div>
+  <div class="bottom-bar">
+    <span class="url">https://www.perfeco.nc/</span>
+    <span class="series">Le Rythme de Pilotage · 8/8</span>
+  </div>
+</div>
+
+<!-- ===== SLIDE 3 — La semaine type (photo) ===== -->
+<div class="slide slide-content">
+  <div class="top-bar">
+    <div class="logo-zone"><img src="https://www.perfeco.nc/logo-perfeco.svg" alt="PerfEco"></div>
+    <span class="slide-num">03</span>
+  </div>
+  <div class="deco-bar"></div>
+  <span class="slide-tag">La série en une page</span>
+  <h2>La semaine type<br>en <span class="accent">trois rendez-vous</span></h2>
+  <p class="lead">Tout ce que la série a posé s'y range,<br>sans réunion de plus.</p>
+  <div class="item-list">
+    <div class="item">
+      <div class="icon">1</div>
+      <div><div class="label">Le lundi · 30 minutes</div><div class="text">Le point de la semaine&nbsp;:<br>trois lignes écrites avant de sortir.</div></div>
+    </div>
+    <div class="item">
+      <div class="icon">2</div>
+      <div><div class="label">Le jeudi · 10 minutes</div><div class="text">Le tableau mis à jour&nbsp;:<br>chaque ligne datée et suivie.</div></div>
+    </div>
+    <div class="item featured">
+      <div class="icon gold">3</div>
+      <div><div class="label">En fin de mois · une page</div><div class="text">Le point vers la direction&nbsp;:<br>mesuré, estimé ou supposé.</div></div>
+    </div>
+  </div>
+  <div class="photo-strip">
+    <img src="../../images/banque/w39-slide3-tour-de-table-01.jpg" alt="">
+  </div>
+  <div class="bottom-bar">
+    <span class="url">https://www.perfeco.nc/</span>
+    <span class="series">Le Rythme de Pilotage · 8/8</span>
+  </div>
+</div>
+
+<!-- ===== SLIDE 4 — Cadre : ce qui fait tenir un rythme ===== -->
+<div class="slide slide-content">
+  <div class="top-bar">
+    <div class="logo-zone"><img src="https://www.perfeco.nc/logo-perfeco.svg" alt="PerfEco"></div>
+    <span class="slide-num">04</span>
+  </div>
+  <div class="deco-bar"></div>
+  <span class="slide-tag">Ce qui fait tenir</span>
+  <h2>Quatre règles<br>pour un rythme <span class="accent">qui dure</span></h2>
+  <div class="item-list">
+    <div class="item">
+      <div class="icon">1</div>
+      <div><div class="label">Un suppléant nommé</div><div class="text">Il anime le point<br>quand vous êtes en déplacement.</div></div>
+    </div>
+    <div class="item">
+      <div class="icon">2</div>
+      <div><div class="label">Le point a toujours lieu</div><div class="text">Même court&nbsp;:<br>dix minutes suffisent.</div></div>
+    </div>
+    <div class="item">
+      <div class="icon">3</div>
+      <div><div class="label">Une trace ouverte à tous</div><div class="text">Le journal de décision<br>se lit sans vous demander.</div></div>
+    </div>
+    <div class="item featured">
+      <div class="icon gold">4</div>
+      <div><div class="label">La reprise déjà datée</div><div class="text">Avant chaque coupure,<br>le premier point du retour est fixé.</div></div>
+    </div>
+  </div>
+  <div class="callout">
+    <div class="callout-label">Le vrai test</div>
+    <p>Le premier point de janvier.<br>S'il a lieu, le rythme est installé.</p>
+  </div>
+  <div class="bottom-bar">
+    <span class="url">https://www.perfeco.nc/</span>
+    <span class="series">Le Rythme de Pilotage · 8/8</span>
+  </div>
+</div>
+
+<!-- ===== SLIDE 5 — Diagnostic (photo) ===== -->
+<div class="slide slide-diag">
+  <div class="top-bar">
+    <div class="logo-zone"><img src="https://www.perfeco.nc/logo-perfeco.svg" alt="PerfEco"></div>
+    <span class="slide-num">05</span>
+  </div>
+  <div class="deco-bar"></div>
+  <div class="content">
+    <span class="slide-tag">Question de diagnostic</span>
+    <h2>Votre rythme passera-t-il<br><span class="accent">la coupure</span>&nbsp;?</h2>
+    <p class="lead">Vous avez installé le point.<br>Trois tests disent s'il tiendra.</p>
+    <div class="diag-questions">
+      <div class="diag-q">
+        <div class="q-label">1 — Le test de l'absence</div>
+        <div class="q-text">Lors de votre dernier déplacement,<br>le point a-t-il eu lieu&nbsp;?</div>
+      </div>
+      <div class="diag-q">
+        <div class="q-label">2 — Le test du suppléant</div>
+        <div class="q-text">Qui l'anime lundi prochain<br>si vous êtes retenu ailleurs&nbsp;?</div>
+      </div>
+      <div class="diag-q gold-q">
+        <div class="q-label">3 — Le test de janvier</div>
+        <div class="q-text">La date du premier point<br>de l'année est-elle écrite&nbsp;?</div>
+      </div>
+    </div>
+    <div class="diag-callout">
+      Notre conseil&nbsp;: avant la coupure,<br>écrivez la date du premier point de janvier<br>et le nom de celui qui l'animera.
+    </div>
+    <div class="diag-photo"><img src="../../images/banque/w35-slide5-point-court-01.jpg" alt=""></div>
+  </div>
+  <div class="bottom-bar">
+    <span class="url">https://www.perfeco.nc/</span>
+    <span class="series">Le Rythme de Pilotage · 8/8</span>
+  </div>
+</div>
+
+<!-- ===== SLIDE 6 — Conclusion et appel à l'action ===== -->
+<div class="slide slide-6">
+  <div class="top-bar">
+    <div class="logo-zone"><img src="https://www.perfeco.nc/logo-perfeco.svg" alt="PerfEco"></div>
+    <span class="slide-num">06</span>
+  </div>
+  <div class="deco-bar"></div>
+  <h2 class="cta-title">Un rythme installé<br><span class="gold">pour toute l'année</span></h2>
+  <p class="cta-sub">Huit épisodes, une méthode&nbsp;:<br>peu d'outils, tenus chaque semaine.</p>
+  <div class="cta-checks">
+    <div class="check"><span class="dot"></span>Un rendez-vous fixe, le même jour</div>
+    <div class="check"><span class="dot"></span>Trois à cinq chiffres, chacun daté</div>
+    <div class="check"><span class="dot"></span>Chaque décision écrite avec un nom</div>
+    <div class="check"><span class="dot"></span>Un suppléant pour les semaines d'absence</div>
+  </div>
+  <div class="contact-box">
+    <div class="contact-label">Diagnostic stratégique · 60&nbsp;minutes</div>
+    <div class="contact-info">contact@perfeco.nc<br>+687 73 08 75</div>
+    <div class="contact-url">https://www.perfeco.nc/contact</div>
+  </div>
+  <div class="bottom-bar">
+    <span class="series-label">Le Rythme de Pilotage · 8/8 · Décembre 2026</span>
+  </div>
+</div>
+
+<!-- ===== SLIDE FACEBOOK — variante couverture (00-facebook, zone sûre) ===== -->
+<div class="slide slide-1 slide-fb">
+  <div class="bg-photo">
+    <img src="../../images/banque/w41-slide5-point-semaine-01.jpg" alt="">
+  </div>
+  <div class="bg-gradient"></div>
+  <div class="content">
+    <div class="logo-zone"><img src="https://www.perfeco.nc/logo-perfeco.svg" alt="PerfEco"></div>
+    <span class="serie-badge">Le Rythme de Pilotage · 8/8</span>
+    <h1 class="main-title">Un rythme<br>qui tient<br><span class="accent">en votre absence</span></h1>
+    <p class="subtitle">La série en une semaine type.<br>Et quatre règles pour la garder.</p>
+  </div>
+  <span class="slide-num">00</span>
+</div>
+
+</body>
+</html>
