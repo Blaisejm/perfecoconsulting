@@ -1302,7 +1302,7 @@
                              "date_nc":  "2026-12-15",
                              "heure_nc":  "11:00",
                              "format":  "mardi",
-                             "statut":  "prevu",
+                             "statut":  "en_staging",
                              "source":  "automation-queue/mardi-W51-pret.json",
                              "bascule":  null,
                              "preuve":  null,
@@ -2941,6 +2941,26 @@
                              "arbitrage":  null
                          },
                          {
+                             "id":  "2027-06-08-mardi",
+                             "date_nc":  "2027-06-08",
+                             "heure_nc":  "11:00",
+                             "format":  "mardi",
+                             "libelle":  "Post long / carrousel",
+                             "sujet":  "à définir",
+                             "semaine":  null,
+                             "canaux":  [
+                                            "linkedin_company",
+                                            "linkedin_perso",
+                                            "facebook"
+                                        ],
+                             "statut":  "prevu",
+                             "source":  null,
+                             "bascule":  null,
+                             "preuve":  null,
+                             "note":  null,
+                             "arbitrage":  null
+                         },
+                         {
                              "id":  "2027-06-10-jeudi",
                              "date_nc":  "2027-06-10",
                              "heure_nc":  "11:00",
@@ -2959,6 +2979,26 @@
                                             "linkedin_perso"
                                         ],
                              "semaine":  null
+                         },
+                         {
+                             "id":  "2027-06-11-vendredi",
+                             "date_nc":  "2027-06-11",
+                             "heure_nc":  "11:00",
+                             "format":  "vendredi",
+                             "libelle":  "Veille économique NC",
+                             "sujet":  "à définir",
+                             "semaine":  null,
+                             "canaux":  [
+                                            "linkedin_company",
+                                            "linkedin_perso",
+                                            "facebook"
+                                        ],
+                             "statut":  "prevu",
+                             "source":  null,
+                             "bascule":  null,
+                             "preuve":  null,
+                             "note":  null,
+                             "arbitrage":  null
                          },
                          {
                              "id":  "2027-06-17-jeudi",
@@ -2981,6 +3021,6 @@
                          }
                      ],
     "_derniere_revue":  "2026-09-22",
-    "derniere_maj":  "2026-12-06",
-    "_horizon":  "2027-06-01"
+    "derniere_maj":  "2026-12-08",
+    "_horizon":  "2027-06-08"
 }
