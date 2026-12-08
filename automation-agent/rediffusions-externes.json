@@ -216,6 +216,18 @@
    "date_rediffusion": "proposé le 02/12/2026",
    "statut": "Proposé — en attente d'arbitrage JMB",
    "commentaire": "Routine veille-editoriale-comex-cloud (W49). Image : https://www.perfeco.nc/slides/generes/comex-2026-12-02.png. Chiffres vérifiés dans le PDF IEOM d'origine (ieo-ied_-_entreprises_-_defaillances_2026_t3.pdf). Anomalie : réseau de la session limité (mckinsey.com, bain.com, deloitte.com, pwc.com, hbr.org, gartner.com, ey.com, bcg.com… refusés par le proxy) : sources anglophones non vérifiables, d'où le choix d'une source NC/PF. Point de vigilance : le pipeline publie un autre contenu IEOM (surendettement) le 04/12 ; créneau suggéré à partir du 09/12."
+  },
+  {
+   "date_reperage": "09/12/2026",
+   "source": "ISEE Nouvelle-Calédonie — Conjoncture économique, 3e trimestre 2026 (publiée le 30/11/2026)",
+   "langue": "Français",
+   "theme": "Climat économique NC — reprise partielle ; angle reporting : choisir le bon repère (point bas vs avant-crise)",
+   "resume": "Au 2e trimestre 2026, l'emploi salarié atteint 78 199 personnes (+1,2 % sur un an) et 2 775 emplois ont été regagnés depuis le point bas de fin 2025, mais il reste inférieur de 10 354 emplois (-11,7 %) à son niveau du 1er trimestre 2024. Le nombre d'employeurs privés continue de reculer (9 115, -66 sur un an) : la reprise bénéficie surtout aux entreprises déjà en activité. Au 3e trimestre 2026, le solde net de créations d'entreprises (+200) repose à près de 90 % sur les travailleurs indépendants.",
+   "lien": "https://www.isee.nc/conjoncture-economique-3eme-trimestre-2026",
+   "canal": "Les trois (LinkedIn Page + LinkedIn perso + Facebook)",
+   "date_rediffusion": "proposé le 09/12/2026",
+   "statut": "Proposé — en attente d'arbitrage JMB",
+   "commentaire": "Routine veille-editoriale-comex-cloud (W50). Image : https://www.perfeco.nc/slides/generes/comex-2026-12-09.png. Chiffres vérifiés dans le PDF ISEE d'origine (pe-crise-T3-2026.pdf). Anomalie : réseau de la session toujours limité (mckinsey.com, hbr.org, sloanreview.mit.edu, deloitte.com, pwc.com, kornferry.com, kpmg.com… injoignables) : sources anglophones non vérifiables, d'où le choix d'une source NC. Point de vigilance : le pipeline publie un contenu IEOM (défaillances) le 11/12 ; créneau suggéré à partir du 12/12, hors mardi/jeudi/vendredi."
   }
  ]
 }
