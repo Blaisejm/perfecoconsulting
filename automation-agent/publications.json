@@ -1355,18 +1355,18 @@
                              "heure_nc":  "11:00",
                              "format":  "vendredi",
                              "libelle":  "Veille économique NC",
-                             "sujet":  "à définir",
-                             "semaine":  null,
+                             "sujet":  "IEOM : l'opinion des dirigeants sur leur trésorerie à venir repasse sous zéro (-0,4) au 3e trimestre 2026 — angle : avant les congés, fixer un seuil d'alerte de trésorerie, trois mesures prêtes et la personne qui les lance",
+                             "semaine":  "W51",
                              "canaux":  [
                                             "linkedin_company",
                                             "linkedin_perso",
                                             "facebook"
                                         ],
                              "statut":  "prevu",
-                             "source":  null,
+                             "source":  "automation-queue/vendredi-2026-12-18-pret.json",
                              "bascule":  null,
                              "preuve":  null,
-                             "note":  null,
+                             "note":  "produit par la routine cloud creation-vendredi-cloud le 2026-12-09",
                              "axe":  "performance"
                          },
                          {
