@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>V2 08/10 — jeudi 17/12/2026 · Être prêt face au COMEX ou au siège</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Poppins', 'Inter', 'Segoe UI', 'Arial', sans-serif; background: #d0d0d0; }
+
+  /* ═══════════════════════════════════════════════════════════════
+     GABARIT V2 « Performance » — visuel unique, 1200 x 1500 (4:5)
+     Bandeau #163D78, accent #FBAA16 (gabarit-v2-performance.html).
+     Zone sûre (A-2026-11-18-01/02) : marges latérales 144 px, titre et
+     logo dans le carré central.
+     A-2026-11-29-04 appliqué : tout le titre en graisse >= 700 (2e ligne
+     en or), casse normale, logo blanc direct sans pastille (>= 18 % de la
+     largeur), bloc titre centré verticalement dans l'aplat.
+     ═══════════════════════════════════════════════════════════════ */
+
+  .slide {
+    width: 1200px; height: 1500px;
+    position: relative; overflow: hidden;
+    margin: 24px auto;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.22);
+    background: #163D78;
+  }
+
+  .v2-photo { position: absolute; left: 0; right: 0; top: 0; height: 960px; z-index: 0; }
+  .v2-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; display: block; }
+
+  .v2-scrim {
+    position: absolute; left: 0; right: 0; top: 560px; height: 400px; z-index: 1;
+    background: linear-gradient(to bottom, rgba(22,61,120,0) 0%, rgba(22,61,120,0.10) 60%, rgba(22,61,120,0.22) 100%);
+  }
+
+  /* Bandeau bas, bord supérieur courbe montant vers la droite */
+  .v2-band { position: absolute; left: 0; right: 0; bottom: 0; height: 600px; z-index: 2; }
+  .v2-band svg { position: absolute; top: -118px; left: 0; width: 100%; height: 120px; display: block; }
+  .v2-band .band-body { position: absolute; inset: 0; background: #163D78; }
+
+  /* Bloc titre + logo réparti dans l'aplat (y 880 → 1380), titre centré verticalement */
+  .v2-text {
+    position: absolute; z-index: 3; left: 144px; right: 144px; top: 880px; height: 500px;
+    display: flex; flex-direction: column; justify-content: space-evenly; align-items: center; text-align: center;
+  }
+  .v2-title { letter-spacing: -0.5px; }
+  .v2-title .l1 { display: block; color: #FFFFFF; font-size: 86px; font-weight: 800; line-height: 1.10; }
+  .v2-title .l2 { display: block; color: #FBAA16; font-size: 86px; font-weight: 800; line-height: 1.10; margin-top: 4px; }
+  .v2-rule { width: 190px; height: 9px; background: #FBAA16; border-radius: 5px; margin: 30px auto 0; }
+
+  /* Logo blanc direct, sans pastille (viewBox recadré du site : 300 px visibles = 25 % de la largeur) */
+  .v2-logo img { width: 300px; display: block; filter: brightness(0) invert(1); }
+</style>
+</head>
+<body>
+
+<!-- ═══ V2 08/10 — W51 · jeudi 17/12/2026 · « Être prêt face au COMEX ou au siège » ═══ -->
+<div class="slide">
+  <div class="v2-photo">
+    <img src="../../images/banque/v2-03-le-bon-chiffre-01.jpg" alt="">
+  </div>
+  <div class="v2-scrim"></div>
+
+  <div class="v2-band">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+      <path d="M0,120 L0,58 C300,10 640,-10 900,6 C1040,15 1130,30 1200,44 L1200,120 Z" fill="#163D78"></path>
+    </svg>
+    <div class="band-body"></div>
+  </div>
+
+  <div class="v2-text">
+    <div>
+    <h1 class="v2-title">
+      <span class="l1">Figez vos chiffres</span>
+      <span class="l2">avant la r&eacute;union</span>
+    </h1>
+    <div class="v2-rule"></div>
+    </div>
+    <div class="v2-logo"><img src="https://www.perfeco.nc/logo-perfeco-site.svg" alt="PerfEco"></div>
+  </div>
+</div>
+
+</body>
+</html>
