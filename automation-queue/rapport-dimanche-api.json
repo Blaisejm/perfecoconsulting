@@ -2,9 +2,327 @@
   "semaine": "2026-W50",
   "collecte_le": "2026-12-08",
   "wordpress": {
-    "articles_published": 2,
+    "articles_published": 3,
     "comments_total": 0,
     "published": [
+      {
+        "id": 174,
+        "date": "2026-12-08T11:03:00",
+        "date_gmt": "2026-12-08T00:03:00",
+        "guid": {
+          "rendered": "https://perfsystemique.fr/?p=174"
+        },
+        "modified": "2026-12-03T03:20:18",
+        "modified_gmt": "2026-12-02T16:20:18",
+        "slug": "apres-laccord-du-financeur",
+        "status": "publish",
+        "type": "post",
+        "link": "https://perfsystemique.fr/apres-laccord-du-financeur/",
+        "title": {
+          "rendered": "Après l&rsquo;accord du financeur : chaque dépense reste à prouver"
+        },
+        "content": {
+          "rendered": "<p>Le courrier arrive enfin : le financement est accordé. L&rsquo;équipe souffle, la direction annonce la nouvelle, le projet peut démarrer. Pourtant, chaque dépense devra être prouvée, et une dépense rejetée reste à la charge de l&rsquo;organisation. Pour ce dernier épisode de PerfEco Institutions, on regarde ce qui se passe après la signature, jusqu&rsquo;au dernier justificatif.</p>\n<h2>Ce que j&rsquo;ai vu de l&rsquo;autre côté</h2>\n<p>J&rsquo;ai passé vingt ans dans des institutions européennes et internationales. J&rsquo;y ai lu des dossiers, puis suivi des projets jusqu&rsquo;à leur clôture. Une leçon revient sans cesse. Une partie du financement se perd à la fin, au moment de prouver ce qui a été fait et payé.</p>\n<p>Les équipes concernées sont presque toujours de bonne foi. Ce sont des gens sérieux, occupés à faire avancer le projet, qui découvrent trop tard ce que le contrat leur demandait.</p>\n<h2>Trois réflexes d&rsquo;une équipe qui veut avancer</h2>\n<p>Après l&rsquo;accord, les équipes font souvent trois choses. Les trois partent d&rsquo;une bonne intention.</p>\n<p><strong>Elles lancent les actions tout de suite.</strong> On a attendu des mois, on ne veut plus perdre de temps. Une première commande part, parfois quelques jours avant la date de début inscrite au contrat.</p>\n<p><strong>Elles confient le suivi à la comptabilité.</strong> C&rsquo;est logique : elle connaît les chiffres. Souvent, elle n&rsquo;a jamais lu le contrat. Elle le découvre à la clôture des comptes.</p>\n<p><strong>Elles gardent toutes les factures « au cas où ».</strong> Tout est quelque part : dans un classeur, une boîte mail, un dossier partagé. Le tri se fait la veille du rapport, quand chacun a oublié à quoi servait chaque dépense.</p>\n<h2>Les trois engagements pris en signant</h2>\n<p>Le contrat de financement écrit noir sur blanc ce que l&rsquo;organisation promet. On le relit rarement avant le premier rapport. Il contient pourtant trois engagements qui pèsent sur toute la vie du projet.</p>\n<ul>\n<li><strong>Votre part du budget.</strong> L&rsquo;aide couvre une partie du projet, rarement la totalité. Le reste doit être trouvé et payé à temps. En général, vous avancez aussi les dépenses avant d&rsquo;être remboursé. Prévoyez la trésorerie dès la signature.</li>\n<li><strong>Les dates du contrat.</strong> Chaque étape promise a sa date, et en général un document à remettre : un rapport d&rsquo;avancement, un état des dépenses, un livrable. Une date manquée peut retarder un versement.</li>\n<li><strong>Les résultats promis.</strong> Les chiffres annoncés dans le dossier deviennent des engagements. Mesurez-les dès le lancement, en notant leur valeur de départ. L&rsquo;écart sera ainsi visible à la fin.</li>\n</ul>\n<h2>Ce qui fait rejeter une dépense</h2>\n<p>Des mois plus tard, un contrôleur reprend les dépenses une à une. Il vérifie les pièces : factures, relevés bancaires, dates. Quatre motifs reviennent le plus souvent.</p>\n<ol>\n<li><strong>Hors des dates.</strong> La dépense a été payée avant le début ou après la fin de la période prévue par le contrat.</li>\n<li><strong>Sans preuve de paiement.</strong> La facture est là, mais le relevé bancaire qui montre le paiement manque.</li>\n<li><strong>Hors du budget signé.</strong> La dépense ne correspond à aucune ligne du budget signé, ou elle dépasse ce que la ligne permettait.</li>\n<li><strong>Sans lien avec une action.</strong> Personne ne sait plus expliquer à quoi elle a servi dans le projet.</li>\n</ol>\n<p>Une dépense rejetée, c&rsquo;est l&rsquo;organisation qui la paie. La mauvaise surprise arrive souvent après la fin du projet. L&rsquo;équipe est déjà passée à autre chose, et le budget de l&rsquo;année est bouclé.</p>\n<h2>Trois tests pour savoir où vous en êtes</h2>\n<p>Votre projet avance déjà. Ces trois tests disent s&rsquo;il est prêt à être vérifié demain.</p>\n<ul>\n<li><strong>Le test de la dépense.</strong> Prenez une facture au hasard. Retrouvez-vous, en deux minutes, sa ligne de budget, sa preuve de paiement et l&rsquo;action qu&rsquo;elle a financée ?</li>\n<li><strong>Le test de l&rsquo;agenda.</strong> Connaissez-vous la date du prochain rapport ? Savez-vous ce qu&rsquo;il doit contenir ? Cette date est-elle dans l&rsquo;agenda des personnes qui le rédigeront ?</li>\n<li><strong>Le test du résultat.</strong> Le chiffre promis dans le dossier est-il mesuré aujourd&rsquo;hui ? Connaissez-vous sa valeur de départ ?</li>\n</ul>\n<h2>Le classeur des preuves, dès le premier jour</h2>\n<p>Notre conseil : ouvrez un classeur des preuves le jour de la signature. Une ligne par dépense, avec quatre colonnes : la facture, la preuve de paiement, la ligne du budget et l&rsquo;action qu&rsquo;elle a financée.</p>\n<p>Chaque mois, classez chaque dépense payée. Cela prend une heure quand on le fait au fil de l&rsquo;eau. Cela prend des semaines quand on le fait à la fin, en reconstituant des souvenirs.</p>\n<p>Ajoutez en tête du classeur les dates du contrat et les chiffres promis. Le même document sert alors au suivi de l&rsquo;équipe, aux rapports d&rsquo;étape et au contrôle final.</p>\n<h2>Un rapport final sans surprise</h2>\n<p>Le jour du rapport final, vous n&rsquo;aurez rien à reconstituer. Il vous restera à relire le rapport. Le projet se refermera avec une équipe qui sait ce qu&rsquo;elle a fait et peut le montrer.</p>\n<p>Un projet bien clôturé a un autre avantage : il prépare le suivant. Un financeur se souvient des équipes qui tiennent leurs engagements jusqu&rsquo;au bout.</p>\n<h2>La fin de la série</h2>\n<p>C&rsquo;était le quatrième et dernier épisode de PerfEco Institutions. Épisode 1 : partir du projet avant de parler d&rsquo;argent. Épisode 2 : noter le projet, question par question. Épisode 3 : lire le dossier avec les yeux de l&rsquo;évaluateur. Épisode 4 : le suivre jusqu&rsquo;au dernier justificatif. Les quatre épisodes sont à relire sur perfeco.nc/ressources.</p>\n",
+          "protected": false
+        },
+        "excerpt": {
+          "rendered": "<p>Le financement est accordé. Pourtant, une dépense rejetée au contrôle reste à votre charge. Voici comment tenir votre part du budget, les dates du contrat et chaque justificatif.</p>\n",
+          "protected": false
+        },
+        "author": 1,
+        "featured_media": 0,
+        "comment_status": "closed",
+        "ping_status": "open",
+        "sticky": false,
+        "template": "",
+        "format": "standard",
+        "meta": {
+          "_exactmetrics_skip_tracking": false,
+          "footnotes": "",
+          "jetpack_publicize_message": "",
+          "jetpack_publicize_feature_enabled": false,
+          "jetpack_social_post_already_shared": true,
+          "jetpack_social_options": {
+            "image_generator_settings": {
+              "template": "highway",
+              "default_image_id": 0,
+              "font": "",
+              "enabled": false
+            },
+            "version": 2
+          },
+          "jetpack_post_was_ever_published": false
+        },
+        "categories": [
+          11
+        ],
+        "tags": [
+          39,
+          38,
+          18,
+          40
+        ],
+        "class_list": [
+          "post-174",
+          "post",
+          "type-post",
+          "status-publish",
+          "format-standard",
+          "hentry",
+          "category-organisation",
+          "tag-financement",
+          "tag-institutions",
+          "tag-nouvelle-caledonie",
+          "tag-projets"
+        ],
+        "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.6 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Après l&#039;accord du financeur : chaque dépense reste à prouver - Perfsystemique.fr</title>\n<!-- Avis aux administrateurs et administratrices : cette page n’affiche pas de méta description car elle n’en a pas. Vous pouvez donc soit l’ajouter spécifiquement pour cette page soit vous rendre dans vos réglages (Yoast SEO - Réglages) pour configurer un modèle. -->\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://perfsystemique.fr/apres-laccord-du-financeur/\" />\n<meta property=\"og:locale\" content=\"fr_FR\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Après l&#039;accord du financeur : chaque dépense reste à prouver - Perfsystemique.fr\" />\n<meta property=\"og:description\" content=\"Le financement est accordé. Pourtant, une dépense rejetée au contrôle reste à votre charge. Voici comment tenir votre part du budget, les dates du contrat et chaque justificatif.\" />\n<meta property=\"og:url\" content=\"https://perfsystemique.fr/apres-laccord-du-financeur/\" />\n<meta property=\"og:site_name\" content=\"Perfsystemique.fr\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/PerfecoNC/\" />\n<meta property=\"article:published_time\" content=\"2026-12-08T00:03:00+00:00\" />\n<meta name=\"author\" content=\"Jean-Michel Blaise\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Écrit par\" />\n\t<meta name=\"twitter:data1\" content=\"Jean-Michel Blaise\" />\n\t<meta name=\"twitter:label2\" content=\"Durée de lecture estimée\" />\n\t<meta name=\"twitter:data2\" content=\"5 minutes\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/apres-laccord-du-financeur\\/#article\",\"isPartOf\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/apres-laccord-du-financeur\\/\"},\"author\":{\"name\":\"Jean-Michel Blaise\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\"},\"headline\":\"Après l&rsquo;accord du financeur : chaque dépense reste à prouver\",\"datePublished\":\"2026-12-08T00:03:00+00:00\",\"mainEntityOfPage\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/apres-laccord-du-financeur\\/\"},\"wordCount\":933,\"keywords\":[\"Financement\",\"Institutions\",\"Nouvelle-Calédonie\",\"Projets\"],\"articleSection\":[\"Organisation\"],\"inLanguage\":\"fr-FR\"},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/apres-laccord-du-financeur\\/\",\"url\":\"https:\\/\\/perfsystemique.fr\\/apres-laccord-du-financeur\\/\",\"name\":\"Après l'accord du financeur : chaque dépense reste à prouver - Perfsystemique.fr\",\"isPartOf\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/#website\"},\"datePublished\":\"2026-12-08T00:03:00+00:00\",\"author\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/apres-laccord-du-financeur\\/#breadcrumb\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/perfsystemique.fr\\/apres-laccord-du-financeur\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/apres-laccord-du-financeur\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https:\\/\\/perfsystemique.fr\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Après l&rsquo;accord du financeur : chaque dépense reste à prouver\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#website\",\"url\":\"https:\\/\\/perfsystemique.fr\\/\",\"name\":\"Perfsystemique.fr\",\"description\":\"Aligner stratégie, organisation, finance et opérations pour une performance durable\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/perfsystemique.fr\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"fr-FR\"},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\",\"name\":\"Jean-Michel Blaise\",\"image\":{\"@type\":\"ImageObject\",\"inLanguage\":\"fr-FR\",\"@id\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"contentUrl\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"caption\":\"Jean-Michel Blaise\"},\"sameAs\":[\"http:\\/\\/perfsystemique.fr\"],\"url\":\"https:\\/\\/perfsystemique.fr\\/author\\/admin7804\\/\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+        "yoast_head_json": {
+          "title": "Après l'accord du financeur : chaque dépense reste à prouver - Perfsystemique.fr",
+          "robots": {
+            "index": "index",
+            "follow": "follow",
+            "max-snippet": "max-snippet:-1",
+            "max-image-preview": "max-image-preview:large",
+            "max-video-preview": "max-video-preview:-1"
+          },
+          "canonical": "https://perfsystemique.fr/apres-laccord-du-financeur/",
+          "og_locale": "fr_FR",
+          "og_type": "article",
+          "og_title": "Après l'accord du financeur : chaque dépense reste à prouver - Perfsystemique.fr",
+          "og_description": "Le financement est accordé. Pourtant, une dépense rejetée au contrôle reste à votre charge. Voici comment tenir votre part du budget, les dates du contrat et chaque justificatif.",
+          "og_url": "https://perfsystemique.fr/apres-laccord-du-financeur/",
+          "og_site_name": "Perfsystemique.fr",
+          "article_publisher": "https://www.facebook.com/PerfecoNC/",
+          "article_published_time": "2026-12-08T00:03:00+00:00",
+          "author": "Jean-Michel Blaise",
+          "twitter_card": "summary_large_image",
+          "twitter_misc": {
+            "Écrit par": "Jean-Michel Blaise",
+            "Durée de lecture estimée": "5 minutes"
+          },
+          "schema": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "@id": "https://perfsystemique.fr/apres-laccord-du-financeur/#article",
+                "isPartOf": {
+                  "@id": "https://perfsystemique.fr/apres-laccord-du-financeur/"
+                },
+                "author": {
+                  "name": "Jean-Michel Blaise",
+                  "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953"
+                },
+                "headline": "Après l&rsquo;accord du financeur : chaque dépense reste à prouver",
+                "datePublished": "2026-12-08T00:03:00+00:00",
+                "mainEntityOfPage": {
+                  "@id": "https://perfsystemique.fr/apres-laccord-du-financeur/"
+                },
+                "wordCount": 933,
+                "keywords": [
+                  "Financement",
+                  "Institutions",
+                  "Nouvelle-Calédonie",
+                  "Projets"
+                ],
+                "articleSection": [
+                  "Organisation"
+                ],
+                "inLanguage": "fr-FR"
+              },
+              {
+                "@type": "WebPage",
+                "@id": "https://perfsystemique.fr/apres-laccord-du-financeur/",
+                "url": "https://perfsystemique.fr/apres-laccord-du-financeur/",
+                "name": "Après l'accord du financeur : chaque dépense reste à prouver - Perfsystemique.fr",
+                "isPartOf": {
+                  "@id": "https://perfsystemique.fr/#website"
+                },
+                "datePublished": "2026-12-08T00:03:00+00:00",
+                "author": {
+                  "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953"
+                },
+                "breadcrumb": {
+                  "@id": "https://perfsystemique.fr/apres-laccord-du-financeur/#breadcrumb"
+                },
+                "inLanguage": "fr-FR",
+                "potentialAction": [
+                  {
+                    "@type": "ReadAction",
+                    "target": [
+                      "https://perfsystemique.fr/apres-laccord-du-financeur/"
+                    ]
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "@id": "https://perfsystemique.fr/apres-laccord-du-financeur/#breadcrumb",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Accueil",
+                    "item": "https://perfsystemique.fr/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Après l&rsquo;accord du financeur : chaque dépense reste à prouver"
+                  }
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://perfsystemique.fr/#website",
+                "url": "https://perfsystemique.fr/",
+                "name": "Perfsystemique.fr",
+                "description": "Aligner stratégie, organisation, finance et opérations pour une performance durable",
+                "potentialAction": [
+                  {
+                    "@type": "SearchAction",
+                    "target": {
+                      "@type": "EntryPoint",
+                      "urlTemplate": "https://perfsystemique.fr/?s={search_term_string}"
+                    },
+                    "query-input": {
+                      "@type": "PropertyValueSpecification",
+                      "valueRequired": true,
+                      "valueName": "search_term_string"
+                    }
+                  }
+                ],
+                "inLanguage": "fr-FR"
+              },
+              {
+                "@type": "Person",
+                "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953",
+                "name": "Jean-Michel Blaise",
+                "image": {
+                  "@type": "ImageObject",
+                  "inLanguage": "fr-FR",
+                  "@id": "https://secure.gravatar.com/avatar/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g",
+                  "url": "https://secure.gravatar.com/avatar/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g",
+                  "contentUrl": "https://secure.gravatar.com/avatar/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g",
+                  "caption": "Jean-Michel Blaise"
+                },
+                "sameAs": [
+                  "http://perfsystemique.fr"
+                ],
+                "url": "https://perfsystemique.fr/author/admin7804/"
+              }
+            ]
+          }
+        },
+        "jetpack_publicize_connections": [
+          {
+            "id": "32089949",
+            "username": "Jean-Michel  Blaise",
+            "connection_id": "25897449",
+            "display_name": "Jean-Michel  Blaise",
+            "external_handle": "",
+            "external_id": "C7Z6Ry4olO",
+            "profile_link": "https://www.linkedin.com/in/jean-michel-blaise-2867a337b",
+            "profile_picture": "https://media.licdn.com/dms/image/v2/D5603AQFuhUnwnN4zyw/profile-displayphoto-shrink_100_100/B56ZjFQ5KLHAAU-/0/1755656197004?e=1784160000&v=beta&t=z4L4H1kLLPGpvEUC3fnGD_Uj16COBPlF3NJEszZZa_I",
+            "service_label": "LinkedIn",
+            "service_name": "linkedin",
+            "shared": true,
+            "template": "",
+            "wpcom_user_id": 0
+          },
+          {
+            "id": "32089959",
+            "username": "PerfEco Consulting NC",
+            "connection_id": "25897454",
+            "display_name": "PerfEco Consulting NC",
+            "external_handle": "",
+            "external_id": "552866114572775",
+            "profile_link": "https://www.facebook.com/552866114572775",
+            "profile_picture": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-1/474380228_122135251742542192_3652025823566324122_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=JBGzGuaMNWoQ7kNvwE55asX&_nc_oc=AdqAPAqmIerNxBKkFslPZjn05Qq6uKV0FmYsMJVb3NfuENtkB7aK1df_kAP-4os1H-0&_nc_zt=24&_nc_ht=scontent-dfw5-3.xx&edm=AGaHXAAEAAAA&_nc_gid=rln_MdJKPIv5os3wgUIRqA&_nc_tpa=Q5bMBQJSJfubXQVUxDYlQZEdWkC1OsLlVCUMHm0kE9CLtKPyYck8V7l5MAfwr2ouCOAmy4X-kFVa&oh=00_AQXh6u77f_2CsWz5cFnfoRjrXd6_XelYm8Qp2ux2R0hEWA&oe=6B1C951B",
+            "service_label": "Facebook",
+            "service_name": "facebook",
+            "shared": true,
+            "template": "",
+            "wpcom_user_id": 0
+          }
+        ],
+        "jetpack_featured_media_url": "",
+        "jetpack-related-posts": [],
+        "_links": {
+          "self": [
+            {
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/174",
+              "targetHints": {
+                "allow": [
+                  "GET",
+                  "POST",
+                  "PUT",
+                  "PATCH",
+                  "DELETE"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts"
+            }
+          ],
+          "about": [
+            {
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/types/post"
+            }
+          ],
+          "author": [
+            {
+              "embeddable": true,
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/users/1"
+            }
+          ],
+          "replies": [
+            {
+              "embeddable": true,
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/comments?post=174"
+            }
+          ],
+          "version-history": [
+            {
+              "count": 1,
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/174/revisions"
+            }
+          ],
+          "predecessor-version": [
+            {
+              "id": 175,
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/174/revisions/175"
+            }
+          ],
+          "wp:attachment": [
+            {
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/media?parent=174"
+            }
+          ],
+          "wp:term": [
+            {
+              "taxonomy": "category",
+              "embeddable": true,
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/categories?post=174"
+            },
+            {
+              "taxonomy": "post_tag",
+              "embeddable": true,
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/tags?post=174"
+            }
+          ],
+          "curies": [
+            {
+              "name": "wp",
+              "href": "https://api.w.org/{rel}",
+              "templated": true
+            }
+          ]
+        }
+      },
       {
         "id": 171,
         "date": "2026-12-03T11:03:00",
@@ -647,324 +965,6 @@
     ],
     "upcoming": [
       {
-        "id": 174,
-        "date": "2026-12-08T11:03:00",
-        "date_gmt": "2026-12-08T00:03:00",
-        "guid": {
-          "rendered": "https://perfsystemique.fr/?p=174"
-        },
-        "modified": "2026-12-03T03:20:18",
-        "modified_gmt": "2026-12-02T16:20:18",
-        "slug": "apres-laccord-du-financeur",
-        "status": "future",
-        "type": "post",
-        "link": "https://perfsystemique.fr/?p=174",
-        "title": {
-          "rendered": "Après l&rsquo;accord du financeur : chaque dépense reste à prouver"
-        },
-        "content": {
-          "rendered": "<p>Le courrier arrive enfin : le financement est accordé. L&rsquo;équipe souffle, la direction annonce la nouvelle, le projet peut démarrer. Pourtant, chaque dépense devra être prouvée, et une dépense rejetée reste à la charge de l&rsquo;organisation. Pour ce dernier épisode de PerfEco Institutions, on regarde ce qui se passe après la signature, jusqu&rsquo;au dernier justificatif.</p>\n<h2>Ce que j&rsquo;ai vu de l&rsquo;autre côté</h2>\n<p>J&rsquo;ai passé vingt ans dans des institutions européennes et internationales. J&rsquo;y ai lu des dossiers, puis suivi des projets jusqu&rsquo;à leur clôture. Une leçon revient sans cesse. Une partie du financement se perd à la fin, au moment de prouver ce qui a été fait et payé.</p>\n<p>Les équipes concernées sont presque toujours de bonne foi. Ce sont des gens sérieux, occupés à faire avancer le projet, qui découvrent trop tard ce que le contrat leur demandait.</p>\n<h2>Trois réflexes d&rsquo;une équipe qui veut avancer</h2>\n<p>Après l&rsquo;accord, les équipes font souvent trois choses. Les trois partent d&rsquo;une bonne intention.</p>\n<p><strong>Elles lancent les actions tout de suite.</strong> On a attendu des mois, on ne veut plus perdre de temps. Une première commande part, parfois quelques jours avant la date de début inscrite au contrat.</p>\n<p><strong>Elles confient le suivi à la comptabilité.</strong> C&rsquo;est logique : elle connaît les chiffres. Souvent, elle n&rsquo;a jamais lu le contrat. Elle le découvre à la clôture des comptes.</p>\n<p><strong>Elles gardent toutes les factures « au cas où ».</strong> Tout est quelque part : dans un classeur, une boîte mail, un dossier partagé. Le tri se fait la veille du rapport, quand chacun a oublié à quoi servait chaque dépense.</p>\n<h2>Les trois engagements pris en signant</h2>\n<p>Le contrat de financement écrit noir sur blanc ce que l&rsquo;organisation promet. On le relit rarement avant le premier rapport. Il contient pourtant trois engagements qui pèsent sur toute la vie du projet.</p>\n<ul>\n<li><strong>Votre part du budget.</strong> L&rsquo;aide couvre une partie du projet, rarement la totalité. Le reste doit être trouvé et payé à temps. En général, vous avancez aussi les dépenses avant d&rsquo;être remboursé. Prévoyez la trésorerie dès la signature.</li>\n<li><strong>Les dates du contrat.</strong> Chaque étape promise a sa date, et en général un document à remettre : un rapport d&rsquo;avancement, un état des dépenses, un livrable. Une date manquée peut retarder un versement.</li>\n<li><strong>Les résultats promis.</strong> Les chiffres annoncés dans le dossier deviennent des engagements. Mesurez-les dès le lancement, en notant leur valeur de départ. L&rsquo;écart sera ainsi visible à la fin.</li>\n</ul>\n<h2>Ce qui fait rejeter une dépense</h2>\n<p>Des mois plus tard, un contrôleur reprend les dépenses une à une. Il vérifie les pièces : factures, relevés bancaires, dates. Quatre motifs reviennent le plus souvent.</p>\n<ol>\n<li><strong>Hors des dates.</strong> La dépense a été payée avant le début ou après la fin de la période prévue par le contrat.</li>\n<li><strong>Sans preuve de paiement.</strong> La facture est là, mais le relevé bancaire qui montre le paiement manque.</li>\n<li><strong>Hors du budget signé.</strong> La dépense ne correspond à aucune ligne du budget signé, ou elle dépasse ce que la ligne permettait.</li>\n<li><strong>Sans lien avec une action.</strong> Personne ne sait plus expliquer à quoi elle a servi dans le projet.</li>\n</ol>\n<p>Une dépense rejetée, c&rsquo;est l&rsquo;organisation qui la paie. La mauvaise surprise arrive souvent après la fin du projet. L&rsquo;équipe est déjà passée à autre chose, et le budget de l&rsquo;année est bouclé.</p>\n<h2>Trois tests pour savoir où vous en êtes</h2>\n<p>Votre projet avance déjà. Ces trois tests disent s&rsquo;il est prêt à être vérifié demain.</p>\n<ul>\n<li><strong>Le test de la dépense.</strong> Prenez une facture au hasard. Retrouvez-vous, en deux minutes, sa ligne de budget, sa preuve de paiement et l&rsquo;action qu&rsquo;elle a financée ?</li>\n<li><strong>Le test de l&rsquo;agenda.</strong> Connaissez-vous la date du prochain rapport ? Savez-vous ce qu&rsquo;il doit contenir ? Cette date est-elle dans l&rsquo;agenda des personnes qui le rédigeront ?</li>\n<li><strong>Le test du résultat.</strong> Le chiffre promis dans le dossier est-il mesuré aujourd&rsquo;hui ? Connaissez-vous sa valeur de départ ?</li>\n</ul>\n<h2>Le classeur des preuves, dès le premier jour</h2>\n<p>Notre conseil : ouvrez un classeur des preuves le jour de la signature. Une ligne par dépense, avec quatre colonnes : la facture, la preuve de paiement, la ligne du budget et l&rsquo;action qu&rsquo;elle a financée.</p>\n<p>Chaque mois, classez chaque dépense payée. Cela prend une heure quand on le fait au fil de l&rsquo;eau. Cela prend des semaines quand on le fait à la fin, en reconstituant des souvenirs.</p>\n<p>Ajoutez en tête du classeur les dates du contrat et les chiffres promis. Le même document sert alors au suivi de l&rsquo;équipe, aux rapports d&rsquo;étape et au contrôle final.</p>\n<h2>Un rapport final sans surprise</h2>\n<p>Le jour du rapport final, vous n&rsquo;aurez rien à reconstituer. Il vous restera à relire le rapport. Le projet se refermera avec une équipe qui sait ce qu&rsquo;elle a fait et peut le montrer.</p>\n<p>Un projet bien clôturé a un autre avantage : il prépare le suivant. Un financeur se souvient des équipes qui tiennent leurs engagements jusqu&rsquo;au bout.</p>\n<h2>La fin de la série</h2>\n<p>C&rsquo;était le quatrième et dernier épisode de PerfEco Institutions. Épisode 1 : partir du projet avant de parler d&rsquo;argent. Épisode 2 : noter le projet, question par question. Épisode 3 : lire le dossier avec les yeux de l&rsquo;évaluateur. Épisode 4 : le suivre jusqu&rsquo;au dernier justificatif. Les quatre épisodes sont à relire sur perfeco.nc/ressources.</p>\n",
-          "protected": false
-        },
-        "excerpt": {
-          "rendered": "<p>Le financement est accordé. Pourtant, une dépense rejetée au contrôle reste à votre charge. Voici comment tenir votre part du budget, les dates du contrat et chaque justificatif.</p>\n",
-          "protected": false
-        },
-        "author": 1,
-        "featured_media": 0,
-        "comment_status": "closed",
-        "ping_status": "open",
-        "sticky": false,
-        "template": "",
-        "format": "standard",
-        "meta": {
-          "_exactmetrics_skip_tracking": false,
-          "footnotes": "",
-          "jetpack_publicize_message": "",
-          "jetpack_publicize_feature_enabled": false,
-          "jetpack_social_post_already_shared": true,
-          "jetpack_social_options": {
-            "image_generator_settings": {
-              "template": "highway",
-              "default_image_id": 0,
-              "font": "",
-              "enabled": false
-            },
-            "version": 2
-          },
-          "jetpack_post_was_ever_published": false
-        },
-        "categories": [
-          11
-        ],
-        "tags": [
-          39,
-          38,
-          18,
-          40
-        ],
-        "class_list": [
-          "post-174",
-          "post",
-          "type-post",
-          "status-future",
-          "format-standard",
-          "hentry",
-          "category-organisation",
-          "tag-financement",
-          "tag-institutions",
-          "tag-nouvelle-caledonie",
-          "tag-projets"
-        ],
-        "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.6 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Après l&#039;accord du financeur : chaque dépense reste à prouver - Perfsystemique.fr</title>\n<!-- Avis aux administrateurs et administratrices : cette page n’affiche pas de méta description car elle n’en a pas. Vous pouvez donc soit l’ajouter spécifiquement pour cette page soit vous rendre dans vos réglages (Yoast SEO - Réglages) pour configurer un modèle. -->\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://perfsystemique.fr/?p=174\" />\n<meta property=\"og:locale\" content=\"fr_FR\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Après l&#039;accord du financeur : chaque dépense reste à prouver - Perfsystemique.fr\" />\n<meta property=\"og:description\" content=\"Le financement est accordé. Pourtant, une dépense rejetée au contrôle reste à votre charge. Voici comment tenir votre part du budget, les dates du contrat et chaque justificatif.\" />\n<meta property=\"og:url\" content=\"https://perfsystemique.fr/?p=174\" />\n<meta property=\"og:site_name\" content=\"Perfsystemique.fr\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/PerfecoNC/\" />\n<meta property=\"article:published_time\" content=\"2026-12-08T00:03:00+00:00\" />\n<meta name=\"author\" content=\"Jean-Michel Blaise\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Écrit par\" />\n\t<meta name=\"twitter:data1\" content=\"Jean-Michel Blaise\" />\n\t<meta name=\"twitter:label2\" content=\"Durée de lecture estimée\" />\n\t<meta name=\"twitter:data2\" content=\"5 minutes\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=174#article\",\"isPartOf\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=174\"},\"author\":{\"name\":\"Jean-Michel Blaise\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\"},\"headline\":\"Après l&rsquo;accord du financeur : chaque dépense reste à prouver\",\"datePublished\":\"2026-12-08T00:03:00+00:00\",\"mainEntityOfPage\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=174\"},\"wordCount\":933,\"keywords\":[\"Financement\",\"Institutions\",\"Nouvelle-Calédonie\",\"Projets\"],\"articleSection\":[\"Organisation\"],\"inLanguage\":\"fr-FR\"},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=174\",\"url\":\"https:\\/\\/perfsystemique.fr\\/?p=174\",\"name\":\"Après l'accord du financeur : chaque dépense reste à prouver - Perfsystemique.fr\",\"isPartOf\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/#website\"},\"datePublished\":\"2026-12-08T00:03:00+00:00\",\"author\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=174#breadcrumb\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/perfsystemique.fr\\/?p=174\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=174#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https:\\/\\/perfsystemique.fr\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Après l&rsquo;accord du financeur : chaque dépense reste à prouver\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#website\",\"url\":\"https:\\/\\/perfsystemique.fr\\/\",\"name\":\"Perfsystemique.fr\",\"description\":\"Aligner stratégie, organisation, finance et opérations pour une performance durable\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/perfsystemique.fr\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"fr-FR\"},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\",\"name\":\"Jean-Michel Blaise\",\"image\":{\"@type\":\"ImageObject\",\"inLanguage\":\"fr-FR\",\"@id\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"contentUrl\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"caption\":\"Jean-Michel Blaise\"},\"sameAs\":[\"http:\\/\\/perfsystemique.fr\"],\"url\":\"https:\\/\\/perfsystemique.fr\\/author\\/admin7804\\/\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
-        "yoast_head_json": {
-          "title": "Après l'accord du financeur : chaque dépense reste à prouver - Perfsystemique.fr",
-          "robots": {
-            "index": "index",
-            "follow": "follow",
-            "max-snippet": "max-snippet:-1",
-            "max-image-preview": "max-image-preview:large",
-            "max-video-preview": "max-video-preview:-1"
-          },
-          "canonical": "https://perfsystemique.fr/?p=174",
-          "og_locale": "fr_FR",
-          "og_type": "article",
-          "og_title": "Après l'accord du financeur : chaque dépense reste à prouver - Perfsystemique.fr",
-          "og_description": "Le financement est accordé. Pourtant, une dépense rejetée au contrôle reste à votre charge. Voici comment tenir votre part du budget, les dates du contrat et chaque justificatif.",
-          "og_url": "https://perfsystemique.fr/?p=174",
-          "og_site_name": "Perfsystemique.fr",
-          "article_publisher": "https://www.facebook.com/PerfecoNC/",
-          "article_published_time": "2026-12-08T00:03:00+00:00",
-          "author": "Jean-Michel Blaise",
-          "twitter_card": "summary_large_image",
-          "twitter_misc": {
-            "Écrit par": "Jean-Michel Blaise",
-            "Durée de lecture estimée": "5 minutes"
-          },
-          "schema": {
-            "@context": "https://schema.org",
-            "@graph": [
-              {
-                "@type": "Article",
-                "@id": "https://perfsystemique.fr/?p=174#article",
-                "isPartOf": {
-                  "@id": "https://perfsystemique.fr/?p=174"
-                },
-                "author": {
-                  "name": "Jean-Michel Blaise",
-                  "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953"
-                },
-                "headline": "Après l&rsquo;accord du financeur : chaque dépense reste à prouver",
-                "datePublished": "2026-12-08T00:03:00+00:00",
-                "mainEntityOfPage": {
-                  "@id": "https://perfsystemique.fr/?p=174"
-                },
-                "wordCount": 933,
-                "keywords": [
-                  "Financement",
-                  "Institutions",
-                  "Nouvelle-Calédonie",
-                  "Projets"
-                ],
-                "articleSection": [
-                  "Organisation"
-                ],
-                "inLanguage": "fr-FR"
-              },
-              {
-                "@type": "WebPage",
-                "@id": "https://perfsystemique.fr/?p=174",
-                "url": "https://perfsystemique.fr/?p=174",
-                "name": "Après l'accord du financeur : chaque dépense reste à prouver - Perfsystemique.fr",
-                "isPartOf": {
-                  "@id": "https://perfsystemique.fr/#website"
-                },
-                "datePublished": "2026-12-08T00:03:00+00:00",
-                "author": {
-                  "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953"
-                },
-                "breadcrumb": {
-                  "@id": "https://perfsystemique.fr/?p=174#breadcrumb"
-                },
-                "inLanguage": "fr-FR",
-                "potentialAction": [
-                  {
-                    "@type": "ReadAction",
-                    "target": [
-                      "https://perfsystemique.fr/?p=174"
-                    ]
-                  }
-                ]
-              },
-              {
-                "@type": "BreadcrumbList",
-                "@id": "https://perfsystemique.fr/?p=174#breadcrumb",
-                "itemListElement": [
-                  {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Accueil",
-                    "item": "https://perfsystemique.fr/"
-                  },
-                  {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Après l&rsquo;accord du financeur : chaque dépense reste à prouver"
-                  }
-                ]
-              },
-              {
-                "@type": "WebSite",
-                "@id": "https://perfsystemique.fr/#website",
-                "url": "https://perfsystemique.fr/",
-                "name": "Perfsystemique.fr",
-                "description": "Aligner stratégie, organisation, finance et opérations pour une performance durable",
-                "potentialAction": [
-                  {
-                    "@type": "SearchAction",
-                    "target": {
-                      "@type": "EntryPoint",
-                      "urlTemplate": "https://perfsystemique.fr/?s={search_term_string}"
-                    },
-                    "query-input": {
-                      "@type": "PropertyValueSpecification",
-                      "valueRequired": true,
-                      "valueName": "search_term_string"
-                    }
-                  }
-                ],
-                "inLanguage": "fr-FR"
-              },
-              {
-                "@type": "Person",
-                "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953",
-                "name": "Jean-Michel Blaise",
-                "image": {
-                  "@type": "ImageObject",
-                  "inLanguage": "fr-FR",
-                  "@id": "https://secure.gravatar.com/avatar/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g",
-                  "url": "https://secure.gravatar.com/avatar/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g",
-                  "contentUrl": "https://secure.gravatar.com/avatar/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g",
-                  "caption": "Jean-Michel Blaise"
-                },
-                "sameAs": [
-                  "http://perfsystemique.fr"
-                ],
-                "url": "https://perfsystemique.fr/author/admin7804/"
-              }
-            ]
-          }
-        },
-        "jetpack_publicize_connections": [
-          {
-            "id": "32089949",
-            "username": "Jean-Michel  Blaise",
-            "connection_id": "25897449",
-            "display_name": "Jean-Michel  Blaise",
-            "external_handle": "",
-            "external_id": "C7Z6Ry4olO",
-            "profile_link": "https://www.linkedin.com/in/jean-michel-blaise-2867a337b",
-            "profile_picture": "https://media.licdn.com/dms/image/v2/D5603AQFuhUnwnN4zyw/profile-displayphoto-shrink_100_100/B56ZjFQ5KLHAAU-/0/1755656197004?e=1784160000&v=beta&t=z4L4H1kLLPGpvEUC3fnGD_Uj16COBPlF3NJEszZZa_I",
-            "service_label": "LinkedIn",
-            "service_name": "linkedin",
-            "shared": true,
-            "template": "",
-            "wpcom_user_id": 0
-          },
-          {
-            "id": "32089959",
-            "username": "PerfEco Consulting NC",
-            "connection_id": "25897454",
-            "display_name": "PerfEco Consulting NC",
-            "external_handle": "",
-            "external_id": "552866114572775",
-            "profile_link": "https://www.facebook.com/552866114572775",
-            "profile_picture": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-1/474380228_122135251742542192_3652025823566324122_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=JBGzGuaMNWoQ7kNvwE55asX&_nc_oc=AdqAPAqmIerNxBKkFslPZjn05Qq6uKV0FmYsMJVb3NfuENtkB7aK1df_kAP-4os1H-0&_nc_zt=24&_nc_ht=scontent-dfw5-3.xx&edm=AGaHXAAEAAAA&_nc_gid=rln_MdJKPIv5os3wgUIRqA&_nc_tpa=Q5bMBQJSJfubXQVUxDYlQZEdWkC1OsLlVCUMHm0kE9CLtKPyYck8V7l5MAfwr2ouCOAmy4X-kFVa&oh=00_AQXh6u77f_2CsWz5cFnfoRjrXd6_XelYm8Qp2ux2R0hEWA&oe=6B1C951B",
-            "service_label": "Facebook",
-            "service_name": "facebook",
-            "shared": true,
-            "template": "",
-            "wpcom_user_id": 0
-          }
-        ],
-        "jetpack_featured_media_url": "",
-        "jetpack-related-posts": [],
-        "_links": {
-          "self": [
-            {
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/174",
-              "targetHints": {
-                "allow": [
-                  "GET",
-                  "POST",
-                  "PUT",
-                  "PATCH",
-                  "DELETE"
-                ]
-              }
-            }
-          ],
-          "collection": [
-            {
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts"
-            }
-          ],
-          "about": [
-            {
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/types/post"
-            }
-          ],
-          "author": [
-            {
-              "embeddable": true,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/users/1"
-            }
-          ],
-          "replies": [
-            {
-              "embeddable": true,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/comments?post=174"
-            }
-          ],
-          "version-history": [
-            {
-              "count": 1,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/174/revisions"
-            }
-          ],
-          "predecessor-version": [
-            {
-              "id": 175,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/174/revisions/175"
-            }
-          ],
-          "wp:attachment": [
-            {
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/media?parent=174"
-            }
-          ],
-          "wp:term": [
-            {
-              "taxonomy": "category",
-              "embeddable": true,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/categories?post=174"
-            },
-            {
-              "taxonomy": "post_tag",
-              "embeddable": true,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/tags?post=174"
-            }
-          ],
-          "curies": [
-            {
-              "name": "wp",
-              "href": "https://api.w.org/{rel}",
-              "templated": true
-            }
-          ]
-        }
-      },
-      {
         "id": 176,
         "date": "2026-12-10T11:03:00",
         "date_gmt": "2026-12-10T00:03:00",
@@ -1301,11 +1301,16 @@
       ]
     },
     "ga4_perfsystemique": {
-      "sessions": 0,
-      "users": 0,
-      "pageviews": 0,
+      "sessions": 1,
+      "users": 1,
+      "pageviews": 1,
       "bounce_rate": 0,
-      "top_pages": []
+      "top_pages": [
+        {
+          "path": "/jean-michel-blaise/",
+          "pageviews": 1
+        }
+      ]
     }
   },
   "facebook": {
