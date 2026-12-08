@@ -205,6 +205,8 @@
     ],
     "publish-mardi-carrousel.yml": {
       "cadence": "hebdomadaire (mardi 11h00 NC) + run lundi sans publication (decalages feries)",
+      "acquitte_runs": [47947576804],
+      "acquitte_note": "08/12/2026 Company Page manquante (secret MAKE_WEBHOOK), rattrapee par rattrapage-company.yml, issue #28 close",
       "publie": true
     },
     "publish-jeudi-post-court.yml": {
