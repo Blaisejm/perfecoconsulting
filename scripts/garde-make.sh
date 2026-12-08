@@ -65,5 +65,12 @@ else
   fi
 fi
 
+# 4. (09/12/2026, issue #28) Le secret pointe-t-il sur le webhook du scénario ? Sans appel.
+#    Seulement quand MAKE_WEBHOOK est fourni (étapes de publication et contrôle du matin).
+if [ -n "${MAKE_WEBHOOK:-}" ]; then
+  bash "$(dirname "$0")/verif-webhook-secret.sh"; RC=$?
+  [ "$RC" = "1" ] && refus "secret MAKE_WEBHOOK différent du webhook du scénario — l'appel n'atteindrait pas Make (voir l'erreur ci-dessus)."
+fi
+
 [ "$KO" = "0" ] && echo "Garde Make : feu vert." || echo "Garde Make : appel REFUSÉ."
 exit $KO

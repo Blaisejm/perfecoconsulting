@@ -29,6 +29,7 @@ on:
       - '.github/workflows/check-avant-publication.yml'
       - 'scripts/make-auto-reparation.sh'
       - 'scripts/garde-make.sh'
+      - 'scripts/verif-webhook-secret.sh'
       - 'scripts/issue-alerte.sh'
 
 # issues: write depuis le 19/11/2026 : les échecs ouvrent une issue « alerte » (e-mail GitHub, PC éteint).
@@ -59,6 +60,20 @@ jobs:
           MODE=""
           if [ "${{ github.event_name }}" = "push" ] || [ "${{ inputs.dry_run }}" = "true" ]; then MODE="--dry-run"; echo "Mode ESSAI : rien ne sera réactivé."; fi
           bash scripts/make-auto-reparation.sh $MODE
+
+      # 09/12/2026 (issue #28) : chaque matin, même sans publication ce jour-là, prouver que le
+      # secret MAKE_WEBHOOK pointe sur le webhook réellement branché sur le scénario. Aucun
+      # appel au webhook. Un écart fait échouer le contrôle et ouvre l'issue « alerte » —
+      # la veille de la publication au plus tard, au lieu de 11h00 le jour J.
+      - name: Secret MAKE_WEBHOOK = webhook du scénario (sans appel)
+        id: secret_webhook
+        continue-on-error: true
+        env:
+          MAKE_WEBHOOK: ${{ secrets.MAKE_WEBHOOK }}
+          MAKE_API_TOKEN: ${{ secrets.MAKE_API_TOKEN }}
+        run: |
+          bash scripts/verif-webhook-secret.sh; RC=$?
+          [ "$RC" = "1" ] && exit 1 || exit 0
 
       # Garde du jour, 4 h avant l'appel : message non vide, image en HTTP 200, scénario actif.
       # Même script que celui qui s'exécute juste avant chaque webhook (scripts/garde-make.sh).
@@ -266,11 +281,12 @@ jobs:
         if: always()
         run: |
           echo "PerfEco Social Publisher : ${{ steps.social_publisher.outcome }} (état : ${{ steps.social_publisher.outputs.etat }})"
+          echo "Secret MAKE_WEBHOOK = webhook du scénario : ${{ steps.secret_webhook.outcome }}"
           echo "Garde du contenu du jour : ${{ steps.garde_jour.outcome }}"
           echo "Filtres de routes Make : ${{ steps.make_filtres.outcome }}"
           echo "Version API LinkedIn (carrousel mardi) : ${{ steps.li_version.outcome }}"
           echo "Article WordPress : ${{ steps.wp_check.outcome }}"
-          if [ "${{ steps.social_publisher.outcome }}" = "failure" ] || [ "${{ steps.garde_jour.outcome }}" = "failure" ] || [ "${{ steps.make_filtres.outcome }}" = "failure" ] || [ "${{ steps.li_version.outcome }}" = "failure" ] || [ "${{ steps.wp_check.outcome }}" = "failure" ]; then
+          if [ "${{ steps.social_publisher.outcome }}" = "failure" ] || [ "${{ steps.secret_webhook.outcome }}" = "failure" ] || [ "${{ steps.garde_jour.outcome }}" = "failure" ] || [ "${{ steps.make_filtres.outcome }}" = "failure" ] || [ "${{ steps.li_version.outcome }}" = "failure" ] || [ "${{ steps.wp_check.outcome }}" = "failure" ]; then
             echo "::error::Au moins une vérification a échoué — voir logs ci-dessus. Corriger AVANT le prochain lancement de publication."
             exit 1
           fi
@@ -288,6 +304,7 @@ jobs:
           bash scripts/issue-alerte.sh "Vérification avant publication en échec — $AUJ" "La vérification de $HEURE NC a échoué, avant les publications de 11h00.
 
           - Scénario Make : **${{ steps.social_publisher.outcome }}** (état : ${{ steps.social_publisher.outputs.etat }})
+          - Secret MAKE_WEBHOOK = webhook du scénario : **${{ steps.secret_webhook.outcome }}**
           - Garde du contenu du jour : **${{ steps.garde_jour.outcome }}**
           - Filtres de routes Make : **${{ steps.make_filtres.outcome }}**
           - Version d'API LinkedIn : **${{ steps.li_version.outcome }}**
