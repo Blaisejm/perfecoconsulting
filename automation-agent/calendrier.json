@@ -223,6 +223,7 @@
       "cadence": "ponctuelle (push de automation-agent/rattrapage-facebook.json) : rattrapage de la republication Facebook du samedi",
       "publie": true
     },
+    "rattrapage-company.yml": {"cadence": "ponctuelle (push de automation-agent/rattrapage-company.json) : rattrapage de la Company Page seule via Make (issue #28, 08/12/2026)", "publie": true},
     "publish-vendredi-veille-eco.yml": {
       "cadence": "hebdomadaire (vendredi 11h00 NC)",
       "publie": true

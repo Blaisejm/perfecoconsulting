@@ -1,0 +1,88 @@
+name: PerfEco — Rattrapage ponctuel LinkedIn Company Page (via Make)
+
+# 08/12/2026 — issue #28 : le carrousel du mardi 08/12 est parti sur le profil perso et sur
+# Facebook, mais l'appel au webhook Make (Company Page) a été refusé : le secret MAKE_WEBHOOK
+# ne pointait pas vers le webhook « Hook 2026-12 » (journal Make vide). Jean-Michel : « Merci
+# de corriger ».
+#
+# Ce workflow renvoie UNE publication vers la SEULE Company Page, en relisant le post tel
+# qu'il a été publié (fichier au tag pub-<format>-<date>). Suffixes du champ semaine :
+#   -NOCAROUSEL bloque la route LinkedIn perso, -NOFB bloque la route Facebook
+#   (filtres « Does not contain » vérifiés : project_makecom_filtres_routes).
+#
+# Déclenché par un push de automation-agent/rattrapage-company.json :
+#   {"date_nc": "AAAA-MM-JJ" (aujourd'hui NC), "format": "mardi", "fichier": "automation-queue/mardi.json",
+#    "publication": "AAAA-MM-JJ" (jour du post à reprendre)}
+# Gardes : date_nc = aujourd'hui NC, tag pub-<format>-<publication> présent, tag anti-doublon
+# pub-rattrapage-company-<publication> absent puis posé JUSTE AVANT l'envoi, garde-make.sh.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'automation-agent/rattrapage-company.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rattrapage-company
+  cancel-in-progress: false
+
+jobs:
+  rattrapage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Vérifier la demande et relire le post tel que publié
+        id: prep
+        run: |
+          set -uo pipefail
+          F=automation-agent/rattrapage-company.json
+          AUJ=$(TZ=Pacific/Noumea date +%Y-%m-%d)
+          DATE_NC=$(jq -r '.date_nc // empty' "$F"); FMT=$(jq -r '.format // empty' "$F")
+          FICHIER=$(jq -r '.fichier // empty' "$F"); P=$(jq -r '.publication // empty' "$F")
+          if [ "$DATE_NC" != "$AUJ" ]; then
+            echo "::notice title=Rattrapage Company::la demande vise le $DATE_NC, nous sommes le $AUJ — rien (sortie normale)."
+            echo "suite=non" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          if git ls-remote --exit-code --tags origin "refs/tags/pub-rattrapage-company-$P" >/dev/null 2>&1; then
+            echo "::notice title=Rattrapage Company::pub-rattrapage-company-$P existe déjà — rien n'est renvoyé."
+            echo "suite=non" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          T="pub-$FMT-$P"
+          git fetch --quiet --depth=1 origin "refs/tags/$T:refs/tags/$T" || { echo "::error::tag $T introuvable — rien à reprendre."; exit 1; }
+          git show "$T:$FICHIER" > "$RUNNER_TEMP/publie.json"
+          DP=$(jq -r '.date_prevue' "$RUNNER_TEMP/publie.json")
+          [ "$DP" = "$P" ] || { echo "::error::au tag $T, $FICHIER porte $DP et non $P — abandon."; exit 1; }
+          echo "Post du $P relu au tag $T : $(jq -r '.social_post.message' "$RUNNER_TEMP/publie.json" | head -c 90)…"
+          { echo "suite=oui"; echo "publication=$P"; echo "fichier=$RUNNER_TEMP/publie.json"; } >> "$GITHUB_OUTPUT"
+
+      - name: Company Page seule via Make (perso et Facebook bloqués par filtre)
+        if: steps.prep.outputs.suite == 'oui'
+        env:
+          MAKE_WEBHOOK: ${{ secrets.MAKE_WEBHOOK }}
+          MAKE_API_TOKEN: ${{ secrets.MAKE_API_TOKEN }}
+        run: |
+          set -uo pipefail
+          FILE="${{ steps.prep.outputs.fichier }}"; P="${{ steps.prep.outputs.publication }}"
+          [ -n "$MAKE_WEBHOOK" ] || { echo "::error::secret MAKE_WEBHOOK vide — rien envoyé."; exit 1; }
+          bash scripts/garde-make.sh "$FILE" || exit 1
+          git config user.name "rattrapage-company"; git config user.email "routines-cloud@perfeco.nc"
+          git tag "pub-rattrapage-company-$P" && git push -q origin "refs/tags/pub-rattrapage-company-$P" \
+            || { echo "::error::tag anti-doublon impossible à poser — rien envoyé."; exit 1; }
+          SEMAINE=$(jq -r '.semaine' "$FILE")
+          CODE=$(curl -s -o /tmp/resp.txt -w "%{http_code}" -X POST "$MAKE_WEBHOOK" \
+            --data-urlencode "message=$(jq -r '.social_post.message' "$FILE")" \
+            --data-urlencode "image_url=$(jq -r '.social_post.image_url' "$FILE")" \
+            --data-urlencode "semaine=${SEMAINE}-NOCAROUSEL-NOFB")
+          echo "HTTP $CODE — $(head -c 200 /tmp/resp.txt)"
+          if [ "$CODE" = "200" ]; then
+            echo "::notice title=Rattrapage Company::webhook accepté (HTTP 200) — vérifier la Company Page."
+          else
+            # Refus de Make = rien publié : on retire le tag anti-doublon pour permettre un nouvel essai.
+            git push -q origin ":refs/tags/pub-rattrapage-company-$P" || true
+            echo "::error title=Rattrapage Company::webhook refusé — HTTP $CODE : $(head -c 200 /tmp/resp.txt)"; exit 1
+          fi
