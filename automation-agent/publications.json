@@ -1334,7 +1334,7 @@
                              "date_nc":  "2026-12-17",
                              "heure_nc":  "11:00",
                              "format":  "jeudi",
-                             "statut":  "prevu",
+                             "statut":  "en_staging",
                              "source":  "automation-queue/jeudi-W51-pret.json",
                              "bascule":  null,
                              "preuve":  null,
@@ -1355,14 +1355,14 @@
                              "heure_nc":  "11:00",
                              "format":  "vendredi",
                              "libelle":  "Veille économique NC",
-                             "sujet":  "IEOM : l'opinion des dirigeants sur leur trésorerie à venir repasse sous zéro (-0,4) au 3e trimestre 2026 — angle : avant les congés, fixer un seuil d'alerte de trésorerie, trois mesures prêtes et la personne qui les lance",
+                             "sujet":  "IEOM : l\u0027opinion des dirigeants sur leur trésorerie à venir repasse sous zéro (-0,4) au 3e trimestre 2026 — angle : avant les congés, fixer un seuil d\u0027alerte de trésorerie, trois mesures prêtes et la personne qui les lance",
                              "semaine":  "W51",
                              "canaux":  [
                                             "linkedin_company",
                                             "linkedin_perso",
                                             "facebook"
                                         ],
-                             "statut":  "prevu",
+                             "statut":  "en_staging",
                              "source":  "automation-queue/vendredi-2026-12-18-pret.json",
                              "bascule":  null,
                              "preuve":  null,
@@ -3021,6 +3021,6 @@
                          }
                      ],
     "_derniere_revue":  "2026-09-22",
-    "derniere_maj":  "2026-12-09",
+    "derniere_maj":  "2026-12-10",
     "_horizon":  "2027-06-08"
 }
