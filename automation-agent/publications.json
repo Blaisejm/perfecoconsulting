@@ -1251,7 +1251,7 @@
                              "date_nc":  "2026-12-10",
                              "heure_nc":  "11:00",
                              "format":  "jeudi",
-                             "statut":  "en_file",
+                             "statut":  "echeance_depassee",
                              "source":  "automation-queue/jeudi.json",
                              "bascule":  null,
                              "preuve":  null,
@@ -3021,6 +3021,6 @@
                          }
                      ],
     "_derniere_revue":  "2026-09-22",
-    "derniere_maj":  "2026-12-10",
+    "derniere_maj":  "2026-12-11",
     "_horizon":  "2027-06-08"
 }
