@@ -274,8 +274,21 @@ jobs:
 
           STATUS=$(jq -r '.status' /tmp/wp_post.json)
           echo "status=$STATUS"
+          # 10/12/2026 : un contrôle lancé avant l'heure de l'article (11h03) le trouvait
+          # « future » et criait à l'échec. Si l'heure prévue est dans moins de 30 min,
+          # attendre 5 min après cette heure, puis relire le statut.
+          if [ "$STATUS" = "future" ]; then
+            DATE=$(jq -r '.date // empty' /tmp/wp_post.json)
+            D=$(( $(TZ=Pacific/Noumea date -d "${DATE/T/ }" +%s) + 300 - $(date +%s) ))
+            if [ "$D" -gt 0 ] && [ "$D" -le 2100 ]; then
+              echo "Article planifié à $DATE (heure NC), pas encore l'heure : attente de $D s."
+              sleep "$D"
+              curl -s -o /tmp/wp_post.json -H "Authorization: Basic $AUTH" "https://perfsystemique.fr/wp-json/wp/v2/posts/$POST_ID?context=edit"
+              STATUS=$(jq -r '.status' /tmp/wp_post.json); echo "status après attente=$STATUS"
+            fi
+          fi
           if [ "$STATUS" != "publish" ]; then
-            echo "::error::Article WordPress #$POST_ID toujours au statut '$STATUS' à 14h (pas 'publish') — https://perfsystemique.fr/wp-admin/post.php?post=$POST_ID&action=edit"
+            echo "::error::Article WordPress #$POST_ID toujours au statut '$STATUS' après son heure prévue (pas 'publish') — https://perfsystemique.fr/wp-admin/post.php?post=$POST_ID&action=edit"
             exit 1
           fi
 
@@ -304,8 +317,19 @@ jobs:
           ID=$(jq -r '.[0].id // empty' /tmp/wpj.json); STATUS=$(jq -r '.[0].status // empty' /tmp/wpj.json)
           DATE=$(jq -r '.[0].date // empty' /tmp/wpj.json); LINK=$(jq -r '.[0].link // empty' /tmp/wpj.json)
           echo "Article « $SLUG » : #$ID statut=$STATUS date=$DATE"
+          # 10/12/2026 : même attente que pour le mardi quand l'heure prévue n'est pas encore passée.
+          if [ "$STATUS" = "future" ] && [ -n "$DATE" ]; then
+            D=$(( $(TZ=Pacific/Noumea date -d "${DATE/T/ }" +%s) + 300 - $(date +%s) ))
+            if [ "$D" -gt 0 ] && [ "$D" -le 2100 ]; then
+              echo "Article planifié à $DATE (heure NC), pas encore l'heure : attente de $D s."
+              sleep "$D"
+              curl -s -o /tmp/wpj.json -H "Authorization: Basic $AUTH" "https://perfsystemique.fr/wp-json/wp/v2/posts?slug=$SLUG&status=publish,future,draft&context=edit"
+              STATUS=$(jq -r '.[0].status // empty' /tmp/wpj.json); LINK=$(jq -r '.[0].link // empty' /tmp/wpj.json)
+              echo "statut après attente=$STATUS"
+            fi
+          fi
           if [ -z "$ID" ]; then echo "::error::Article WordPress du jeudi « $SLUG » introuvable — jamais planifié (voir publish-jeudi-article-wordpress.yml)."; exit 1; fi
-          if [ "$STATUS" != "publish" ]; then echo "::error::Article WordPress #$ID au statut « $STATUS » à 14h (attendu publish) — https://perfsystemique.fr/wp-admin/post.php?post=$ID&action=edit"; exit 1; fi
+          if [ "$STATUS" != "publish" ]; then echo "::error::Article WordPress #$ID au statut « $STATUS » après son heure prévue (attendu publish) — https://perfsystemique.fr/wp-admin/post.php?post=$ID&action=edit"; exit 1; fi
           if [ "${DATE:0:10}" != "${{ steps.day.outputs.today_nc }}" ]; then echo "::error::Article WordPress #$ID daté du $DATE, pas d'aujourd'hui."; exit 1; fi
           CODE=$(curl -s -o /dev/null -w "%{http_code}" "$LINK")
           if [ "$CODE" != "200" ]; then echo "::error::Article #$ID publié mais URL publique en HTTP $CODE ($LINK)."; exit 1; fi
