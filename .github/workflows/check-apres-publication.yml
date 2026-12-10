@@ -561,13 +561,16 @@ jobs:
           fi
 
       - name: Noter le verdict (un seul par publication, les créneaux suivants s'arrêtent)
-        # Contrôle anticipé : verdict posé seulement si tout est confirmé (sinon les créneaux horaires refont le contrôle).
+        # 11/12/2026 : verdict posé SEULEMENT quand tout est vert, quel que soit le déclenchement.
+        # Avant, un échec posait aussi le verdict : le 10/12, une fausse alerte de 11h02
+        # (article WordPress prévu 11h03) a figé la journée, les créneaux suivants n'ont plus
+        # rien contrôlé et le registre n'a jamais été clos. Un échec est désormais noté à part
+        # (tag controle-echec-…, une seule alerte) et les créneaux suivants refont le contrôle.
         if: >-
           always() && steps.day.outputs.publication == 'true' &&
-          (github.event_name != 'workflow_run' || (
-            steps.fb_check.outcome != 'failure' && steps.wp_check.outcome != 'failure' &&
-            steps.wp_jeudi_check.outcome != 'failure' && steps.perfeco_nc_check.outcome != 'failure' &&
-            steps.social_publisher_check.outcome != 'failure'))
+          steps.fb_check.outcome != 'failure' && steps.wp_check.outcome != 'failure' &&
+          steps.wp_jeudi_check.outcome != 'failure' && steps.perfeco_nc_check.outcome != 'failure' &&
+          steps.social_publisher_check.outcome != 'failure'
         run: bash scripts/fenetre-controle.sh verdict "${{ steps.day.outputs.format }}" "${{ steps.day.outputs.today_nc }}" poser
 
       - name: Résumé
@@ -586,6 +589,19 @@ jobs:
             if [ "$ANTICIPE" = "true" ]; then
               echo "::warning title=Contrôle anticipé::au moins une publication n'est pas encore confirmée 10 min après la fin du workflow — pas de verdict, les créneaux de 14h13 / 17h13 / 20h13 NC refont le contrôle."
               exit 0
+            fi
+            # 11/12/2026 : une seule alerte par publication. Le premier échec pose le tag
+            # controle-echec-<format>-<date> et fait échouer le run (e-mail). Les créneaux
+            # suivants refont le contrôle : s'il redevient vert, ils closent le registre et
+            # posent le verdict ; s'il échoue encore, simple avertissement, pas de 2e e-mail.
+            FMT="echec-${{ steps.day.outputs.format }}"; JOUR="${{ steps.day.outputs.today_nc }}"
+            if [ -n "${{ steps.day.outputs.format }}" ] && [ "${{ steps.day.outputs.format }}" != "aucun" ]; then
+              bash scripts/fenetre-controle.sh verdict "$FMT" "$JOUR" existe > /tmp/ve.txt; cat /tmp/ve.txt
+              if grep -q 'verdict_rendu=true' /tmp/ve.txt; then
+                echo "::warning title=Contrôle::échec déjà signalé pour cette publication — toujours pas confirmée, pas de nouvel e-mail."
+                exit 0
+              fi
+              bash scripts/fenetre-controle.sh verdict "$FMT" "$JOUR" poser
             fi
             echo "::error::Au moins une publication attendue aujourd'hui n'est PAS confirmée visible — vérifier manuellement et corriger si besoin."
             exit 1
