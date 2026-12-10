@@ -1251,10 +1251,10 @@
                              "date_nc":  "2026-12-10",
                              "heure_nc":  "11:00",
                              "format":  "jeudi",
-                             "statut":  "echeance_depassee",
+                             "statut":  "publie",
                              "source":  "automation-queue/jeudi.json",
                              "bascule":  null,
-                             "preuve":  null,
+                             "preuve":  "Verifie a la main le 10/12/2026 12h50 NC : LinkedIn Company et LinkedIn perso publies une seule fois a 10h46 (run 48433620116 vert) ; article perfsystemique.fr #176 publie a 11h03 (HTTP 200) ; Facebook en reprise samedi 15h30. Controle automatique fige par la fausse alerte WordPress de 11h02 (run 48436018428)",
                              "arbitrage":  {
                                                "echeance":  "2026-12-02",
                                                "question":  "[Mis à jour le 18/11/2026 par le glissement : la campagne V2 se termine désormais le JEUDI 31/12/2026 (10/10 — corrigé le 22/11/2026 après la réinsertion du 5/10), sous réserve de l\u0027arbitrage sur les vacances australes du 22/12.] La campagne dediee Performance (V2) epuise ses 10 publications le 03/12/2026. Le creneau du JEUDI n\u0027a plus de banque de sujets a partir du 10/12. Option 1 (RECOMMANDEE) : une V3 de la campagne dediee - meme gabarit #163D78/#FBAA16, meme structure situation / consequence / methode / resultat / invitation - sur 10 nouveaux sujets. Option 2 : basculer le jeudi sur un autre format (retour d\u0027experience, questions-reponses COMEX). Option 3 : suspendre le creneau du jeudi pendant l\u0027ete austral et le rouvrir en fevrier 2027. DEFAUT sans reponse : option 1, la V2 disposant deja d\u0027un referentiel et d\u0027un gabarit eprouves (REFERENTIEL-V2-PERFORMANCE.md).",
@@ -3021,6 +3021,6 @@
                          }
                      ],
     "_derniere_revue":  "2026-09-22",
-    "derniere_maj":  "2026-12-11",
+    "derniere_maj":  "2026-12-10",
     "_horizon":  "2027-06-08"
 }
