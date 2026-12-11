@@ -32,10 +32,30 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # 12/12/2026 : refaire MAINTENANT le contrôle de contenu du filet de nuit. Le filet ne
+      # tourne qu'une fois par jour : après une correction (registre clos, jeton renouvelé),
+      # la surveillance relayait son ancien échec et ouvrait une issue pour un problème déjà
+      # réglé (issues #29 et #30). Si le contenu est vert à l'instant, l'ancien échec passe
+      # en information. Ce pas n'échoue jamais : il ne fait que produire CONTENU_ACTUEL.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 'lts/*'
+      - name: Refaire le contrôle de contenu sur l'état actuel du dépôt
+        id: contenu
+        continue-on-error: true
+        run: |
+          if node scripts/controle-pipeline.mjs > /tmp/contenu.log 2>&1 && \
+             node scripts/controle-editorial.mjs automation-queue/*.json automation-agent/publications.json .github/workflows/publish-*.yml automation-agent/journal-executions.jsonl >> /tmp/contenu.log 2>&1; then
+            echo "etat=ok" >> "$GITHUB_OUTPUT"; echo "Contenu actuel : vert."
+          else
+            echo "etat=ko" >> "$GITHUB_OUTPUT"; echo "Contenu actuel : toujours en anomalie."; tail -20 /tmp/contenu.log
+          fi
+
       - name: Lire les workflows et appliquer les règles
         id: lire
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CONTENU_ACTUEL: ${{ steps.contenu.outputs.etat }}
         run: |
           python3 scripts/surveillance-workflows.py
           echo "anomalies=$(jq -r .anomalies /tmp/surveillance.json)" >> "$GITHUB_OUTPUT"

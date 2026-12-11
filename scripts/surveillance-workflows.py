@@ -102,6 +102,9 @@ else:
             infos.append(('info', f, 'essai sans publication en échec (information, rien de perdu).', dernier['html_url'], notes))
         elif f == 'check-syntaxe.yml':
             anomalies.append(('bloquant', f, 'BLOQUANT : le pipeline ne serait pas exécutable en l\'état (erreur de syntaxe au dernier push).', dernier['html_url'], notes))
+        elif f == 'check-preparation-contenu.yml' and os.environ.get('CONTENU_ACTUEL') == 'ok':
+            # 12/12/2026 : le contrôle refait à l'instant est vert → échec déjà corrigé.
+            infos.append(('info', f, f"échec du {dernier['created_at'][:10]} déjà corrigé : contrôle de contenu refait à l'instant, vert.", dernier['html_url'], []))
         elif f == 'check-preparation-contenu.yml':
             anomalies.append(('contenu', f, 'le filet nocturne a trouvé une anomalie de CONTENU (échec volontaire) — voir ses erreurs.', dernier['html_url'], notes))
         elif conf.get('publie'):
