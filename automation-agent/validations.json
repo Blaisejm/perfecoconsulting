@@ -1,7 +1,7 @@
 {
     "_lisez_moi":  "Registre des validations demandees a Jean-Michel. Delai standard 48 h, au-dela le systeme applique le defaut. Regle du 12/09/2026. Ne pas editer a la main : utiliser validations.ps1.",
     "delai_standard_heures":  48,
-    "derniere_maj":  "2026-11-18",
+    "derniere_maj":  "2026-12-13",
     "validations":  [
                         {
                             "id":  "v-2026-09-14-01",
@@ -115,6 +115,27 @@
                             "tranche_a":  "2026-11-18T13:35:25+11:00",
                             "par":  "Jean-Michel",
                             "rappels":  1
+                        },
+                        {
+                            "id":  "v-2026-12-13-01",
+                            "routine":  "perfeco-revue-qualite-hebdo",
+                            "objet":  "regle-permanente-article-wp",
+                            "question":  "Faire de « image à la une + lien perfeco.nc + contact@perfeco.nc en pied » une règle permanente de création des articles perfsystemique.fr (constat revenu 2 semaines de suite) ?",
+                            "options":  [
+
+                                        ],
+                            "defaut":  "Ajouter la règle au fichier de mémoire feedback_articles_bilingues / workflow WordPress",
+                            "impact":  "",
+                            "publication":  "",
+                            "ouvert_a":  "2026-12-13T16:59:18+11:00",
+                            "repondre_avant":  "2026-12-15T16:59:18+11:00",
+                            "delai_heures":  48,
+                            "ecrete":  false,
+                            "statut":  "ouvert",
+                            "decision":  null,
+                            "tranche_a":  null,
+                            "par":  null,
+                            "rappels":  0
                         }
                     ]
 }

@@ -1334,8 +1334,8 @@
                              "date_nc":  "2026-12-17",
                              "heure_nc":  "11:00",
                              "format":  "jeudi",
-                             "statut":  "en_staging",
-                             "source":  "automation-queue/jeudi-W51-pret.json",
+                             "statut":  "en_file",
+                             "source":  "automation-queue/jeudi.json",
                              "bascule":  null,
                              "preuve":  null,
                              "reprogramme_depuis":  "2026-09-17-jeudi",
@@ -3021,6 +3021,6 @@
                          }
                      ],
     "_derniere_revue":  "2026-09-22",
-    "derniere_maj":  "2026-12-12",
+    "derniere_maj":  "2026-12-13",
     "_horizon":  "2027-06-08"
 }

@@ -705,12 +705,146 @@
       "preuve": "API REST wp/v2/posts/169 et 171, le 06/12/2026",
       "statut": "ouvert",
       "applique_dans": null,
-      "occurrences": 1,
+      "occurrences": 2,
       "historique": [
         {
           "le": "2026-12-06T09:10:29+11:00",
           "evenement": "ouvert",
           "detail": "Articles perfsystemique.fr du 01/12 (id 169) et du 03/12 (id 171) : featured_media = 0 (aucune image à la une), aucune image ni lien cliquable dans le corps ; l'article du 01/12 ne mentionne ni perfeco.nc ni contact@perfeco.nc."
+        },
+        {
+          "le": "2026-12-13T16:59:03+11:00",
+          "evenement": "reconstate",
+          "detail": "2026-12-10-jeudi / tous : Articles perfsystemique.fr des 01, 03, 08 et 10/12 (id 169, 171, 174, 176) : featured_media = 0 sur les quatre, aucune image dans le corps ; contact@perfeco.nc absent des articles 169 et 174."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-12-13-01",
+      "constate_le": "2026-12-13T16:59:02+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-12-11-vendredi",
+      "canal": "linkedin_perso",
+      "categorie": "langue",
+      "priorite": "haute",
+      "formats": [
+        "jeudi",
+        "vendredi"
+      ],
+      "constat": "Jeudi 10/12 et vendredi 11/12 : le correctif Company « nous » a été recopié tel quel sur le profil perso. Perso et Company sont de nouveau identiques mot pour mot, et le profil de Jean-Michel dit « Ce que nous vous recommandons » au lieu de « Je vous recommande ».",
+      "recommandation": "Deux versions du texte : la Company dit « nous / notre recommandation », le profil perso garde « je / ma recommandation » (phrase du conseil et ouverture au minimum). Ne jamais copier la version Company sur le perso.",
+      "preuve": "page LinkedIn perso du 13/12 : « 🔑 Ce que nous recommandons : pour chaque dossier… » (jeudi) et « Ce que nous vous recommandons » (vendredi)",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-13T16:59:02+11:00",
+          "evenement": "ouvert",
+          "detail": "Jeudi 10/12 et vendredi 11/12 : le correctif Company « nous » a été recopié tel quel sur le profil perso. Perso et Company sont de nouveau identiques mot pour mot, et le profil de Jean-Michel dit « Ce que nous vous recommandons » au lieu de « Je vous recommande »."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-12-13-02",
+      "constate_le": "2026-12-13T16:59:03+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-12-08-mardi",
+      "canal": "linkedin_perso",
+      "categorie": "typographie",
+      "priorite": "haute",
+      "formats": [
+        "mardi"
+      ],
+      "constat": "Carrousel du 08/12 : le texte courant des cartes (page 3) mesure environ 1,6 % de la hauteur de la page (≈ 48 px sur 3000). Mieux qu'au 01/12 (cartes allégées, photo sous les cartes), mais encore sous le seuil de 3 %.",
+      "recommandation": "Texte courant des pages du carrousel à 3 % de la hauteur minimum (≈ 90 px sur 3000), 4 lignes maximum par carte ; réduire à 2 cartes plus aérées si besoin.",
+      "preuve": "slide 03-trois-engagements.png du 08/12",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-13T16:59:03+11:00",
+          "evenement": "ouvert",
+          "detail": "Carrousel du 08/12 : le texte courant des cartes (page 3) mesure environ 1,6 % de la hauteur de la page (≈ 48 px sur 3000). Mieux qu'au 01/12 (cartes allégées, photo sous les cartes), mais encore sous le seuil de 3 %."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-12-13-03",
+      "constate_le": "2026-12-13T16:59:03+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-12-10-jeudi",
+      "canal": "linkedin_company",
+      "categorie": "visuel",
+      "priorite": "moyenne",
+      "formats": [
+        "tous"
+      ],
+      "constat": "Visuels du 08/12 (couverture carrousel), du 10/12 (V2 4:5 et carré Facebook) : environ 12 à 15 % de la hauteur en aplat bleu vide sous le logo ou le titre. Le défaut est réduit depuis le 24/11 (photo 57 %, titre en graisse 700, logo blanc direct) mais pas éliminé.",
+      "recommandation": "Bloc titre + logo centré verticalement dans l'aplat ; aucune zone vide supérieure à 8 % de la hauteur (agrandir la photo ou le titre plutôt que laisser du vide).",
+      "preuve": "v2-07-montrer-un-travail-reussi.png, 00-facebook-carre-travail-reussi.png, 01-couverture-apres-laccord.png",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-13T16:59:03+11:00",
+          "evenement": "ouvert",
+          "detail": "Visuels du 08/12 (couverture carrousel), du 10/12 (V2 4:5 et carré Facebook) : environ 12 à 15 % de la hauteur en aplat bleu vide sous le logo ou le titre. Le défaut est réduit depuis le 24/11 (photo 57 %, titre en graisse 700, logo blanc direct) mais pas éliminé."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-12-13-04",
+      "constate_le": "2026-12-13T16:59:12+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-12-11-vendredi",
+      "canal": "tous",
+      "categorie": "accroche",
+      "priorite": "haute",
+      "formats": [
+        "vendredi",
+        "jeudi"
+      ],
+      "constat": "Vendredi 11/12 : l'ouverture « Votre entreprise a tenu ? Certaines de vos règles de crise la freinent peut-être aujourd'hui. » enchaîne une question et un « peut-être » mou, puis « Elle a tenu aussi grâce aux mesures… » n'a pas de référent clair. Clarté 3/5, accroche 3/5 (relecteur indépendant).",
+      "recommandation": "Accroche en une affirmation (« Votre entreprise a tenu. Certaines de vos règles de crise la freinent aujourd'hui. »), pas de « peut-être » ; chaque ✅ reprend un sujet explicite (« Vous avez tenu… ») plutôt qu'un pronom.",
+      "preuve": "texte publié vendredi 11/12, 1er et 2e paragraphes",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-13T16:59:12+11:00",
+          "evenement": "ouvert",
+          "detail": "Vendredi 11/12 : l'ouverture « Votre entreprise a tenu ? Certaines de vos règles de crise la freinent peut-être aujourd'hui. » enchaîne une question et un « peut-être » mou, puis « Elle a tenu aussi grâce aux mesures… » n'a pas de référent clair. Clarté 3/5, accroche 3/5 (relecteur indépendant)."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-12-13-05",
+      "constate_le": "2026-12-13T16:59:12+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-12-08-mardi",
+      "canal": "linkedin_company",
+      "categorie": "langue",
+      "priorite": "moyenne",
+      "formats": [
+        "mardi",
+        "jeudi",
+        "vendredi"
+      ],
+      "constat": "Mardi 08/12 Company : listes télégraphiques en « à + infinitif » sans sujet (« Sa part du budget : à trouver et à payer à temps »), « Il en écarte une dans quatre cas » lu comme une statistique (« une sur quatre »). Jeudi/vendredi : formules toutes faites « en bout de chaîne », « à la clé », « au plus près du terrain ».",
+      "recommandation": "Écrire les listes avec un sujet et un verbe conjugués (« Vous la trouvez et vous la payez à temps ») ; « dans quatre situations » plutôt que « dans quatre cas » ; remplacer « à la clé », « en bout de chaîne », « au plus près du terrain » par la chose concrète.",
+      "preuve": "relecteur indépendant du 13/12, texte C passages 1 à 4, textes A et B passages 3 et 6",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-13T16:59:12+11:00",
+          "evenement": "ouvert",
+          "detail": "Mardi 08/12 Company : listes télégraphiques en « à + infinitif » sans sujet (« Sa part du budget : à trouver et à payer à temps »), « Il en écarte une dans quatre cas » lu comme une statistique (« une sur quatre »). Jeudi/vendredi : formules toutes faites « en bout de chaîne », « à la clé », « au plus près du terrain »."
         }
       ]
     }
