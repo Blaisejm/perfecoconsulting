@@ -46,11 +46,23 @@ publication)
     sortie "etat_publication=inconnu"; sortie "attente=false"; exit 0
   fi
   ETAT=absente
+  # 15/12/2026 : un run « success » ne prouve PAS que la publication est partie. Les crons
+  # de rattrapage arrivés trop tôt (02h48 NC) sortent en succès sans rien publier
+  # (« trop tôt, un déclenchement suivant publiera ») : le contrôle de 06h14 a alors cru la
+  # publication du mardi terminée et l'a déclarée absente, 5 h avant 11h00. Un succès ne
+  # compte que si le tag anti-doublon pub-<jour>-<date>, posé au moment de l'envoi, existe.
+  # Un échec compte toujours (il doit être signalé).
+  JOUR_PUB=$(echo "$WF" | sed -n 's/^publish-\(mardi\|jeudi\|vendredi\|samedi\)-.*/\1/p')
+  TAG_PUB=absent
+  if [ -n "$JOUR_PUB" ] && git ls-remote --exit-code --tags origin "refs/tags/pub-$JOUR_PUB-$JOUR" >/dev/null 2>&1; then TAG_PUB=present; fi
   for L in $(jq -r '.workflow_runs[] | "\(.created_at)|\(.status)|\(.conclusion)"' /tmp/runs-pub.json); do
     D=$(TZ=$NC date -d "${L%%|*}" +%Y-%m-%d); [ "$D" = "$JOUR" ] || continue
     R="${L#*|}"
     case "$R" in
-      "completed|success"|"completed|failure") ETAT=terminee; break ;;
+      "completed|success")
+        if [ -z "$JOUR_PUB" ] || [ "$TAG_PUB" = "present" ]; then ETAT=terminee; break; fi
+        ;;                                 # succès sans tag pub- : run de rattrapage sorti sans publier
+      "completed|failure") ETAT=terminee; break ;;
       completed*) ;;                     # annulé (doublon de déclenchement) ou sauté : ne compte pas
       *) ETAT=en_cours ;;
     esac
