@@ -1,10 +1,331 @@
 {
-  "semaine": "2026-W50",
-  "collecte_le": "2026-12-08",
+  "semaine": "2026-W51",
+  "collecte_le": "2026-12-15",
   "wordpress": {
-    "articles_published": 3,
+    "articles_published": 2,
     "comments_total": 0,
     "published": [
+      {
+        "id": 176,
+        "date": "2026-12-10T11:03:00",
+        "date_gmt": "2026-12-10T00:03:00",
+        "guid": {
+          "rendered": "https://perfsystemique.fr/?p=176"
+        },
+        "modified": "2026-12-06T08:18:22",
+        "modified_gmt": "2026-12-05T21:18:22",
+        "slug": "aider-les-collaborateurs-a-produire-un-travail-plus-fiable",
+        "status": "publish",
+        "type": "post",
+        "link": "https://perfsystemique.fr/aider-les-collaborateurs-a-produire-un-travail-plus-fiable/",
+        "title": {
+          "rendered": "Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander"
+        },
+        "content": {
+          "rendered": "<h2>La situation : un dossier rendu à l&rsquo;heure, puis repris le soir</h2>\n<p>Le dossier mensuel arrive à l&rsquo;heure sur le bureau du responsable. Le soir, il le reprend : deux totaux à corriger, une pièce justificative manquante, une conclusion à reformuler. Il le renvoie corrigé. Le mois suivant, il refait les mêmes corrections.</p>\n<p>On voit cette scène dans beaucoup d&rsquo;entreprises calédoniennes, au bureau comme à l&rsquo;atelier. Ce peut être un rapprochement bancaire, un devis, un compte rendu de chantier ou une fiche de contrôle qualité. Le travail est fait, dans les délais, par des personnes compétentes. Il revient pourtant avec des corrections, et souvent les mêmes.</p>\n<p>Le dirigeant a déjà agi. Il a rappelé en réunion l&rsquo;importance de la qualité. Il a parfois financé une formation. Son encadrement relit tout, avec sérieux. Ces efforts sont utiles : ils empêchent les erreurs de sortir de l&rsquo;entreprise.</p>\n<p>Reste une question : à quoi ressemble un dossier réussi ? Dans la plupart des équipes, cette image existe seulement dans la tête du responsable. Le collaborateur rend ce qu&rsquo;il croit attendu. Et quand le responsable corrige lui-même, le soir, celui qui a produit le dossier ignore ce qui a été changé.</p>\n<h2>La conséquence : le responsable devient le dernier contrôle de tout</h2>\n<p>Le premier effet se voit dans l&rsquo;agenda de l&rsquo;encadrement. Chaque dossier passe par une relecture complète. Ce temps est pris sur le reste : préparer le comité, suivre les clients, accompagner l&rsquo;équipe.</p>\n<p>Le deuxième effet touche les délais. Un dossier corrigé fait un aller-retour de plus. Quand le responsable est absent ou débordé, les dossiers s&#8217;empilent en attendant sa relecture. L&rsquo;équipe dépend d&rsquo;une seule personne pour livrer.</p>\n<p>Le troisième effet est plus discret, et il coûte cher : les collaborateurs progressent peu. Une correction faite en silence n&rsquo;apprend rien à celui qui a produit le travail. Il refait la même erreur le mois suivant, de bonne foi. Certains finissent par rendre un travail « à peu près », puisqu&rsquo;il sera repris de toute façon. D&rsquo;autres se découragent, parce qu&rsquo;ils voient leur dossier revenir sans comprendre pourquoi.</p>\n<p>Personne n&rsquo;est en faute dans ce mécanisme. Le responsable protège la qualité. Le collaborateur fait de son mieux avec ce qu&rsquo;il sait. Il leur manque un repère commun, écrit, que les deux peuvent regarder ensemble.</p>\n<h2>La méthode : montrer un travail réussi, puis écrire ce qu&rsquo;on vérifie avant de rendre</h2>\n<p>La méthode tient en trois gestes. Elle commence par les travaux qui reviennent souvent, chaque semaine ou chaque mois.</p>\n<ul>\n<li>Montrer un exemple de travail réussi. Choisissez un dossier récent jugé bon, annotez-le si besoin, et rangez-le là où l&rsquo;équipe le trouve. Un exemple montre en une minute ce qu&rsquo;une consigne écrite peine à expliquer.</li>\n<li>Écrire, avec la personne qui produit le travail, les quatre ou cinq points qu&rsquo;elle vérifie avant de le rendre. Des points concrets : les totaux concordent avec le relevé, chaque ligne a sa pièce, la conclusion tient en trois phrases. Une page suffit.</li>\n<li>Faire de chaque correction un ajout à la liste. Quand une erreur revient, le responsable en parle avec la personne qui a produit le dossier. Ensemble, ils ajoutent le point de contrôle à la liste. Mois après mois, la liste contient les erreurs que l&rsquo;équipe fait vraiment.</li>\n</ul>\n<p>Écrivez cette liste avec le collaborateur. Il connaît les pièges de son travail mieux que personne : la donnée qui arrive en retard, le fichier qui change de format, le client qui envoie ses pièces par trois canaux. Il se servira d&rsquo;une liste qui parle de ses propres pièges.</p>\n<p>Le rôle du responsable change aussi. Il relit toujours, mais il commence par la liste : les points sont-ils vérifiés ? Il relit plus vite. Il garde son attention pour les points qui demandent son avis.</p>\n<h2>L&rsquo;indicateur : la part des dossiers acceptés sans retouche</h2>\n<p>Un seul indicateur suffit pour suivre le progrès : la part des dossiers acceptés sans retouche, du premier coup. Comptez-la pour un type de travail précis, chaque mois.</p>\n<p>Notez où vous en êtes avant de changer quoi que ce soit. Un mois d&rsquo;observation suffit : sur les dossiers rendus, combien sont acceptés tels quels ? Ce chiffre est le vôtre, et il sert de référence.</p>\n<p>Suivez ensuite deux signes complémentaires. Le temps de relecture du responsable, d&rsquo;abord : il doit baisser. Les erreurs qui reviennent, ensuite : chaque erreur ajoutée à la liste doit devenir rare dans les mois qui suivent. Si une erreur revient malgré la liste, sa cause est sans doute ailleurs : une information qui arrive fausse, un outil mal réglé, un délai trop court. C&rsquo;est alors à l&rsquo;encadrement de régler le problème.</p>\n<p>Partagez l&rsquo;indicateur avec l&rsquo;équipe. Une progression visible encourage, et chacun voit le résultat de ses efforts.</p>\n<h2>L&rsquo;invitation : par quel dossier commencer ?</h2>\n<p>Commencez petit. Choisissez un seul travail, celui qui revient le plus souvent avec des corrections. Ce mois-ci, comptez les dossiers acceptés sans retouche. Ensuite, prenez un exemple réussi et une heure avec la personne qui le produit pour écrire sa liste. Un mois plus tard, comparez.</p>\n<p>Les organisations où le travail est fiable ont rarement des collaborateurs plus doués qu&rsquo;ailleurs. Elles ont rendu visible ce que « bien fait » veut dire, et elles laissent chacun le vérifier lui-même. Vos équipes ont déjà les compétences : donnez-leur ce repère.</p>\n<p>Dans votre équipe, quel dossier revient le plus souvent avec des corrections ?</p>\n<p>PerfEco peut organiser ce travail avec vos équipes. Nous repérons les dossiers les plus souvent corrigés. Nous animons l&rsquo;écriture des premières listes avec les personnes concernées, sans mettre personne en cause. Puis nous aidons vos responsables à garder l&rsquo;habitude, mois après mois. Vos collaborateurs restent les auteurs de leur travail et de leurs progrès.</p>\n<p>Pour en parler, PerfEco vous propose un premier échange pour faire le point avec vous : contact@perfeco.nc ou +687 73 08 75.</p>\n",
+          "protected": false
+        },
+        "excerpt": {
+          "rendered": "<p>Le dossier revient corrigé, chaque mois, avec les mêmes erreurs. Montrez un exemple réussi et écrivez avec la personne ce qu&rsquo;elle vérifie avant de rendre, pour que le dossier soit juste du premier coup.</p>\n",
+          "protected": false
+        },
+        "author": 1,
+        "featured_media": 0,
+        "comment_status": "closed",
+        "ping_status": "open",
+        "sticky": false,
+        "template": "",
+        "format": "standard",
+        "meta": {
+          "_exactmetrics_skip_tracking": false,
+          "footnotes": "",
+          "jetpack_publicize_message": "",
+          "jetpack_publicize_feature_enabled": false,
+          "jetpack_social_post_already_shared": true,
+          "jetpack_social_options": {
+            "image_generator_settings": {
+              "template": "highway",
+              "default_image_id": 0,
+              "font": "",
+              "enabled": false
+            },
+            "version": 2
+          },
+          "jetpack_post_was_ever_published": false
+        },
+        "categories": [
+          11
+        ],
+        "tags": [
+          43,
+          13,
+          22,
+          14,
+          42
+        ],
+        "class_list": [
+          "post-176",
+          "post",
+          "type-post",
+          "status-publish",
+          "format-standard",
+          "hentry",
+          "category-organisation",
+          "tag-autonomie",
+          "tag-management",
+          "tag-organisation",
+          "tag-performance",
+          "tag-qualite"
+        ],
+        "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.6 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander - Perfsystemique.fr</title>\n<!-- Avis aux administrateurs et administratrices : cette page n’affiche pas de méta description car elle n’en a pas. Vous pouvez donc soit l’ajouter spécifiquement pour cette page soit vous rendre dans vos réglages (Yoast SEO - Réglages) pour configurer un modèle. -->\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://perfsystemique.fr/aider-les-collaborateurs-a-produire-un-travail-plus-fiable/\" />\n<meta property=\"og:locale\" content=\"fr_FR\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander - Perfsystemique.fr\" />\n<meta property=\"og:description\" content=\"Le dossier revient corrigé, chaque mois, avec les mêmes erreurs. Montrez un exemple réussi et écrivez avec la personne ce qu&#039;elle vérifie avant de rendre, pour que le dossier soit juste du premier coup.\" />\n<meta property=\"og:url\" content=\"https://perfsystemique.fr/aider-les-collaborateurs-a-produire-un-travail-plus-fiable/\" />\n<meta property=\"og:site_name\" content=\"Perfsystemique.fr\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/PerfecoNC/\" />\n<meta property=\"article:published_time\" content=\"2026-12-10T00:03:00+00:00\" />\n<meta name=\"author\" content=\"Jean-Michel Blaise\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Écrit par\" />\n\t<meta name=\"twitter:data1\" content=\"Jean-Michel Blaise\" />\n\t<meta name=\"twitter:label2\" content=\"Durée de lecture estimée\" />\n\t<meta name=\"twitter:data2\" content=\"5 minutes\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/aider-les-collaborateurs-a-produire-un-travail-plus-fiable\\/#article\",\"isPartOf\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/aider-les-collaborateurs-a-produire-un-travail-plus-fiable\\/\"},\"author\":{\"name\":\"Jean-Michel Blaise\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\"},\"headline\":\"Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander\",\"datePublished\":\"2026-12-10T00:03:00+00:00\",\"mainEntityOfPage\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/aider-les-collaborateurs-a-produire-un-travail-plus-fiable\\/\"},\"wordCount\":1025,\"keywords\":[\"Autonomie\",\"Management\",\"Organisation\",\"Performance\",\"Qualité\"],\"articleSection\":[\"Organisation\"],\"inLanguage\":\"fr-FR\"},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/aider-les-collaborateurs-a-produire-un-travail-plus-fiable\\/\",\"url\":\"https:\\/\\/perfsystemique.fr\\/aider-les-collaborateurs-a-produire-un-travail-plus-fiable\\/\",\"name\":\"Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander - Perfsystemique.fr\",\"isPartOf\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/#website\"},\"datePublished\":\"2026-12-10T00:03:00+00:00\",\"author\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/aider-les-collaborateurs-a-produire-un-travail-plus-fiable\\/#breadcrumb\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/perfsystemique.fr\\/aider-les-collaborateurs-a-produire-un-travail-plus-fiable\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/aider-les-collaborateurs-a-produire-un-travail-plus-fiable\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https:\\/\\/perfsystemique.fr\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#website\",\"url\":\"https:\\/\\/perfsystemique.fr\\/\",\"name\":\"Perfsystemique.fr\",\"description\":\"Aligner stratégie, organisation, finance et opérations pour une performance durable\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/perfsystemique.fr\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"fr-FR\"},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\",\"name\":\"Jean-Michel Blaise\",\"image\":{\"@type\":\"ImageObject\",\"inLanguage\":\"fr-FR\",\"@id\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"contentUrl\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"caption\":\"Jean-Michel Blaise\"},\"sameAs\":[\"http:\\/\\/perfsystemique.fr\"],\"url\":\"https:\\/\\/perfsystemique.fr\\/author\\/admin7804\\/\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+        "yoast_head_json": {
+          "title": "Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander - Perfsystemique.fr",
+          "robots": {
+            "index": "index",
+            "follow": "follow",
+            "max-snippet": "max-snippet:-1",
+            "max-image-preview": "max-image-preview:large",
+            "max-video-preview": "max-video-preview:-1"
+          },
+          "canonical": "https://perfsystemique.fr/aider-les-collaborateurs-a-produire-un-travail-plus-fiable/",
+          "og_locale": "fr_FR",
+          "og_type": "article",
+          "og_title": "Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander - Perfsystemique.fr",
+          "og_description": "Le dossier revient corrigé, chaque mois, avec les mêmes erreurs. Montrez un exemple réussi et écrivez avec la personne ce qu'elle vérifie avant de rendre, pour que le dossier soit juste du premier coup.",
+          "og_url": "https://perfsystemique.fr/aider-les-collaborateurs-a-produire-un-travail-plus-fiable/",
+          "og_site_name": "Perfsystemique.fr",
+          "article_publisher": "https://www.facebook.com/PerfecoNC/",
+          "article_published_time": "2026-12-10T00:03:00+00:00",
+          "author": "Jean-Michel Blaise",
+          "twitter_card": "summary_large_image",
+          "twitter_misc": {
+            "Écrit par": "Jean-Michel Blaise",
+            "Durée de lecture estimée": "5 minutes"
+          },
+          "schema": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "@id": "https://perfsystemique.fr/aider-les-collaborateurs-a-produire-un-travail-plus-fiable/#article",
+                "isPartOf": {
+                  "@id": "https://perfsystemique.fr/aider-les-collaborateurs-a-produire-un-travail-plus-fiable/"
+                },
+                "author": {
+                  "name": "Jean-Michel Blaise",
+                  "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953"
+                },
+                "headline": "Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander",
+                "datePublished": "2026-12-10T00:03:00+00:00",
+                "mainEntityOfPage": {
+                  "@id": "https://perfsystemique.fr/aider-les-collaborateurs-a-produire-un-travail-plus-fiable/"
+                },
+                "wordCount": 1025,
+                "keywords": [
+                  "Autonomie",
+                  "Management",
+                  "Organisation",
+                  "Performance",
+                  "Qualité"
+                ],
+                "articleSection": [
+                  "Organisation"
+                ],
+                "inLanguage": "fr-FR"
+              },
+              {
+                "@type": "WebPage",
+                "@id": "https://perfsystemique.fr/aider-les-collaborateurs-a-produire-un-travail-plus-fiable/",
+                "url": "https://perfsystemique.fr/aider-les-collaborateurs-a-produire-un-travail-plus-fiable/",
+                "name": "Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander - Perfsystemique.fr",
+                "isPartOf": {
+                  "@id": "https://perfsystemique.fr/#website"
+                },
+                "datePublished": "2026-12-10T00:03:00+00:00",
+                "author": {
+                  "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953"
+                },
+                "breadcrumb": {
+                  "@id": "https://perfsystemique.fr/aider-les-collaborateurs-a-produire-un-travail-plus-fiable/#breadcrumb"
+                },
+                "inLanguage": "fr-FR",
+                "potentialAction": [
+                  {
+                    "@type": "ReadAction",
+                    "target": [
+                      "https://perfsystemique.fr/aider-les-collaborateurs-a-produire-un-travail-plus-fiable/"
+                    ]
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "@id": "https://perfsystemique.fr/aider-les-collaborateurs-a-produire-un-travail-plus-fiable/#breadcrumb",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Accueil",
+                    "item": "https://perfsystemique.fr/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander"
+                  }
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://perfsystemique.fr/#website",
+                "url": "https://perfsystemique.fr/",
+                "name": "Perfsystemique.fr",
+                "description": "Aligner stratégie, organisation, finance et opérations pour une performance durable",
+                "potentialAction": [
+                  {
+                    "@type": "SearchAction",
+                    "target": {
+                      "@type": "EntryPoint",
+                      "urlTemplate": "https://perfsystemique.fr/?s={search_term_string}"
+                    },
+                    "query-input": {
+                      "@type": "PropertyValueSpecification",
+                      "valueRequired": true,
+                      "valueName": "search_term_string"
+                    }
+                  }
+                ],
+                "inLanguage": "fr-FR"
+              },
+              {
+                "@type": "Person",
+                "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953",
+                "name": "Jean-Michel Blaise",
+                "image": {
+                  "@type": "ImageObject",
+                  "inLanguage": "fr-FR",
+                  "@id": "https://secure.gravatar.com/avatar/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g",
+                  "url": "https://secure.gravatar.com/avatar/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g",
+                  "contentUrl": "https://secure.gravatar.com/avatar/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g",
+                  "caption": "Jean-Michel Blaise"
+                },
+                "sameAs": [
+                  "http://perfsystemique.fr"
+                ],
+                "url": "https://perfsystemique.fr/author/admin7804/"
+              }
+            ]
+          }
+        },
+        "jetpack_publicize_connections": [
+          {
+            "id": "32089949",
+            "username": "Jean-Michel  Blaise",
+            "connection_id": "25897449",
+            "display_name": "Jean-Michel  Blaise",
+            "external_handle": "",
+            "external_id": "C7Z6Ry4olO",
+            "profile_link": "https://www.linkedin.com/in/jean-michel-blaise-2867a337b",
+            "profile_picture": "https://media.licdn.com/dms/image/v2/D5603AQFuhUnwnN4zyw/profile-displayphoto-shrink_100_100/B56ZjFQ5KLHAAU-/0/1755656197004?e=1784160000&v=beta&t=z4L4H1kLLPGpvEUC3fnGD_Uj16COBPlF3NJEszZZa_I",
+            "service_label": "LinkedIn",
+            "service_name": "linkedin",
+            "shared": true,
+            "template": "",
+            "wpcom_user_id": 0
+          },
+          {
+            "id": "32089959",
+            "username": "PerfEco Consulting NC",
+            "connection_id": "25897454",
+            "display_name": "PerfEco Consulting NC",
+            "external_handle": "",
+            "external_id": "552866114572775",
+            "profile_link": "https://www.facebook.com/552866114572775",
+            "profile_picture": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/474380228_122135251742542192_3652025823566324122_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=7G0js3hLOY0Q7kNvwEnTlil&_nc_oc=AdrPMRzBMixoClykHg3LPKaxooK3hLhV0Vd_doVwf_GYJk845-FpUw_n1w3CO6Wplyk&_nc_zt=24&_nc_ht=scontent-dfw5-1.xx&edm=AGaHXAAEAAAA&_nc_gid=A4cQLJWKt16pn4NH72NxVg&_nc_tpa=Q5bMBQKVgKEgFm6fj9RwIaITrJ-w-i4xpei7KTtrmTzwJpY8XMTDrVUWWJkoWZukU7AeXZVSzmZU&oh=00_AQXhhBocZ_Rp_gvB9bjOukiOi0m7hADm1tVl7dC7SeXjYA&oe=6B247E1B",
+            "service_label": "Facebook",
+            "service_name": "facebook",
+            "shared": true,
+            "template": "",
+            "wpcom_user_id": 0
+          }
+        ],
+        "jetpack_featured_media_url": "",
+        "jetpack-related-posts": [],
+        "_links": {
+          "self": [
+            {
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/176",
+              "targetHints": {
+                "allow": [
+                  "GET",
+                  "POST",
+                  "PUT",
+                  "PATCH",
+                  "DELETE"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts"
+            }
+          ],
+          "about": [
+            {
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/types/post"
+            }
+          ],
+          "author": [
+            {
+              "embeddable": true,
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/users/1"
+            }
+          ],
+          "replies": [
+            {
+              "embeddable": true,
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/comments?post=176"
+            }
+          ],
+          "version-history": [
+            {
+              "count": 1,
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/176/revisions"
+            }
+          ],
+          "predecessor-version": [
+            {
+              "id": 177,
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/176/revisions/177"
+            }
+          ],
+          "wp:attachment": [
+            {
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/media?parent=176"
+            }
+          ],
+          "wp:term": [
+            {
+              "taxonomy": "category",
+              "embeddable": true,
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/categories?post=176"
+            },
+            {
+              "taxonomy": "post_tag",
+              "embeddable": true,
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/tags?post=176"
+            }
+          ],
+          "curies": [
+            {
+              "name": "wp",
+              "href": "https://api.w.org/{rel}",
+              "templated": true
+            }
+          ]
+        }
+      },
       {
         "id": 174,
         "date": "2026-12-08T11:03:00",
@@ -238,7 +559,7 @@
             "external_handle": "",
             "external_id": "552866114572775",
             "profile_link": "https://www.facebook.com/552866114572775",
-            "profile_picture": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-1/474380228_122135251742542192_3652025823566324122_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=JBGzGuaMNWoQ7kNvwE55asX&_nc_oc=AdqAPAqmIerNxBKkFslPZjn05Qq6uKV0FmYsMJVb3NfuENtkB7aK1df_kAP-4os1H-0&_nc_zt=24&_nc_ht=scontent-dfw5-3.xx&edm=AGaHXAAEAAAA&_nc_gid=rln_MdJKPIv5os3wgUIRqA&_nc_tpa=Q5bMBQJSJfubXQVUxDYlQZEdWkC1OsLlVCUMHm0kE9CLtKPyYck8V7l5MAfwr2ouCOAmy4X-kFVa&oh=00_AQXh6u77f_2CsWz5cFnfoRjrXd6_XelYm8Qp2ux2R0hEWA&oe=6B1C951B",
+            "profile_picture": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/474380228_122135251742542192_3652025823566324122_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=7G0js3hLOY0Q7kNvwEnTlil&_nc_oc=AdrPMRzBMixoClykHg3LPKaxooK3hLhV0Vd_doVwf_GYJk845-FpUw_n1w3CO6Wplyk&_nc_zt=24&_nc_ht=scontent-dfw5-1.xx&edm=AGaHXAAEAAAA&_nc_gid=A4cQLJWKt16pn4NH72NxVg&_nc_tpa=Q5bMBQKVgKEgFm6fj9RwIaITrJ-w-i4xpei7KTtrmTzwJpY8XMTDrVUWWJkoWZukU7AeXZVSzmZU&oh=00_AQXhhBocZ_Rp_gvB9bjOukiOi0m7hADm1tVl7dC7SeXjYA&oe=6B247E1B",
             "service_label": "Facebook",
             "service_name": "facebook",
             "shared": true,
@@ -322,670 +643,31 @@
             }
           ]
         }
-      },
-      {
-        "id": 171,
-        "date": "2026-12-03T11:03:00",
-        "date_gmt": "2026-12-03T00:03:00",
-        "guid": {
-          "rendered": "https://perfsystemique.fr/?p=171"
-        },
-        "modified": "2026-11-27T07:36:17",
-        "modified_gmt": "2026-11-26T20:36:17",
-        "slug": "numeriser-sans-ajouter-de-complexite",
-        "status": "publish",
-        "type": "post",
-        "link": "https://perfsystemique.fr/numeriser-sans-ajouter-de-complexite/",
-        "title": {
-          "rendered": "Numériser sans ajouter de complexité : pourquoi chaque dossier est saisi deux fois"
-        },
-        "content": {
-          "rendered": "<h2>La situation : le nouvel outil tourne, l&rsquo;ancien circuit aussi</h2>\n<p>Votre logiciel de notes de frais tourne depuis des mois. Pourtant, chaque dossier existe encore deux fois : dans l&rsquo;outil et sur papier.</p>\n<p>La scène se retrouve dans beaucoup d&rsquo;organisations calédoniennes, pour les notes de frais, les demandes d&rsquo;achat ou les congés. Le déploiement a été conduit avec soin : un cahier des charges, un prestataire, des formations, une date de démarrage tenue. L&rsquo;outil tourne et les équipes s&rsquo;en servent.</p>\n<p>Mais à côté de lui, l&rsquo;ancien circuit continue. Les justificatifs papier passent encore de bureau en bureau pour signature. La comptabilité tient toujours son fichier Excel, « pour vérifier ». Un responsable imprime le récapitulatif mensuel pour l&rsquo;annoter à la main. Le travail se fait ainsi deux fois : une fois dans l&rsquo;outil, une fois dans le circuit d&rsquo;avant.</p>\n<p>Personne n&rsquo;a commis de faute. Chacun a gardé ce qui le rassurait, et pour de bonnes raisons. L&rsquo;audit avait demandé un contrôle, une habitude avait fait ses preuves, et personne ne voulait perdre une information pendant la transition. Ce qui manque, c&rsquo;est une décision : celle d&rsquo;arrêter l&rsquo;ancien circuit, à une date connue de tous.</p>\n<h2>La conséquence : du travail en double et un outil mal jugé</h2>\n<p>Le premier effet se voit dans les journées. La même information est saisie deux fois, vérifiée deux fois, parfois corrigée à deux endroits. Le temps passé augmente au moment précis où chacun attendait qu&rsquo;il baisse.</p>\n<p>Le deuxième effet touche la fiabilité des chiffres. Deux supports finissent toujours par diverger. Une correction faite dans le fichier Excel n&rsquo;arrive pas dans l&rsquo;outil, ou l&rsquo;inverse. En comité, deux chiffres circulent pour le même sujet. La discussion porte alors sur leur écart, et la décision attend.</p>\n<p>Le troisième effet coûte le plus cher à long terme : l&rsquo;outil est mal jugé. Les équipes le vivent comme une charge de plus. La direction se demande si l&rsquo;investissement était le bon. Le prochain projet numérique démarre avec un a priori défavorable. La difficulté venait pourtant de l&rsquo;organisation autour de l&rsquo;outil.</p>\n<p>Un circuit compliqué, une fois numérisé, reste compliqué. L&rsquo;outil reproduit fidèlement ce qu&rsquo;on lui confie, y compris les étapes devenues inutiles.</p>\n<h2>La méthode : écrire ce que l&rsquo;outil remplace, puis arrêter l&rsquo;ancien circuit</h2>\n<p>La méthode tient en trois gestes. Elle s&rsquo;applique avant un démarrage. Elle s&rsquo;applique aussi à un outil déjà en service depuis des mois.</p>\n<ul>\n<li>Écrire sur une page ce que l&rsquo;outil remplace : quel formulaire disparaît, quel fichier s&rsquo;arrête, quelle signature devient inutile, quel classement papier se termine.</li>\n<li>Fixer une date d&rsquo;arrêt pour chaque élément de l&rsquo;ancien circuit, et l&rsquo;annoncer à toutes les personnes concernées. Une date connue de tous rassure : chacun peut se préparer.</li>\n<li>Examiner les copies « de sécurité » une par une. Pour chacune, poser la question : contre quel risque protège-t-elle ? Si le risque est réel, l&rsquo;outil doit le couvrir, par un contrôle, une validation ou un historique. Si le risque a disparu, la copie s&rsquo;arrête à la date prévue.</li>\n</ul>\n<p>Cette page s&rsquo;écrit avec ceux qui traitent les dossiers chaque jour. Ils savent quelles copies existent encore, et pourquoi. Ils connaissent aussi les contournements que personne n&rsquo;a documentés. La direction tranche ensuite : ce qui s&rsquo;arrête, à quelle date, et qui reste responsable des contrôles maintenus.</p>\n<p>Le rôle de PerfEco est d&rsquo;organiser ce travail. Nous préparons le relevé avec les équipes. Nous posons à chaque copie la question du risque, sans mettre personne en cause. Puis nous aidons la direction à arbitrer. Vous gardez la main sur les décisions, et le résultat vous appartient.</p>\n<p>Un principe guide l&rsquo;ensemble : simplifier le circuit avant de le numériser. Une étape retirée avant le démarrage n&rsquo;aura jamais à être paramétrée, maintenue ou expliquée aux nouveaux arrivants. Votre outil est déjà en service ? Retirez d&rsquo;abord ce qui fait doublon. Réglez ensuite l&rsquo;outil sur le circuit allégé.</p>\n<h2>L&rsquo;indicateur : les dossiers encore saisis deux fois</h2>\n<p>Un indicateur suffit pour savoir si l&rsquo;outil a simplifié le travail : le nombre de dossiers encore saisis deux fois, trois mois après le démarrage.</p>\n<p>Il se mesure sans système particulier. Prenez un échantillon de dossiers du mois, par exemple vingt notes de frais. Pour chacun, vérifiez s&rsquo;il existe aussi sur papier ou dans un fichier parallèle. Notez le résultat. Refaites le même relevé le trimestre suivant, sur le même type de dossier.</p>\n<p>Deux mesures complémentaires peuvent l&rsquo;accompagner :</p>\n<ul>\n<li>le délai entre la demande et la décision, sur ce même type de dossier ;</li>\n<li>le nombre de fichiers parallèles encore tenus à jour dans les services.</li>\n</ul>\n<p>Le but est de voir ces chiffres baisser d&rsquo;un relevé à l&rsquo;autre. Chaque organisation fixe sa propre cible sur ses propres dossiers. En comité, ces chiffres permettent de juger l&rsquo;outil sur des faits.</p>\n<h2>L&rsquo;invitation : partir d&rsquo;un outil que vous avez déjà</h2>\n<p>Vous avez sans doute déjà un outil dans ce cas : déployé, utilisé, et toujours doublé par un circuit plus ancien. C&rsquo;est un bon point de départ : l&rsquo;outil existe et les équipes le connaissent. Il reste à décider ce qui s&rsquo;arrête.</p>\n<p>Commencez par une question simple, à poser lors de votre prochain comité : quel outil récent tourne encore à côté de son ancien circuit ?</p>\n<p>Si vous voulez faire le point sur votre situation, PerfEco propose un diagnostic stratégique de 60 minutes, confidentiel. Vous repartez avec deux à trois pistes concrètes. Pour en parler : contact@perfeco.nc ou +687 73 08 75.</p>\n",
-          "protected": false
-        },
-        "excerpt": {
-          "rendered": "<p>Le nouvel outil tourne, l&rsquo;ancien circuit aussi. Écrivez ce que l&rsquo;outil remplace, puis fixez la date d&rsquo;arrêt de l&rsquo;ancien circuit : le travail ne se fait plus qu&rsquo;une fois.</p>\n",
-          "protected": false
-        },
-        "author": 1,
-        "featured_media": 0,
-        "comment_status": "closed",
-        "ping_status": "open",
-        "sticky": false,
-        "template": "",
-        "format": "standard",
-        "meta": {
-          "_exactmetrics_skip_tracking": false,
-          "footnotes": "",
-          "jetpack_publicize_message": "",
-          "jetpack_publicize_feature_enabled": false,
-          "jetpack_social_post_already_shared": true,
-          "jetpack_social_options": {
-            "image_generator_settings": {
-              "template": "highway",
-              "default_image_id": 0,
-              "font": "",
-              "enabled": false
-            },
-            "version": 2
-          },
-          "jetpack_post_was_ever_published": false
-        },
-        "categories": [
-          11
-        ],
-        "tags": [
-          41,
-          22,
-          14,
-          36,
-          37
-        ],
-        "class_list": [
-          "post-171",
-          "post",
-          "type-post",
-          "status-publish",
-          "format-standard",
-          "hentry",
-          "category-organisation",
-          "tag-digitalisation",
-          "tag-organisation",
-          "tag-performance",
-          "tag-processus",
-          "tag-simplification"
-        ],
-        "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.6 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Numériser sans ajouter de complexité : pourquoi chaque dossier est saisi deux fois - Perfsystemique.fr</title>\n<!-- Avis aux administrateurs et administratrices : cette page n’affiche pas de méta description car elle n’en a pas. Vous pouvez donc soit l’ajouter spécifiquement pour cette page soit vous rendre dans vos réglages (Yoast SEO - Réglages) pour configurer un modèle. -->\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://perfsystemique.fr/numeriser-sans-ajouter-de-complexite/\" />\n<meta property=\"og:locale\" content=\"fr_FR\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Numériser sans ajouter de complexité : pourquoi chaque dossier est saisi deux fois - Perfsystemique.fr\" />\n<meta property=\"og:description\" content=\"Le nouvel outil tourne, l&#039;ancien circuit aussi. Écrivez ce que l&#039;outil remplace, puis fixez la date d&#039;arrêt de l&#039;ancien circuit : le travail ne se fait plus qu&#039;une fois.\" />\n<meta property=\"og:url\" content=\"https://perfsystemique.fr/numeriser-sans-ajouter-de-complexite/\" />\n<meta property=\"og:site_name\" content=\"Perfsystemique.fr\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/PerfecoNC/\" />\n<meta property=\"article:published_time\" content=\"2026-12-03T00:03:00+00:00\" />\n<meta name=\"author\" content=\"Jean-Michel Blaise\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Écrit par\" />\n\t<meta name=\"twitter:data1\" content=\"Jean-Michel Blaise\" />\n\t<meta name=\"twitter:label2\" content=\"Durée de lecture estimée\" />\n\t<meta name=\"twitter:data2\" content=\"5 minutes\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/numeriser-sans-ajouter-de-complexite\\/#article\",\"isPartOf\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/numeriser-sans-ajouter-de-complexite\\/\"},\"author\":{\"name\":\"Jean-Michel Blaise\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\"},\"headline\":\"Numériser sans ajouter de complexité : pourquoi chaque dossier est saisi deux fois\",\"datePublished\":\"2026-12-03T00:03:00+00:00\",\"mainEntityOfPage\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/numeriser-sans-ajouter-de-complexite\\/\"},\"wordCount\":948,\"keywords\":[\"Digitalisation\",\"Organisation\",\"Performance\",\"Processus\",\"Simplification\"],\"articleSection\":[\"Organisation\"],\"inLanguage\":\"fr-FR\"},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/numeriser-sans-ajouter-de-complexite\\/\",\"url\":\"https:\\/\\/perfsystemique.fr\\/numeriser-sans-ajouter-de-complexite\\/\",\"name\":\"Numériser sans ajouter de complexité : pourquoi chaque dossier est saisi deux fois - Perfsystemique.fr\",\"isPartOf\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/#website\"},\"datePublished\":\"2026-12-03T00:03:00+00:00\",\"author\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/numeriser-sans-ajouter-de-complexite\\/#breadcrumb\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/perfsystemique.fr\\/numeriser-sans-ajouter-de-complexite\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/numeriser-sans-ajouter-de-complexite\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https:\\/\\/perfsystemique.fr\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Numériser sans ajouter de complexité : pourquoi chaque dossier est saisi deux fois\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#website\",\"url\":\"https:\\/\\/perfsystemique.fr\\/\",\"name\":\"Perfsystemique.fr\",\"description\":\"Aligner stratégie, organisation, finance et opérations pour une performance durable\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/perfsystemique.fr\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"fr-FR\"},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\",\"name\":\"Jean-Michel Blaise\",\"image\":{\"@type\":\"ImageObject\",\"inLanguage\":\"fr-FR\",\"@id\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"contentUrl\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"caption\":\"Jean-Michel Blaise\"},\"sameAs\":[\"http:\\/\\/perfsystemique.fr\"],\"url\":\"https:\\/\\/perfsystemique.fr\\/author\\/admin7804\\/\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
-        "yoast_head_json": {
-          "title": "Numériser sans ajouter de complexité : pourquoi chaque dossier est saisi deux fois - Perfsystemique.fr",
-          "robots": {
-            "index": "index",
-            "follow": "follow",
-            "max-snippet": "max-snippet:-1",
-            "max-image-preview": "max-image-preview:large",
-            "max-video-preview": "max-video-preview:-1"
-          },
-          "canonical": "https://perfsystemique.fr/numeriser-sans-ajouter-de-complexite/",
-          "og_locale": "fr_FR",
-          "og_type": "article",
-          "og_title": "Numériser sans ajouter de complexité : pourquoi chaque dossier est saisi deux fois - Perfsystemique.fr",
-          "og_description": "Le nouvel outil tourne, l'ancien circuit aussi. Écrivez ce que l'outil remplace, puis fixez la date d'arrêt de l'ancien circuit : le travail ne se fait plus qu'une fois.",
-          "og_url": "https://perfsystemique.fr/numeriser-sans-ajouter-de-complexite/",
-          "og_site_name": "Perfsystemique.fr",
-          "article_publisher": "https://www.facebook.com/PerfecoNC/",
-          "article_published_time": "2026-12-03T00:03:00+00:00",
-          "author": "Jean-Michel Blaise",
-          "twitter_card": "summary_large_image",
-          "twitter_misc": {
-            "Écrit par": "Jean-Michel Blaise",
-            "Durée de lecture estimée": "5 minutes"
-          },
-          "schema": {
-            "@context": "https://schema.org",
-            "@graph": [
-              {
-                "@type": "Article",
-                "@id": "https://perfsystemique.fr/numeriser-sans-ajouter-de-complexite/#article",
-                "isPartOf": {
-                  "@id": "https://perfsystemique.fr/numeriser-sans-ajouter-de-complexite/"
-                },
-                "author": {
-                  "name": "Jean-Michel Blaise",
-                  "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953"
-                },
-                "headline": "Numériser sans ajouter de complexité : pourquoi chaque dossier est saisi deux fois",
-                "datePublished": "2026-12-03T00:03:00+00:00",
-                "mainEntityOfPage": {
-                  "@id": "https://perfsystemique.fr/numeriser-sans-ajouter-de-complexite/"
-                },
-                "wordCount": 948,
-                "keywords": [
-                  "Digitalisation",
-                  "Organisation",
-                  "Performance",
-                  "Processus",
-                  "Simplification"
-                ],
-                "articleSection": [
-                  "Organisation"
-                ],
-                "inLanguage": "fr-FR"
-              },
-              {
-                "@type": "WebPage",
-                "@id": "https://perfsystemique.fr/numeriser-sans-ajouter-de-complexite/",
-                "url": "https://perfsystemique.fr/numeriser-sans-ajouter-de-complexite/",
-                "name": "Numériser sans ajouter de complexité : pourquoi chaque dossier est saisi deux fois - Perfsystemique.fr",
-                "isPartOf": {
-                  "@id": "https://perfsystemique.fr/#website"
-                },
-                "datePublished": "2026-12-03T00:03:00+00:00",
-                "author": {
-                  "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953"
-                },
-                "breadcrumb": {
-                  "@id": "https://perfsystemique.fr/numeriser-sans-ajouter-de-complexite/#breadcrumb"
-                },
-                "inLanguage": "fr-FR",
-                "potentialAction": [
-                  {
-                    "@type": "ReadAction",
-                    "target": [
-                      "https://perfsystemique.fr/numeriser-sans-ajouter-de-complexite/"
-                    ]
-                  }
-                ]
-              },
-              {
-                "@type": "BreadcrumbList",
-                "@id": "https://perfsystemique.fr/numeriser-sans-ajouter-de-complexite/#breadcrumb",
-                "itemListElement": [
-                  {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Accueil",
-                    "item": "https://perfsystemique.fr/"
-                  },
-                  {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Numériser sans ajouter de complexité : pourquoi chaque dossier est saisi deux fois"
-                  }
-                ]
-              },
-              {
-                "@type": "WebSite",
-                "@id": "https://perfsystemique.fr/#website",
-                "url": "https://perfsystemique.fr/",
-                "name": "Perfsystemique.fr",
-                "description": "Aligner stratégie, organisation, finance et opérations pour une performance durable",
-                "potentialAction": [
-                  {
-                    "@type": "SearchAction",
-                    "target": {
-                      "@type": "EntryPoint",
-                      "urlTemplate": "https://perfsystemique.fr/?s={search_term_string}"
-                    },
-                    "query-input": {
-                      "@type": "PropertyValueSpecification",
-                      "valueRequired": true,
-                      "valueName": "search_term_string"
-                    }
-                  }
-                ],
-                "inLanguage": "fr-FR"
-              },
-              {
-                "@type": "Person",
-                "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953",
-                "name": "Jean-Michel Blaise",
-                "image": {
-                  "@type": "ImageObject",
-                  "inLanguage": "fr-FR",
-                  "@id": "https://secure.gravatar.com/avatar/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g",
-                  "url": "https://secure.gravatar.com/avatar/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g",
-                  "contentUrl": "https://secure.gravatar.com/avatar/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g",
-                  "caption": "Jean-Michel Blaise"
-                },
-                "sameAs": [
-                  "http://perfsystemique.fr"
-                ],
-                "url": "https://perfsystemique.fr/author/admin7804/"
-              }
-            ]
-          }
-        },
-        "jetpack_publicize_connections": [
-          {
-            "id": "32089949",
-            "username": "Jean-Michel  Blaise",
-            "connection_id": "25897449",
-            "display_name": "Jean-Michel  Blaise",
-            "external_handle": "",
-            "external_id": "C7Z6Ry4olO",
-            "profile_link": "https://www.linkedin.com/in/jean-michel-blaise-2867a337b",
-            "profile_picture": "https://media.licdn.com/dms/image/v2/D5603AQFuhUnwnN4zyw/profile-displayphoto-shrink_100_100/B56ZjFQ5KLHAAU-/0/1755656197004?e=1784160000&v=beta&t=z4L4H1kLLPGpvEUC3fnGD_Uj16COBPlF3NJEszZZa_I",
-            "service_label": "LinkedIn",
-            "service_name": "linkedin",
-            "shared": true,
-            "template": "",
-            "wpcom_user_id": 0
-          },
-          {
-            "id": "32089959",
-            "username": "PerfEco Consulting NC",
-            "connection_id": "25897454",
-            "display_name": "PerfEco Consulting NC",
-            "external_handle": "",
-            "external_id": "552866114572775",
-            "profile_link": "https://www.facebook.com/552866114572775",
-            "profile_picture": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-1/474380228_122135251742542192_3652025823566324122_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=JBGzGuaMNWoQ7kNvwE55asX&_nc_oc=AdqAPAqmIerNxBKkFslPZjn05Qq6uKV0FmYsMJVb3NfuENtkB7aK1df_kAP-4os1H-0&_nc_zt=24&_nc_ht=scontent-dfw5-3.xx&edm=AGaHXAAEAAAA&_nc_gid=rln_MdJKPIv5os3wgUIRqA&_nc_tpa=Q5bMBQJSJfubXQVUxDYlQZEdWkC1OsLlVCUMHm0kE9CLtKPyYck8V7l5MAfwr2ouCOAmy4X-kFVa&oh=00_AQXh6u77f_2CsWz5cFnfoRjrXd6_XelYm8Qp2ux2R0hEWA&oe=6B1C951B",
-            "service_label": "Facebook",
-            "service_name": "facebook",
-            "shared": true,
-            "template": "",
-            "wpcom_user_id": 0
-          }
-        ],
-        "jetpack_featured_media_url": "",
-        "jetpack-related-posts": [],
-        "_links": {
-          "self": [
-            {
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/171",
-              "targetHints": {
-                "allow": [
-                  "GET",
-                  "POST",
-                  "PUT",
-                  "PATCH",
-                  "DELETE"
-                ]
-              }
-            }
-          ],
-          "collection": [
-            {
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts"
-            }
-          ],
-          "about": [
-            {
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/types/post"
-            }
-          ],
-          "author": [
-            {
-              "embeddable": true,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/users/1"
-            }
-          ],
-          "replies": [
-            {
-              "embeddable": true,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/comments?post=171"
-            }
-          ],
-          "version-history": [
-            {
-              "count": 1,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/171/revisions"
-            }
-          ],
-          "predecessor-version": [
-            {
-              "id": 172,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/171/revisions/172"
-            }
-          ],
-          "wp:attachment": [
-            {
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/media?parent=171"
-            }
-          ],
-          "wp:term": [
-            {
-              "taxonomy": "category",
-              "embeddable": true,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/categories?post=171"
-            },
-            {
-              "taxonomy": "post_tag",
-              "embeddable": true,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/tags?post=171"
-            }
-          ],
-          "curies": [
-            {
-              "name": "wp",
-              "href": "https://api.w.org/{rel}",
-              "templated": true
-            }
-          ]
-        }
-      },
-      {
-        "id": 169,
-        "date": "2026-12-01T11:03:00",
-        "date_gmt": "2026-12-01T00:03:00",
-        "guid": {
-          "rendered": "https://perfsystemique.fr/?p=169"
-        },
-        "modified": "2026-11-25T08:35:08",
-        "modified_gmt": "2026-11-24T21:35:08",
-        "slug": "comment-un-financeur-lit-un-dossier",
-        "status": "publish",
-        "type": "post",
-        "link": "https://perfsystemique.fr/comment-un-financeur-lit-un-dossier/",
-        "title": {
-          "rendered": "Comment un financeur lit votre dossier : les deux minutes qui décident"
-        },
-        "content": {
-          "rendered": "<p>Vingt dossiers attendent sur le bureau de l&rsquo;évaluateur. Il ouvre le vôtre, lit la première page, regarde le budget, puis le calendrier. Au bout de quelques minutes, il sait déjà s&rsquo;il le lira jusqu&rsquo;au bout. Dans ce troisième épisode de PerfEco Institutions, on passe de l&rsquo;autre côté de la table.</p>\n<h2>De l&rsquo;autre côté de la table</h2>\n<p>J&rsquo;ai passé vingt ans dans des institutions européennes et internationales, du côté de ceux qui lisent les dossiers. Ce métier a ses habitudes, et les porteurs de projet les connaissent mal. Voici comment ça se passe derrière le bureau de l&rsquo;évaluateur.</p>\n<p>Le point de départ est simple. Un évaluateur a une pile de dossiers devant lui, et un temps limité pour chacun. Il fait donc un premier tri rapide. C&rsquo;est la seule façon de traiter sérieusement tous les dossiers reçus.</p>\n<h2>Trois réflexes qui desservent le dossier</h2>\n<p>Pour mettre toutes les chances de leur côté, les porteurs de projet font souvent trois choses. Les trois partent d&rsquo;une bonne intention.</p>\n<p><strong>Ils ajoutent des annexes.</strong> Études, courriers de soutien, plaquettes, revues de presse : on veut montrer le sérieux du travail. Le dossier s&rsquo;épaissit, et l&rsquo;essentiel se perd entre les pièces. L&rsquo;évaluateur doit chercher lui-même ce qui compte.</p>\n<p><strong>Ils reprennent les mots de l&rsquo;appel.</strong> Chaque critère est cité, chaque priorité est cochée. Le projet finit par ressembler à tous ceux qui ont lu le même appel. Le besoin réel et l&rsquo;équipe, qui faisaient la différence, disparaissent derrière le vocabulaire de l&rsquo;appel.</p>\n<p><strong>Ils chiffrent le budget à la fin.</strong> Le texte est enfin prêt, la date de dépôt approche, on remplit le tableau financier. Le texte et le budget racontent alors deux projets un peu différents, et l&rsquo;écart se voit dès la première comparaison.</p>\n<h2>Ce que l&rsquo;évaluateur ouvre en premier</h2>\n<p>Avant de lire le texte du début à la fin, il ouvre trois pages.</p>\n<ul>\n<li><strong>La première page.</strong> Il cherche le projet en une phrase : qui le porte, pour qui, et pour combien. S&rsquo;il doit la reconstituer lui-même à partir de plusieurs paragraphes, la lecture commence mal.</li>\n<li><strong>Le budget.</strong> Il le compare au texte. Chaque action décrite doit avoir sa ligne de dépense, et chaque ligne de dépense doit renvoyer à une action. Un gros poste sans explication, et l&rsquo;évaluateur commence à douter du reste.</li>\n<li><strong>Le calendrier.</strong> Il vérifie que l&rsquo;équipe annoncée peut tenir ces dates. Douze actions en dix-huit mois portées par une seule personne à mi-temps, cela se voit tout de suite.</li>\n</ul>\n<p>Ces trois pages se lisent en quelques minutes. Elles disent déjà si le projet est clair, cohérent et faisable. Le reste du dossier vient confirmer ou nuancer cette première impression.</p>\n<h2>Ce qui fait écarter un dossier en deux minutes</h2>\n<p>Quatre signes suffisent à arrêter la lecture, quelle que soit la qualité du projet.</p>\n<ol>\n<li><strong>Une pièce obligatoire manque.</strong> Le règlement de l&rsquo;appel est clair, et l&rsquo;évaluateur doit l&rsquo;appliquer à la lettre. Un dossier incomplet sort de la pile avant même d&rsquo;être lu.</li>\n<li><strong>Le budget raconte un autre projet.</strong> Une action sans dépense, ou une dépense sans action : l&rsquo;évaluateur se demande lequel des deux documents dit vrai.</li>\n<li><strong>Un montant change d&rsquo;une page à l&rsquo;autre.</strong> Page 2 et page 14 ne donnent pas le même total. C&rsquo;est souvent une simple version oubliée. L&rsquo;évaluateur y voit un manque de rigueur.</li>\n<li><strong>Les objectifs ne se mesurent pas.</strong> « Améliorer », « renforcer », « développer », sans date ni chiffre : rien ne permettra de dire, à la fin, si le projet a réussi.</li>\n</ol>\n<h2>Ce que le comité ne met jamais par écrit</h2>\n<p>Il reste une question que le comité se pose à chaque dossier : « Cette équipe ira-t-elle au bout ? » Elle n&rsquo;apparaît dans aucune grille et dans aucun courrier de refus. Elle pèse pourtant sur la décision.</p>\n<p>La réponse se lit dans quatre détails. Un calendrier réaliste. Des noms en face des tâches. Un budget qui prévoit le temps de ceux qui suivront le projet. Une première page que tout le monde comprend. Un dossier sobre et cohérent rassure le comité.</p>\n<h2>Relire son dossier comme un évaluateur</h2>\n<p>Trois relectures suffisent pour voir son dossier avec les yeux de celui qui le recevra.</p>\n<ul>\n<li><strong>La relecture de la première page.</strong> Écrivez le projet en une phrase, en haut de la première page : qui le porte, pour qui, combien. Si cette phrase demande plus de trois lignes, le projet reste flou.</li>\n<li><strong>La relecture croisée du budget.</strong> Posez le texte à gauche et le budget à droite. Pour chaque action, retrouvez sa ligne. Pour chaque ligne, retrouvez son action. Notez chaque montant cité dans le texte et vérifiez qu&rsquo;il est identique partout.</li>\n<li><strong>La relecture de l&rsquo;équipe.</strong> Pour chaque grande tâche du calendrier, écrivez un nom et le temps qu&rsquo;il y consacrera. Une tâche sans nom est une tâche que le comité jugera fragile.</li>\n</ul>\n<h2>Le test des cinq minutes</h2>\n<p>Le dernier contrôle est aussi le plus simple : avant le dépôt, faites lire le dossier à quelqu&rsquo;un qui ne connaît pas le projet. Laissez-lui cinq minutes, pas plus. Puis demandez-lui ce qu&rsquo;il a compris.</p>\n<p>S&rsquo;il résume votre projet en une phrase, votre première page fait son travail. S&rsquo;il hésite, vous savez quelle page reprendre, et vous le savez avant l&rsquo;évaluateur.</p>\n<h2>La suite de la série</h2>\n<p>Le 8 décembre, dernier épisode de PerfEco Institutions : ce qui commence après l&rsquo;accord du financeur. Les engagements à tenir, les pièces à produire, le suivi jusqu&rsquo;au dernier justificatif.</p>\n",
-          "protected": false
-        },
-        "excerpt": {
-          "rendered": "<p>Vingt dossiers sur le bureau, deux minutes pour trier. Voici ce que l&rsquo;évaluateur ouvre en premier, et ce qui lui fait refermer le vôtre.</p>\n",
-          "protected": false
-        },
-        "author": 1,
-        "featured_media": 0,
-        "comment_status": "closed",
-        "ping_status": "open",
-        "sticky": false,
-        "template": "",
-        "format": "standard",
-        "meta": {
-          "_exactmetrics_skip_tracking": false,
-          "footnotes": "",
-          "jetpack_publicize_message": "",
-          "jetpack_publicize_feature_enabled": false,
-          "jetpack_social_post_already_shared": true,
-          "jetpack_social_options": {
-            "image_generator_settings": {
-              "template": "highway",
-              "default_image_id": 0,
-              "font": "",
-              "enabled": false
-            },
-            "version": 2
-          },
-          "jetpack_post_was_ever_published": false
-        },
-        "categories": [
-          11
-        ],
-        "tags": [
-          39,
-          38,
-          18,
-          40
-        ],
-        "class_list": [
-          "post-169",
-          "post",
-          "type-post",
-          "status-publish",
-          "format-standard",
-          "hentry",
-          "category-organisation",
-          "tag-financement",
-          "tag-institutions",
-          "tag-nouvelle-caledonie",
-          "tag-projets"
-        ],
-        "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.6 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Comment un financeur lit votre dossier : les deux minutes qui décident - Perfsystemique.fr</title>\n<!-- Avis aux administrateurs et administratrices : cette page n’affiche pas de méta description car elle n’en a pas. Vous pouvez donc soit l’ajouter spécifiquement pour cette page soit vous rendre dans vos réglages (Yoast SEO - Réglages) pour configurer un modèle. -->\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://perfsystemique.fr/comment-un-financeur-lit-un-dossier/\" />\n<meta property=\"og:locale\" content=\"fr_FR\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Comment un financeur lit votre dossier : les deux minutes qui décident - Perfsystemique.fr\" />\n<meta property=\"og:description\" content=\"Vingt dossiers sur le bureau, deux minutes pour trier. Voici ce que l&#039;évaluateur ouvre en premier, et ce qui lui fait refermer le vôtre.\" />\n<meta property=\"og:url\" content=\"https://perfsystemique.fr/comment-un-financeur-lit-un-dossier/\" />\n<meta property=\"og:site_name\" content=\"Perfsystemique.fr\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/PerfecoNC/\" />\n<meta property=\"article:published_time\" content=\"2026-12-01T00:03:00+00:00\" />\n<meta name=\"author\" content=\"Jean-Michel Blaise\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Écrit par\" />\n\t<meta name=\"twitter:data1\" content=\"Jean-Michel Blaise\" />\n\t<meta name=\"twitter:label2\" content=\"Durée de lecture estimée\" />\n\t<meta name=\"twitter:data2\" content=\"5 minutes\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/comment-un-financeur-lit-un-dossier\\/#article\",\"isPartOf\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/comment-un-financeur-lit-un-dossier\\/\"},\"author\":{\"name\":\"Jean-Michel Blaise\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\"},\"headline\":\"Comment un financeur lit votre dossier : les deux minutes qui décident\",\"datePublished\":\"2026-12-01T00:03:00+00:00\",\"mainEntityOfPage\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/comment-un-financeur-lit-un-dossier\\/\"},\"wordCount\":968,\"keywords\":[\"Financement\",\"Institutions\",\"Nouvelle-Calédonie\",\"Projets\"],\"articleSection\":[\"Organisation\"],\"inLanguage\":\"fr-FR\"},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/comment-un-financeur-lit-un-dossier\\/\",\"url\":\"https:\\/\\/perfsystemique.fr\\/comment-un-financeur-lit-un-dossier\\/\",\"name\":\"Comment un financeur lit votre dossier : les deux minutes qui décident - Perfsystemique.fr\",\"isPartOf\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/#website\"},\"datePublished\":\"2026-12-01T00:03:00+00:00\",\"author\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/comment-un-financeur-lit-un-dossier\\/#breadcrumb\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/perfsystemique.fr\\/comment-un-financeur-lit-un-dossier\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/comment-un-financeur-lit-un-dossier\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https:\\/\\/perfsystemique.fr\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Comment un financeur lit votre dossier : les deux minutes qui décident\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#website\",\"url\":\"https:\\/\\/perfsystemique.fr\\/\",\"name\":\"Perfsystemique.fr\",\"description\":\"Aligner stratégie, organisation, finance et opérations pour une performance durable\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/perfsystemique.fr\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"fr-FR\"},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\",\"name\":\"Jean-Michel Blaise\",\"image\":{\"@type\":\"ImageObject\",\"inLanguage\":\"fr-FR\",\"@id\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"contentUrl\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"caption\":\"Jean-Michel Blaise\"},\"sameAs\":[\"http:\\/\\/perfsystemique.fr\"],\"url\":\"https:\\/\\/perfsystemique.fr\\/author\\/admin7804\\/\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
-        "yoast_head_json": {
-          "title": "Comment un financeur lit votre dossier : les deux minutes qui décident - Perfsystemique.fr",
-          "robots": {
-            "index": "index",
-            "follow": "follow",
-            "max-snippet": "max-snippet:-1",
-            "max-image-preview": "max-image-preview:large",
-            "max-video-preview": "max-video-preview:-1"
-          },
-          "canonical": "https://perfsystemique.fr/comment-un-financeur-lit-un-dossier/",
-          "og_locale": "fr_FR",
-          "og_type": "article",
-          "og_title": "Comment un financeur lit votre dossier : les deux minutes qui décident - Perfsystemique.fr",
-          "og_description": "Vingt dossiers sur le bureau, deux minutes pour trier. Voici ce que l'évaluateur ouvre en premier, et ce qui lui fait refermer le vôtre.",
-          "og_url": "https://perfsystemique.fr/comment-un-financeur-lit-un-dossier/",
-          "og_site_name": "Perfsystemique.fr",
-          "article_publisher": "https://www.facebook.com/PerfecoNC/",
-          "article_published_time": "2026-12-01T00:03:00+00:00",
-          "author": "Jean-Michel Blaise",
-          "twitter_card": "summary_large_image",
-          "twitter_misc": {
-            "Écrit par": "Jean-Michel Blaise",
-            "Durée de lecture estimée": "5 minutes"
-          },
-          "schema": {
-            "@context": "https://schema.org",
-            "@graph": [
-              {
-                "@type": "Article",
-                "@id": "https://perfsystemique.fr/comment-un-financeur-lit-un-dossier/#article",
-                "isPartOf": {
-                  "@id": "https://perfsystemique.fr/comment-un-financeur-lit-un-dossier/"
-                },
-                "author": {
-                  "name": "Jean-Michel Blaise",
-                  "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953"
-                },
-                "headline": "Comment un financeur lit votre dossier : les deux minutes qui décident",
-                "datePublished": "2026-12-01T00:03:00+00:00",
-                "mainEntityOfPage": {
-                  "@id": "https://perfsystemique.fr/comment-un-financeur-lit-un-dossier/"
-                },
-                "wordCount": 968,
-                "keywords": [
-                  "Financement",
-                  "Institutions",
-                  "Nouvelle-Calédonie",
-                  "Projets"
-                ],
-                "articleSection": [
-                  "Organisation"
-                ],
-                "inLanguage": "fr-FR"
-              },
-              {
-                "@type": "WebPage",
-                "@id": "https://perfsystemique.fr/comment-un-financeur-lit-un-dossier/",
-                "url": "https://perfsystemique.fr/comment-un-financeur-lit-un-dossier/",
-                "name": "Comment un financeur lit votre dossier : les deux minutes qui décident - Perfsystemique.fr",
-                "isPartOf": {
-                  "@id": "https://perfsystemique.fr/#website"
-                },
-                "datePublished": "2026-12-01T00:03:00+00:00",
-                "author": {
-                  "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953"
-                },
-                "breadcrumb": {
-                  "@id": "https://perfsystemique.fr/comment-un-financeur-lit-un-dossier/#breadcrumb"
-                },
-                "inLanguage": "fr-FR",
-                "potentialAction": [
-                  {
-                    "@type": "ReadAction",
-                    "target": [
-                      "https://perfsystemique.fr/comment-un-financeur-lit-un-dossier/"
-                    ]
-                  }
-                ]
-              },
-              {
-                "@type": "BreadcrumbList",
-                "@id": "https://perfsystemique.fr/comment-un-financeur-lit-un-dossier/#breadcrumb",
-                "itemListElement": [
-                  {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Accueil",
-                    "item": "https://perfsystemique.fr/"
-                  },
-                  {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Comment un financeur lit votre dossier : les deux minutes qui décident"
-                  }
-                ]
-              },
-              {
-                "@type": "WebSite",
-                "@id": "https://perfsystemique.fr/#website",
-                "url": "https://perfsystemique.fr/",
-                "name": "Perfsystemique.fr",
-                "description": "Aligner stratégie, organisation, finance et opérations pour une performance durable",
-                "potentialAction": [
-                  {
-                    "@type": "SearchAction",
-                    "target": {
-                      "@type": "EntryPoint",
-                      "urlTemplate": "https://perfsystemique.fr/?s={search_term_string}"
-                    },
-                    "query-input": {
-                      "@type": "PropertyValueSpecification",
-                      "valueRequired": true,
-                      "valueName": "search_term_string"
-                    }
-                  }
-                ],
-                "inLanguage": "fr-FR"
-              },
-              {
-                "@type": "Person",
-                "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953",
-                "name": "Jean-Michel Blaise",
-                "image": {
-                  "@type": "ImageObject",
-                  "inLanguage": "fr-FR",
-                  "@id": "https://secure.gravatar.com/avatar/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g",
-                  "url": "https://secure.gravatar.com/avatar/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g",
-                  "contentUrl": "https://secure.gravatar.com/avatar/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g",
-                  "caption": "Jean-Michel Blaise"
-                },
-                "sameAs": [
-                  "http://perfsystemique.fr"
-                ],
-                "url": "https://perfsystemique.fr/author/admin7804/"
-              }
-            ]
-          }
-        },
-        "jetpack_publicize_connections": [
-          {
-            "id": "32089949",
-            "username": "Jean-Michel  Blaise",
-            "connection_id": "25897449",
-            "display_name": "Jean-Michel  Blaise",
-            "external_handle": "",
-            "external_id": "C7Z6Ry4olO",
-            "profile_link": "https://www.linkedin.com/in/jean-michel-blaise-2867a337b",
-            "profile_picture": "https://media.licdn.com/dms/image/v2/D5603AQFuhUnwnN4zyw/profile-displayphoto-shrink_100_100/B56ZjFQ5KLHAAU-/0/1755656197004?e=1784160000&v=beta&t=z4L4H1kLLPGpvEUC3fnGD_Uj16COBPlF3NJEszZZa_I",
-            "service_label": "LinkedIn",
-            "service_name": "linkedin",
-            "shared": true,
-            "template": "",
-            "wpcom_user_id": 0
-          },
-          {
-            "id": "32089959",
-            "username": "PerfEco Consulting NC",
-            "connection_id": "25897454",
-            "display_name": "PerfEco Consulting NC",
-            "external_handle": "",
-            "external_id": "552866114572775",
-            "profile_link": "https://www.facebook.com/552866114572775",
-            "profile_picture": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-1/474380228_122135251742542192_3652025823566324122_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=JBGzGuaMNWoQ7kNvwE55asX&_nc_oc=AdqAPAqmIerNxBKkFslPZjn05Qq6uKV0FmYsMJVb3NfuENtkB7aK1df_kAP-4os1H-0&_nc_zt=24&_nc_ht=scontent-dfw5-3.xx&edm=AGaHXAAEAAAA&_nc_gid=rln_MdJKPIv5os3wgUIRqA&_nc_tpa=Q5bMBQJSJfubXQVUxDYlQZEdWkC1OsLlVCUMHm0kE9CLtKPyYck8V7l5MAfwr2ouCOAmy4X-kFVa&oh=00_AQXh6u77f_2CsWz5cFnfoRjrXd6_XelYm8Qp2ux2R0hEWA&oe=6B1C951B",
-            "service_label": "Facebook",
-            "service_name": "facebook",
-            "shared": true,
-            "template": "",
-            "wpcom_user_id": 0
-          }
-        ],
-        "jetpack_featured_media_url": "",
-        "jetpack-related-posts": [],
-        "_links": {
-          "self": [
-            {
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/169",
-              "targetHints": {
-                "allow": [
-                  "GET",
-                  "POST",
-                  "PUT",
-                  "PATCH",
-                  "DELETE"
-                ]
-              }
-            }
-          ],
-          "collection": [
-            {
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts"
-            }
-          ],
-          "about": [
-            {
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/types/post"
-            }
-          ],
-          "author": [
-            {
-              "embeddable": true,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/users/1"
-            }
-          ],
-          "replies": [
-            {
-              "embeddable": true,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/comments?post=169"
-            }
-          ],
-          "version-history": [
-            {
-              "count": 1,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/169/revisions"
-            }
-          ],
-          "predecessor-version": [
-            {
-              "id": 170,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/169/revisions/170"
-            }
-          ],
-          "wp:attachment": [
-            {
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/media?parent=169"
-            }
-          ],
-          "wp:term": [
-            {
-              "taxonomy": "category",
-              "embeddable": true,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/categories?post=169"
-            },
-            {
-              "taxonomy": "post_tag",
-              "embeddable": true,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/tags?post=169"
-            }
-          ],
-          "curies": [
-            {
-              "name": "wp",
-              "href": "https://api.w.org/{rel}",
-              "templated": true
-            }
-          ]
-        }
       }
     ],
     "upcoming": [
       {
-        "id": 176,
-        "date": "2026-12-10T11:03:00",
-        "date_gmt": "2026-12-10T00:03:00",
+        "id": 178,
+        "date": "2026-12-15T11:03:00",
+        "date_gmt": "2026-12-15T00:03:00",
         "guid": {
-          "rendered": "https://perfsystemique.fr/?p=176"
+          "rendered": "https://perfsystemique.fr/?p=178"
         },
-        "modified": "2026-12-06T08:18:22",
-        "modified_gmt": "2026-12-05T21:18:22",
-        "slug": "aider-les-collaborateurs-a-produire-un-travail-plus-fiable",
+        "modified": "2026-12-09T15:57:58",
+        "modified_gmt": "2026-12-09T04:57:58",
+        "slug": "installer-le-rythme-durablement",
         "status": "future",
         "type": "post",
-        "link": "https://perfsystemique.fr/?p=176",
+        "link": "https://perfsystemique.fr/?p=178",
         "title": {
-          "rendered": "Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander"
+          "rendered": "Installer le rythme durablement : un rythme qui tient en votre absence"
         },
         "content": {
-          "rendered": "<h2>La situation : un dossier rendu à l&rsquo;heure, puis repris le soir</h2>\n<p>Le dossier mensuel arrive à l&rsquo;heure sur le bureau du responsable. Le soir, il le reprend : deux totaux à corriger, une pièce justificative manquante, une conclusion à reformuler. Il le renvoie corrigé. Le mois suivant, il refait les mêmes corrections.</p>\n<p>On voit cette scène dans beaucoup d&rsquo;entreprises calédoniennes, au bureau comme à l&rsquo;atelier. Ce peut être un rapprochement bancaire, un devis, un compte rendu de chantier ou une fiche de contrôle qualité. Le travail est fait, dans les délais, par des personnes compétentes. Il revient pourtant avec des corrections, et souvent les mêmes.</p>\n<p>Le dirigeant a déjà agi. Il a rappelé en réunion l&rsquo;importance de la qualité. Il a parfois financé une formation. Son encadrement relit tout, avec sérieux. Ces efforts sont utiles : ils empêchent les erreurs de sortir de l&rsquo;entreprise.</p>\n<p>Reste une question : à quoi ressemble un dossier réussi ? Dans la plupart des équipes, cette image existe seulement dans la tête du responsable. Le collaborateur rend ce qu&rsquo;il croit attendu. Et quand le responsable corrige lui-même, le soir, celui qui a produit le dossier ignore ce qui a été changé.</p>\n<h2>La conséquence : le responsable devient le dernier contrôle de tout</h2>\n<p>Le premier effet se voit dans l&rsquo;agenda de l&rsquo;encadrement. Chaque dossier passe par une relecture complète. Ce temps est pris sur le reste : préparer le comité, suivre les clients, accompagner l&rsquo;équipe.</p>\n<p>Le deuxième effet touche les délais. Un dossier corrigé fait un aller-retour de plus. Quand le responsable est absent ou débordé, les dossiers s&#8217;empilent en attendant sa relecture. L&rsquo;équipe dépend d&rsquo;une seule personne pour livrer.</p>\n<p>Le troisième effet est plus discret, et il coûte cher : les collaborateurs progressent peu. Une correction faite en silence n&rsquo;apprend rien à celui qui a produit le travail. Il refait la même erreur le mois suivant, de bonne foi. Certains finissent par rendre un travail « à peu près », puisqu&rsquo;il sera repris de toute façon. D&rsquo;autres se découragent, parce qu&rsquo;ils voient leur dossier revenir sans comprendre pourquoi.</p>\n<p>Personne n&rsquo;est en faute dans ce mécanisme. Le responsable protège la qualité. Le collaborateur fait de son mieux avec ce qu&rsquo;il sait. Il leur manque un repère commun, écrit, que les deux peuvent regarder ensemble.</p>\n<h2>La méthode : montrer un travail réussi, puis écrire ce qu&rsquo;on vérifie avant de rendre</h2>\n<p>La méthode tient en trois gestes. Elle commence par les travaux qui reviennent souvent, chaque semaine ou chaque mois.</p>\n<ul>\n<li>Montrer un exemple de travail réussi. Choisissez un dossier récent jugé bon, annotez-le si besoin, et rangez-le là où l&rsquo;équipe le trouve. Un exemple montre en une minute ce qu&rsquo;une consigne écrite peine à expliquer.</li>\n<li>Écrire, avec la personne qui produit le travail, les quatre ou cinq points qu&rsquo;elle vérifie avant de le rendre. Des points concrets : les totaux concordent avec le relevé, chaque ligne a sa pièce, la conclusion tient en trois phrases. Une page suffit.</li>\n<li>Faire de chaque correction un ajout à la liste. Quand une erreur revient, le responsable en parle avec la personne qui a produit le dossier. Ensemble, ils ajoutent le point de contrôle à la liste. Mois après mois, la liste contient les erreurs que l&rsquo;équipe fait vraiment.</li>\n</ul>\n<p>Écrivez cette liste avec le collaborateur. Il connaît les pièges de son travail mieux que personne : la donnée qui arrive en retard, le fichier qui change de format, le client qui envoie ses pièces par trois canaux. Il se servira d&rsquo;une liste qui parle de ses propres pièges.</p>\n<p>Le rôle du responsable change aussi. Il relit toujours, mais il commence par la liste : les points sont-ils vérifiés ? Il relit plus vite. Il garde son attention pour les points qui demandent son avis.</p>\n<h2>L&rsquo;indicateur : la part des dossiers acceptés sans retouche</h2>\n<p>Un seul indicateur suffit pour suivre le progrès : la part des dossiers acceptés sans retouche, du premier coup. Comptez-la pour un type de travail précis, chaque mois.</p>\n<p>Notez où vous en êtes avant de changer quoi que ce soit. Un mois d&rsquo;observation suffit : sur les dossiers rendus, combien sont acceptés tels quels ? Ce chiffre est le vôtre, et il sert de référence.</p>\n<p>Suivez ensuite deux signes complémentaires. Le temps de relecture du responsable, d&rsquo;abord : il doit baisser. Les erreurs qui reviennent, ensuite : chaque erreur ajoutée à la liste doit devenir rare dans les mois qui suivent. Si une erreur revient malgré la liste, sa cause est sans doute ailleurs : une information qui arrive fausse, un outil mal réglé, un délai trop court. C&rsquo;est alors à l&rsquo;encadrement de régler le problème.</p>\n<p>Partagez l&rsquo;indicateur avec l&rsquo;équipe. Une progression visible encourage, et chacun voit le résultat de ses efforts.</p>\n<h2>L&rsquo;invitation : par quel dossier commencer ?</h2>\n<p>Commencez petit. Choisissez un seul travail, celui qui revient le plus souvent avec des corrections. Ce mois-ci, comptez les dossiers acceptés sans retouche. Ensuite, prenez un exemple réussi et une heure avec la personne qui le produit pour écrire sa liste. Un mois plus tard, comparez.</p>\n<p>Les organisations où le travail est fiable ont rarement des collaborateurs plus doués qu&rsquo;ailleurs. Elles ont rendu visible ce que « bien fait » veut dire, et elles laissent chacun le vérifier lui-même. Vos équipes ont déjà les compétences : donnez-leur ce repère.</p>\n<p>Dans votre équipe, quel dossier revient le plus souvent avec des corrections ?</p>\n<p>PerfEco peut organiser ce travail avec vos équipes. Nous repérons les dossiers les plus souvent corrigés. Nous animons l&rsquo;écriture des premières listes avec les personnes concernées, sans mettre personne en cause. Puis nous aidons vos responsables à garder l&rsquo;habitude, mois après mois. Vos collaborateurs restent les auteurs de leur travail et de leurs progrès.</p>\n<p>Pour en parler, PerfEco vous propose un premier échange pour faire le point avec vous : contact@perfeco.nc ou +687 73 08 75.</p>\n",
+          "rendered": "<p><img data-recalc-dims=\"1\" fetchpriority=\"high\" decoding=\"async\" src=\"https://i0.wp.com/www.perfeco.nc/slides/W51/00-facebook-carre-rythme-durable.png?resize=1200%2C1200&#038;ssl=1\" alt=\"Un rythme qui tient en votre absence — Le Rythme de Pilotage, épisode 8 sur 8\" width=\"1200\" height=\"1200\" /></p>\n<p>Le point du lundi tient depuis des semaines. Les chiffres sont à jour, les décisions sont écrites, chacun sait quand on se réunit. Un jour, le dirigeant part trois jours. Le point est reporté « à son retour », puis le suivant aussi. Trois semaines plus tard, personne ne se souvient très bien de la dernière réunion.</p>\n<p>Le rythme dépend donc encore d&rsquo;une seule personne. Ce dernier épisode de la série « Le Rythme de Pilotage » réunit les outils des sept épisodes dans une semaine type. Il regarde ensuite s&rsquo;ils tiennent quand la personne qui les a lancés est en déplacement.</p>\n<h2>Ce que la série a déjà installé</h2>\n<p>Voici les sept outils posés par la série.</p>\n<ul>\n<li><strong>Un rendez-vous fixe</strong> : le même jour, à la même heure, autour du sujet qui coûte le plus cher aujourd&rsquo;hui.</li>\n<li><strong>Trois à cinq chiffres</strong> suivis chaque semaine ; les autres passent en annexe et reviennent s&rsquo;ils manquent vraiment.</li>\n<li><strong>Un journal de décision</strong> : une phrase, un nom, une date, écrits avant de quitter la salle.</li>\n<li><strong>Une priorité confiée à un chef de service</strong>, avec la liste de ce qu&rsquo;il arrête pour s&rsquo;y consacrer.</li>\n<li><strong>Un point hebdomadaire qui tranche</strong>, conclu par trois lignes écrites.</li>\n<li><strong>Une page envoyée chaque mois</strong> à la direction, où chaque chiffre dit s&rsquo;il est mesuré, estimé ou supposé.</li>\n<li><strong>Un tableau de bord à jour</strong>, où chaque ligne porte un nom et une date de mise à jour.</li>\n</ul>\n<p>Si votre direction tient sa réunion chaque semaine et écrit ses décisions, la base est posée.</p>\n<h2>Trois moments qui mettent le rythme à l&rsquo;épreuve</h2>\n<p>Dans la plupart des directions, le rythme repose sur une personne : celle qui convoque, qui relance, qui tient le journal. Tant qu&rsquo;elle est présente, tout tourne. Trois moments révèlent cette dépendance.</p>\n<p><strong>Le déplacement.</strong> Le dirigeant s&rsquo;absente quelques jours. Personne n&rsquo;ose animer le point à sa place, alors on le reporte. Le report devient une habitude.</p>\n<p><strong>La semaine chargée.</strong> Une clôture comptable, un dossier urgent, un client mécontent. Le point paraît soudain moins important que le reste. On le saute « pour cette fois ».</p>\n<p><strong>La coupure de fin d&rsquo;année.</strong> Trois ou quatre semaines sans réunion. En janvier, chacun reprend ses dossiers, et personne n&rsquo;a fixé la date du premier point. Le rythme doit alors être relancé presque de zéro.</p>\n<p>Ce sont des moments ordinaires de la vie d&rsquo;une direction. Un rythme durable continue malgré eux.</p>\n<h2>La semaine type, en trois rendez-vous</h2>\n<p>Tout ce que la série a posé tient dans trois rendez-vous.</p>\n<ul>\n<li><strong>Le lundi, 30 minutes.</strong> Le point de la semaine, autour des trois à cinq chiffres. On en sort avec trois lignes dans le journal de décision : ce qui est décidé, par qui, pour quand.</li>\n<li><strong>Le jeudi, 10 minutes.</strong> Chaque responsable met à jour sa ligne du tableau de bord et la date. Le lundi suivant, on discute sur les chiffres de la semaine écoulée.</li>\n<li><strong>En fin de mois, une page.</strong> Le point vers la direction ou le conseil : ce qui avance, ce qui coince, ce qu&rsquo;on demande. Chaque chiffre dit s&rsquo;il est mesuré, estimé ou supposé.</li>\n</ul>\n<p>Cette semaine type a un avantage : elle se transmet. Une personne qui arrive dans l&rsquo;équipe la comprend en une page, et un suppléant peut l&rsquo;animer sans tout réinventer.</p>\n<h2>Quatre règles pour que le rythme dure</h2>\n<p><strong>Un suppléant nommé.</strong> Une personne désignée anime le point quand vous êtes en déplacement. Confiez-lui dès maintenant une séance sur quatre. Le jour où vous serez absent, elle saura faire. Et l&rsquo;équipe aura l&rsquo;habitude de la suivre.</p>\n<p><strong>Le point a toujours lieu.</strong> Même court. Dix minutes sur les chiffres et le journal suffisent à garder le fil. C&rsquo;est l&rsquo;annulation qui casse l&rsquo;habitude.</p>\n<p><strong>Une trace ouverte à tous.</strong> Le journal de décision et le tableau de bord se lisent sans demander à personne. Une décision qu&rsquo;on retrouve seul peut être suivie sans vous.</p>\n<p><strong>La reprise déjà datée.</strong> Avant chaque coupure, la date du premier point du retour est écrite, avec le nom de la personne qui l&rsquo;animera. La reprise devient un rendez-vous inscrit à l&rsquo;agenda.</p>\n<h2>Notre conseil</h2>\n<p>Votre équipe se réunit chaque semaine et écrit ses décisions. Avant la coupure de fin d&rsquo;année, faites une seule chose : écrivez la date du premier point de janvier, et le nom de la personne qui l&rsquo;animera. Si ce point a lieu, le rythme est installé.</p>\n<h2>Trois questions de diagnostic</h2>\n<ul>\n<li>Lors de votre dernier déplacement, le point de la semaine a-t-il eu lieu ?</li>\n<li>Qui l&rsquo;animerait lundi prochain si vous étiez retenu ailleurs ?</li>\n<li>La date du premier point de janvier est-elle déjà écrite quelque part ?</li>\n</ul>\n<h2>Pourquoi c&rsquo;est un sujet calédonien</h2>\n<p>En Nouvelle-Calédonie, les équipes de direction sont resserrées : chacun porte plusieurs dossiers. Et la personne qui tient le rythme part souvent en province ou hors du territoire. En plus, la fin d&rsquo;année ouvre les grandes vacances. Un rythme qui dépend d&rsquo;une seule personne y survit rarement. Un rythme partagé reprend dès la première semaine de janvier.</p>\n<p>Huit épisodes, une méthode : peu d&rsquo;outils, tenus chaque semaine par toute l&rsquo;équipe.</p>\n<h2>Pour aller plus loin</h2>\n<p>La synthèse de cet article et les sept épisodes précédents sont à relire sur perfeco.nc : <a href=\"https://www.perfeco.nc/ressources/installer-le-rythme-durablement\">Installer le rythme durablement</a>.</p>\n<p>Pour regarder ensemble ce qui tient déjà dans votre rythme de pilotage, et ce qui dépend encore d&rsquo;une seule personne, PerfEco propose un Diagnostic stratégique de 60 minutes, confidentiel : <a href=\"mailto:contact@perfeco.nc\">contact@perfeco.nc</a> · +687 73 08 75 · <a href=\"https://www.perfeco.nc/contact\">perfeco.nc/contact</a>.</p>\n",
           "protected": false
         },
         "excerpt": {
-          "rendered": "<p>Le dossier revient corrigé, chaque mois, avec les mêmes erreurs. Montrez un exemple réussi et écrivez avec la personne ce qu&rsquo;elle vérifie avant de rendre, pour que le dossier soit juste du premier coup.</p>\n",
+          "rendered": "<p>Dernier épisode de la série « Le Rythme de Pilotage ». La semaine type en trois rendez-vous, quatre règles pour que le point tienne sans vous, et un test : le premier point de janvier.</p>\n",
           "protected": false
         },
         "author": 1,
@@ -1013,32 +695,34 @@
           "jetpack_post_was_ever_published": false
         },
         "categories": [
-          11
+          10
         ],
         "tags": [
-          43,
+          20,
+          24,
           13,
-          22,
-          14,
-          42
+          18,
+          26,
+          21
         ],
         "class_list": [
-          "post-176",
+          "post-178",
           "post",
           "type-post",
           "status-future",
           "format-standard",
           "hentry",
-          "category-organisation",
-          "tag-autonomie",
+          "category-pilotage",
+          "tag-comex",
+          "tag-dirigeants",
           "tag-management",
-          "tag-organisation",
-          "tag-performance",
-          "tag-qualite"
+          "tag-nouvelle-caledonie",
+          "tag-perfeco",
+          "tag-pilotage"
         ],
-        "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.6 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander - Perfsystemique.fr</title>\n<!-- Avis aux administrateurs et administratrices : cette page n’affiche pas de méta description car elle n’en a pas. Vous pouvez donc soit l’ajouter spécifiquement pour cette page soit vous rendre dans vos réglages (Yoast SEO - Réglages) pour configurer un modèle. -->\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://perfsystemique.fr/?p=176\" />\n<meta property=\"og:locale\" content=\"fr_FR\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander - Perfsystemique.fr\" />\n<meta property=\"og:description\" content=\"Le dossier revient corrigé, chaque mois, avec les mêmes erreurs. Montrez un exemple réussi et écrivez avec la personne ce qu&#039;elle vérifie avant de rendre, pour que le dossier soit juste du premier coup.\" />\n<meta property=\"og:url\" content=\"https://perfsystemique.fr/?p=176\" />\n<meta property=\"og:site_name\" content=\"Perfsystemique.fr\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/PerfecoNC/\" />\n<meta property=\"article:published_time\" content=\"2026-12-10T00:03:00+00:00\" />\n<meta name=\"author\" content=\"Jean-Michel Blaise\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Écrit par\" />\n\t<meta name=\"twitter:data1\" content=\"Jean-Michel Blaise\" />\n\t<meta name=\"twitter:label2\" content=\"Durée de lecture estimée\" />\n\t<meta name=\"twitter:data2\" content=\"5 minutes\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=176#article\",\"isPartOf\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=176\"},\"author\":{\"name\":\"Jean-Michel Blaise\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\"},\"headline\":\"Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander\",\"datePublished\":\"2026-12-10T00:03:00+00:00\",\"mainEntityOfPage\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=176\"},\"wordCount\":1025,\"keywords\":[\"Autonomie\",\"Management\",\"Organisation\",\"Performance\",\"Qualité\"],\"articleSection\":[\"Organisation\"],\"inLanguage\":\"fr-FR\"},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=176\",\"url\":\"https:\\/\\/perfsystemique.fr\\/?p=176\",\"name\":\"Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander - Perfsystemique.fr\",\"isPartOf\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/#website\"},\"datePublished\":\"2026-12-10T00:03:00+00:00\",\"author\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=176#breadcrumb\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/perfsystemique.fr\\/?p=176\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=176#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https:\\/\\/perfsystemique.fr\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#website\",\"url\":\"https:\\/\\/perfsystemique.fr\\/\",\"name\":\"Perfsystemique.fr\",\"description\":\"Aligner stratégie, organisation, finance et opérations pour une performance durable\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/perfsystemique.fr\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"fr-FR\"},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\",\"name\":\"Jean-Michel Blaise\",\"image\":{\"@type\":\"ImageObject\",\"inLanguage\":\"fr-FR\",\"@id\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"contentUrl\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"caption\":\"Jean-Michel Blaise\"},\"sameAs\":[\"http:\\/\\/perfsystemique.fr\"],\"url\":\"https:\\/\\/perfsystemique.fr\\/author\\/admin7804\\/\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+        "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.6 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Installer le rythme durablement : un rythme qui tient en votre absence - Perfsystemique.fr</title>\n<!-- Avis aux administrateurs et administratrices : cette page n’affiche pas de méta description car elle n’en a pas. Vous pouvez donc soit l’ajouter spécifiquement pour cette page soit vous rendre dans vos réglages (Yoast SEO - Réglages) pour configurer un modèle. -->\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://perfsystemique.fr/?p=178\" />\n<meta property=\"og:locale\" content=\"fr_FR\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Installer le rythme durablement : un rythme qui tient en votre absence - Perfsystemique.fr\" />\n<meta property=\"og:description\" content=\"Dernier épisode de la série « Le Rythme de Pilotage ». La semaine type en trois rendez-vous, quatre règles pour que le point tienne sans vous, et un test : le premier point de janvier.\" />\n<meta property=\"og:url\" content=\"https://perfsystemique.fr/?p=178\" />\n<meta property=\"og:site_name\" content=\"Perfsystemique.fr\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/PerfecoNC/\" />\n<meta property=\"article:published_time\" content=\"2026-12-15T00:03:00+00:00\" />\n<meta property=\"og:image\" content=\"https://www.perfeco.nc/slides/W51/00-facebook-carre-rythme-durable.png\" />\n<meta name=\"author\" content=\"Jean-Michel Blaise\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Écrit par\" />\n\t<meta name=\"twitter:data1\" content=\"Jean-Michel Blaise\" />\n\t<meta name=\"twitter:label2\" content=\"Durée de lecture estimée\" />\n\t<meta name=\"twitter:data2\" content=\"5 minutes\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=178#article\",\"isPartOf\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=178\"},\"author\":{\"name\":\"Jean-Michel Blaise\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\"},\"headline\":\"Installer le rythme durablement : un rythme qui tient en votre absence\",\"datePublished\":\"2026-12-15T00:03:00+00:00\",\"mainEntityOfPage\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=178\"},\"wordCount\":944,\"image\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=178#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/www.perfeco.nc\\/slides\\/W51\\/00-facebook-carre-rythme-durable.png\",\"keywords\":[\"COMEX\",\"Dirigeants\",\"Management\",\"Nouvelle-Calédonie\",\"PerfEco\",\"Pilotage\"],\"articleSection\":[\"Pilotage\"],\"inLanguage\":\"fr-FR\"},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=178\",\"url\":\"https:\\/\\/perfsystemique.fr\\/?p=178\",\"name\":\"Installer le rythme durablement : un rythme qui tient en votre absence - Perfsystemique.fr\",\"isPartOf\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=178#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=178#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/www.perfeco.nc\\/slides\\/W51\\/00-facebook-carre-rythme-durable.png\",\"datePublished\":\"2026-12-15T00:03:00+00:00\",\"author\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=178#breadcrumb\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/perfsystemique.fr\\/?p=178\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"fr-FR\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=178#primaryimage\",\"url\":\"https:\\/\\/www.perfeco.nc\\/slides\\/W51\\/00-facebook-carre-rythme-durable.png\",\"contentUrl\":\"https:\\/\\/www.perfeco.nc\\/slides\\/W51\\/00-facebook-carre-rythme-durable.png\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=178#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https:\\/\\/perfsystemique.fr\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Installer le rythme durablement : un rythme qui tient en votre absence\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#website\",\"url\":\"https:\\/\\/perfsystemique.fr\\/\",\"name\":\"Perfsystemique.fr\",\"description\":\"Aligner stratégie, organisation, finance et opérations pour une performance durable\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/perfsystemique.fr\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"fr-FR\"},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\",\"name\":\"Jean-Michel Blaise\",\"image\":{\"@type\":\"ImageObject\",\"inLanguage\":\"fr-FR\",\"@id\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"contentUrl\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"caption\":\"Jean-Michel Blaise\"},\"sameAs\":[\"http:\\/\\/perfsystemique.fr\"],\"url\":\"https:\\/\\/perfsystemique.fr\\/author\\/admin7804\\/\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
         "yoast_head_json": {
-          "title": "Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander - Perfsystemique.fr",
+          "title": "Installer le rythme durablement : un rythme qui tient en votre absence - Perfsystemique.fr",
           "robots": {
             "index": "index",
             "follow": "follow",
@@ -1046,15 +730,23 @@
             "max-image-preview": "max-image-preview:large",
             "max-video-preview": "max-video-preview:-1"
           },
-          "canonical": "https://perfsystemique.fr/?p=176",
+          "canonical": "https://perfsystemique.fr/?p=178",
           "og_locale": "fr_FR",
           "og_type": "article",
-          "og_title": "Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander - Perfsystemique.fr",
-          "og_description": "Le dossier revient corrigé, chaque mois, avec les mêmes erreurs. Montrez un exemple réussi et écrivez avec la personne ce qu'elle vérifie avant de rendre, pour que le dossier soit juste du premier coup.",
-          "og_url": "https://perfsystemique.fr/?p=176",
+          "og_title": "Installer le rythme durablement : un rythme qui tient en votre absence - Perfsystemique.fr",
+          "og_description": "Dernier épisode de la série « Le Rythme de Pilotage ». La semaine type en trois rendez-vous, quatre règles pour que le point tienne sans vous, et un test : le premier point de janvier.",
+          "og_url": "https://perfsystemique.fr/?p=178",
           "og_site_name": "Perfsystemique.fr",
           "article_publisher": "https://www.facebook.com/PerfecoNC/",
-          "article_published_time": "2026-12-10T00:03:00+00:00",
+          "article_published_time": "2026-12-15T00:03:00+00:00",
+          "og_image": [
+            {
+              "url": "https://www.perfeco.nc/slides/W51/00-facebook-carre-rythme-durable.png",
+              "type": "",
+              "width": "",
+              "height": ""
+            }
+          ],
           "author": "Jean-Michel Blaise",
           "twitter_card": "summary_large_image",
           "twitter_misc": {
@@ -1066,60 +758,79 @@
             "@graph": [
               {
                 "@type": "Article",
-                "@id": "https://perfsystemique.fr/?p=176#article",
+                "@id": "https://perfsystemique.fr/?p=178#article",
                 "isPartOf": {
-                  "@id": "https://perfsystemique.fr/?p=176"
+                  "@id": "https://perfsystemique.fr/?p=178"
                 },
                 "author": {
                   "name": "Jean-Michel Blaise",
                   "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953"
                 },
-                "headline": "Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander",
-                "datePublished": "2026-12-10T00:03:00+00:00",
+                "headline": "Installer le rythme durablement : un rythme qui tient en votre absence",
+                "datePublished": "2026-12-15T00:03:00+00:00",
                 "mainEntityOfPage": {
-                  "@id": "https://perfsystemique.fr/?p=176"
+                  "@id": "https://perfsystemique.fr/?p=178"
                 },
-                "wordCount": 1025,
+                "wordCount": 944,
+                "image": {
+                  "@id": "https://perfsystemique.fr/?p=178#primaryimage"
+                },
+                "thumbnailUrl": "https://www.perfeco.nc/slides/W51/00-facebook-carre-rythme-durable.png",
                 "keywords": [
-                  "Autonomie",
+                  "COMEX",
+                  "Dirigeants",
                   "Management",
-                  "Organisation",
-                  "Performance",
-                  "Qualité"
+                  "Nouvelle-Calédonie",
+                  "PerfEco",
+                  "Pilotage"
                 ],
                 "articleSection": [
-                  "Organisation"
+                  "Pilotage"
                 ],
                 "inLanguage": "fr-FR"
               },
               {
                 "@type": "WebPage",
-                "@id": "https://perfsystemique.fr/?p=176",
-                "url": "https://perfsystemique.fr/?p=176",
-                "name": "Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander - Perfsystemique.fr",
+                "@id": "https://perfsystemique.fr/?p=178",
+                "url": "https://perfsystemique.fr/?p=178",
+                "name": "Installer le rythme durablement : un rythme qui tient en votre absence - Perfsystemique.fr",
                 "isPartOf": {
                   "@id": "https://perfsystemique.fr/#website"
                 },
-                "datePublished": "2026-12-10T00:03:00+00:00",
+                "primaryImageOfPage": {
+                  "@id": "https://perfsystemique.fr/?p=178#primaryimage"
+                },
+                "image": {
+                  "@id": "https://perfsystemique.fr/?p=178#primaryimage"
+                },
+                "thumbnailUrl": "https://www.perfeco.nc/slides/W51/00-facebook-carre-rythme-durable.png",
+                "datePublished": "2026-12-15T00:03:00+00:00",
                 "author": {
                   "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953"
                 },
                 "breadcrumb": {
-                  "@id": "https://perfsystemique.fr/?p=176#breadcrumb"
+                  "@id": "https://perfsystemique.fr/?p=178#breadcrumb"
                 },
                 "inLanguage": "fr-FR",
                 "potentialAction": [
                   {
                     "@type": "ReadAction",
                     "target": [
-                      "https://perfsystemique.fr/?p=176"
+                      "https://perfsystemique.fr/?p=178"
                     ]
                   }
                 ]
               },
               {
+                "@type": "ImageObject",
+                "inLanguage": "fr-FR",
+                "@id": "https://perfsystemique.fr/?p=178#primaryimage",
+                "url": "https://www.perfeco.nc/slides/W51/00-facebook-carre-rythme-durable.png",
+                "contentUrl": "https://www.perfeco.nc/slides/W51/00-facebook-carre-rythme-durable.png"
+              },
+              {
                 "@type": "BreadcrumbList",
-                "@id": "https://perfsystemique.fr/?p=176#breadcrumb",
+                "@id": "https://perfsystemique.fr/?p=178#breadcrumb",
                 "itemListElement": [
                   {
                     "@type": "ListItem",
@@ -1130,7 +841,7 @@
                   {
                     "@type": "ListItem",
                     "position": 2,
-                    "name": "Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander"
+                    "name": "Installer le rythme durablement : un rythme qui tient en votre absence"
                   }
                 ]
               },
@@ -1200,7 +911,7 @@
             "external_handle": "",
             "external_id": "552866114572775",
             "profile_link": "https://www.facebook.com/552866114572775",
-            "profile_picture": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-1/474380228_122135251742542192_3652025823566324122_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=JBGzGuaMNWoQ7kNvwE55asX&_nc_oc=AdqAPAqmIerNxBKkFslPZjn05Qq6uKV0FmYsMJVb3NfuENtkB7aK1df_kAP-4os1H-0&_nc_zt=24&_nc_ht=scontent-dfw5-3.xx&edm=AGaHXAAEAAAA&_nc_gid=rln_MdJKPIv5os3wgUIRqA&_nc_tpa=Q5bMBQJSJfubXQVUxDYlQZEdWkC1OsLlVCUMHm0kE9CLtKPyYck8V7l5MAfwr2ouCOAmy4X-kFVa&oh=00_AQXh6u77f_2CsWz5cFnfoRjrXd6_XelYm8Qp2ux2R0hEWA&oe=6B1C951B",
+            "profile_picture": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/474380228_122135251742542192_3652025823566324122_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=7G0js3hLOY0Q7kNvwEnTlil&_nc_oc=AdrPMRzBMixoClykHg3LPKaxooK3hLhV0Vd_doVwf_GYJk845-FpUw_n1w3CO6Wplyk&_nc_zt=24&_nc_ht=scontent-dfw5-1.xx&edm=AGaHXAAEAAAA&_nc_gid=A4cQLJWKt16pn4NH72NxVg&_nc_tpa=Q5bMBQKVgKEgFm6fj9RwIaITrJ-w-i4xpei7KTtrmTzwJpY8XMTDrVUWWJkoWZukU7AeXZVSzmZU&oh=00_AQXhhBocZ_Rp_gvB9bjOukiOi0m7hADm1tVl7dC7SeXjYA&oe=6B247E1B",
             "service_label": "Facebook",
             "service_name": "facebook",
             "shared": true,
@@ -1213,7 +924,7 @@
         "_links": {
           "self": [
             {
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/176",
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/178",
               "targetHints": {
                 "allow": [
                   "GET",
@@ -1244,36 +955,357 @@
           "replies": [
             {
               "embeddable": true,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/comments?post=176"
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/comments?post=178"
             }
           ],
           "version-history": [
             {
               "count": 1,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/176/revisions"
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/178/revisions"
             }
           ],
           "predecessor-version": [
             {
-              "id": 177,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/176/revisions/177"
+              "id": 179,
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/178/revisions/179"
             }
           ],
           "wp:attachment": [
             {
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/media?parent=176"
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/media?parent=178"
             }
           ],
           "wp:term": [
             {
               "taxonomy": "category",
               "embeddable": true,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/categories?post=176"
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/categories?post=178"
             },
             {
               "taxonomy": "post_tag",
               "embeddable": true,
-              "href": "https://perfsystemique.fr/wp-json/wp/v2/tags?post=176"
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/tags?post=178"
+            }
+          ],
+          "curies": [
+            {
+              "name": "wp",
+              "href": "https://api.w.org/{rel}",
+              "templated": true
+            }
+          ]
+        }
+      },
+      {
+        "id": 180,
+        "date": "2026-12-17T11:03:00",
+        "date_gmt": "2026-12-17T00:03:00",
+        "guid": {
+          "rendered": "https://perfsystemique.fr/?p=180"
+        },
+        "modified": "2026-12-14T20:06:57",
+        "modified_gmt": "2026-12-14T09:06:57",
+        "slug": "etre-pret-face-au-comex-ou-au-siege",
+        "status": "future",
+        "type": "post",
+        "link": "https://perfsystemique.fr/?p=180",
+        "title": {
+          "rendered": "Être prêt face au COMEX ou au siège : figer les chiffres avant la réunion"
+        },
+        "content": {
+          "rendered": "<h2>La situation : trois versions du même chiffre, la veille de la réunion</h2>\n<p>Le point de performance devant le COMEX a lieu mardi. Lundi soir, le directeur général ouvre le dossier de séance. Le chiffre d&rsquo;affaires du mois y apparaît trois fois, avec trois montants : celui de la finance, celui du commercial, celui de la production. Il appelle le DAF, qui appelle le contrôleur de gestion. À 21 heures, personne ne sait encore lequel présenter.</p>\n<p>La scène est courante dans les entreprises calédoniennes, qu&rsquo;elles rendent compte à un conseil d&rsquo;administration local ou à un siège en Métropole. Chaque direction a fait son travail. La finance a clôturé le mois. Le commercial a mis à jour ses ventes au fil des commandes. La production a compté ses volumes livrés. Chaque chiffre est juste, à sa date et selon sa méthode.</p>\n<p>Le dirigeant a souvent déjà agi. Il a demandé un modèle commun de présentation. Il a fait construire un tableau de bord. Il a parfois confié la consolidation à une personne de confiance, qui passe la veille de chaque réunion à rapprocher les fichiers. Ces efforts sont utiles : ils ont réduit le nombre de tableaux et donné une forme commune au dossier.</p>\n<p>Il reste un point à régler : la date après laquelle plus personne ne modifie son fichier. Aujourd&rsquo;hui, chacun peut encore modifier ses données jusqu&rsquo;à l&rsquo;ouverture de la séance. Plusieurs versions circulent alors. Pour celui qui l&rsquo;a produite, chacune est la bonne.</p>\n<h2>La conséquence : la réunion débat des chiffres et les décisions attendent</h2>\n<p>Dès les premières minutes de la séance, un administrateur ou un représentant du siège relève un écart entre deux pages. La question devient : d&rsquo;où vient ce chiffre, et lequel est le bon ? Le directeur financier explique la date de clôture, le directeur commercial son mode de calcul. Vingt minutes plus tard, le sujet est clarifié, mais l&rsquo;ordre du jour a pris du retard.</p>\n<p>La décision elle-même est reportée. Quand un chiffre est contesté, la prudence l&#8217;emporte : on préfère attendre la version consolidée du mois suivant. Un recrutement, un investissement ou un arrêt d&rsquo;activité glisse ainsi d&rsquo;une réunion à l&rsquo;autre, faute d&rsquo;une base que tous acceptent.</p>\n<p>Un autre effet est plus discret. Les équipes qui ont préparé les chiffres voient leur travail remis en question devant la direction. Elles passent la veille de la séance suivante à tout revérifier, souvent tard. La préparation prend chaque mois plus de soirées, et la séance suivante bute sur les mêmes questions.</p>\n<p>Le siège ou le conseil en retient que l&rsquo;entreprise maîtrise mal ses chiffres. Ses équipes les maîtrisent pourtant : chaque montant était juste. L&rsquo;impression est injuste pour des équipes qui travaillent bien, et elle est évitable.</p>\n<h2>La méthode : une date d&rsquo;arrêt et une seule version</h2>\n<p>Notre recommandation tient en une règle : fixez une date d&rsquo;arrêt des chiffres, trois jours ouvrés avant chaque réunion de direction. Ce jour-là, une seule version du dossier part à tous les participants. Elle devient la référence de la séance.</p>\n<p>Quatre gestes simples rendent cette règle durable.</p>\n<ul>\n<li><strong>Annoncer le calendrier.</strong> Pour chaque réunion de l&rsquo;année, la date d&rsquo;arrêt figure dans l&rsquo;agenda de chaque direction, au même titre que la réunion elle-même.</li>\n<li><strong>Indiquer l&rsquo;origine de chaque chiffre.</strong> Sous chaque chiffre du dossier, une courte ligne précise sa source : le logiciel comptable, le fichier des ventes ou le relevé de production. Elle nomme aussi la personne qui l&rsquo;a arrêté.</li>\n<li><strong>Traiter les corrections tardives en note.</strong> Si une erreur apparaît après la date d&rsquo;arrêt, la correction s&rsquo;ajoute en note datée, en fin de dossier. Le document de référence reste le même.</li>\n<li><strong>Expliquer les écarts de méthode une fois pour toutes.</strong> Deux directions mesurent parfois la même chose de deux façons, par exemple le chiffre d&rsquo;affaires commandé et le chiffre d&rsquo;affaires facturé. Le dossier le dit en une phrase et garde les deux, chacun à sa place.</li>\n</ul>\n<p>Cette méthode se construit avec les équipes qui produisent les chiffres. Ce sont elles qui connaissent leurs délais de clôture et leurs sources. Le rôle de la direction est de tenir la date et de protéger la version arrêtée.</p>\n<p>Les premières semaines, une ou deux directions trouveront ce délai serré. C&rsquo;est normal. Le calendrier peut s&rsquo;ajuster après deux ou trois réunions, à condition que la règle reste : une date, une version.</p>\n<h2>L&rsquo;indicateur : les chiffres corrigés pendant ou après la réunion</h2>\n<p>Pour savoir si la méthode fonctionne, un seul indicateur suffit : le nombre de chiffres corrigés pendant la séance ou dans les jours qui suivent. Il se compte facilement. Le secrétaire de séance note chaque chiffre contesté ou rectifié, avec sa page.</p>\n<p>Suivez cet indicateur d&rsquo;une réunion à l&rsquo;autre. Quand il baisse, le temps de séance se libère pour les décisions. Quand un même chiffre revient dans la liste, la cause est probablement dans sa source ou dans sa définition. C&rsquo;est là qu&rsquo;il faut travailler, avec la direction concernée.</p>\n<p>Un second repère complète le premier : le temps de séance passé à décider. Si les décisions occupent la majeure partie de la séance, le dossier remplit son rôle.</p>\n<p>Partagez ces repères avec les équipes qui préparent le dossier. Elles voient le résultat de leur rigueur, et vous pouvez les remercier chiffre en main.</p>\n<h2>L&rsquo;invitation : par quelle réunion commencer ?</h2>\n<p>Commencez par la prochaine réunion de direction, sans attendre un nouvel outil. Choisissez la date d&rsquo;arrêt, annoncez-la aux directions et demandez une ligne de source sous chaque chiffre. Lors de la séance, faites compter les chiffres corrigés. Recommencez à la réunion suivante, puis comparez.</p>\n<p>Les entreprises qui arrivent sereines devant leur COMEX ou leur siège ont décidé du moment où les chiffres s&rsquo;arrêtent. Elles s&rsquo;y tiennent, réunion après réunion. Vos équipes produisent déjà des chiffres justes : donnez-leur une date commune.</p>\n<p>Lors de votre dernière réunion de direction, combien de temps avez-vous passé à réconcilier des chiffres ?</p>\n<p>PerfEco peut accompagner cette mise en place avec vos équipes. Nous partons de vos réunions existantes et de vos dossiers actuels. Nous aidons chaque direction à fixer sa source et son délai, puis nous suivons avec vous les premières séances. Vos équipes restent les auteurs de leurs chiffres, et votre direction garde la main sur ses décisions.</p>\n<p>Pour en parler, PerfEco vous propose un diagnostic stratégique de 60 minutes, confidentiel : <a href=\"mailto:contact@perfeco.nc\">contact@perfeco.nc</a> ou +687 73 08 75. Retrouvez nos autres analyses sur <a href=\"https://www.perfeco.nc\">perfeco.nc</a>.</p>\n",
+          "protected": false
+        },
+        "excerpt": {
+          "rendered": "<p>La veille du COMEX, trois versions du même chiffre circulent encore. Fixez une date d&rsquo;arrêt des chiffres et envoyez une seule version du dossier, pour que la réunion porte sur les décisions.</p>\n",
+          "protected": false
+        },
+        "author": 1,
+        "featured_media": 0,
+        "comment_status": "closed",
+        "ping_status": "open",
+        "sticky": false,
+        "template": "",
+        "format": "standard",
+        "meta": {
+          "_exactmetrics_skip_tracking": false,
+          "footnotes": "",
+          "jetpack_publicize_message": "",
+          "jetpack_publicize_feature_enabled": false,
+          "jetpack_social_post_already_shared": true,
+          "jetpack_social_options": {
+            "image_generator_settings": {
+              "template": "highway",
+              "default_image_id": 0,
+              "font": "",
+              "enabled": false
+            },
+            "version": 2
+          },
+          "jetpack_post_was_ever_published": false
+        },
+        "categories": [
+          10
+        ],
+        "tags": [
+          20,
+          17,
+          14,
+          21,
+          44
+        ],
+        "class_list": [
+          "post-180",
+          "post",
+          "type-post",
+          "status-future",
+          "format-standard",
+          "hentry",
+          "category-pilotage",
+          "tag-comex",
+          "tag-gouvernance",
+          "tag-performance",
+          "tag-pilotage",
+          "tag-reporting"
+        ],
+        "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v27.6 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Être prêt face au COMEX ou au siège : figer les chiffres avant la réunion - Perfsystemique.fr</title>\n<!-- Avis aux administrateurs et administratrices : cette page n’affiche pas de méta description car elle n’en a pas. Vous pouvez donc soit l’ajouter spécifiquement pour cette page soit vous rendre dans vos réglages (Yoast SEO - Réglages) pour configurer un modèle. -->\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://perfsystemique.fr/?p=180\" />\n<meta property=\"og:locale\" content=\"fr_FR\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Être prêt face au COMEX ou au siège : figer les chiffres avant la réunion - Perfsystemique.fr\" />\n<meta property=\"og:description\" content=\"La veille du COMEX, trois versions du même chiffre circulent encore. Fixez une date d&#039;arrêt des chiffres et envoyez une seule version du dossier, pour que la réunion porte sur les décisions.\" />\n<meta property=\"og:url\" content=\"https://perfsystemique.fr/?p=180\" />\n<meta property=\"og:site_name\" content=\"Perfsystemique.fr\" />\n<meta property=\"article:publisher\" content=\"https://www.facebook.com/PerfecoNC/\" />\n<meta property=\"article:published_time\" content=\"2026-12-17T00:03:00+00:00\" />\n<meta name=\"author\" content=\"Jean-Michel Blaise\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<meta name=\"twitter:label1\" content=\"Écrit par\" />\n\t<meta name=\"twitter:data1\" content=\"Jean-Michel Blaise\" />\n\t<meta name=\"twitter:label2\" content=\"Durée de lecture estimée\" />\n\t<meta name=\"twitter:data2\" content=\"6 minutes\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=180#article\",\"isPartOf\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=180\"},\"author\":{\"name\":\"Jean-Michel Blaise\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\"},\"headline\":\"Être prêt face au COMEX ou au siège : figer les chiffres avant la réunion\",\"datePublished\":\"2026-12-17T00:03:00+00:00\",\"mainEntityOfPage\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=180\"},\"wordCount\":1175,\"keywords\":[\"COMEX\",\"Gouvernance\",\"Performance\",\"Pilotage\",\"Reporting\"],\"articleSection\":[\"Pilotage\"],\"inLanguage\":\"fr-FR\"},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=180\",\"url\":\"https:\\/\\/perfsystemique.fr\\/?p=180\",\"name\":\"Être prêt face au COMEX ou au siège : figer les chiffres avant la réunion - Perfsystemique.fr\",\"isPartOf\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/#website\"},\"datePublished\":\"2026-12-17T00:03:00+00:00\",\"author\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=180#breadcrumb\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/perfsystemique.fr\\/?p=180\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/?p=180#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https:\\/\\/perfsystemique.fr\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Être prêt face au COMEX ou au siège : figer les chiffres avant la réunion\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#website\",\"url\":\"https:\\/\\/perfsystemique.fr\\/\",\"name\":\"Perfsystemique.fr\",\"description\":\"Aligner stratégie, organisation, finance et opérations pour une performance durable\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/perfsystemique.fr\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"fr-FR\"},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/perfsystemique.fr\\/#\\/schema\\/person\\/5be46e0612c4c78c02a7c71a00620953\",\"name\":\"Jean-Michel Blaise\",\"image\":{\"@type\":\"ImageObject\",\"inLanguage\":\"fr-FR\",\"@id\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"contentUrl\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g\",\"caption\":\"Jean-Michel Blaise\"},\"sameAs\":[\"http:\\/\\/perfsystemique.fr\"],\"url\":\"https:\\/\\/perfsystemique.fr\\/author\\/admin7804\\/\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+        "yoast_head_json": {
+          "title": "Être prêt face au COMEX ou au siège : figer les chiffres avant la réunion - Perfsystemique.fr",
+          "robots": {
+            "index": "index",
+            "follow": "follow",
+            "max-snippet": "max-snippet:-1",
+            "max-image-preview": "max-image-preview:large",
+            "max-video-preview": "max-video-preview:-1"
+          },
+          "canonical": "https://perfsystemique.fr/?p=180",
+          "og_locale": "fr_FR",
+          "og_type": "article",
+          "og_title": "Être prêt face au COMEX ou au siège : figer les chiffres avant la réunion - Perfsystemique.fr",
+          "og_description": "La veille du COMEX, trois versions du même chiffre circulent encore. Fixez une date d'arrêt des chiffres et envoyez une seule version du dossier, pour que la réunion porte sur les décisions.",
+          "og_url": "https://perfsystemique.fr/?p=180",
+          "og_site_name": "Perfsystemique.fr",
+          "article_publisher": "https://www.facebook.com/PerfecoNC/",
+          "article_published_time": "2026-12-17T00:03:00+00:00",
+          "author": "Jean-Michel Blaise",
+          "twitter_card": "summary_large_image",
+          "twitter_misc": {
+            "Écrit par": "Jean-Michel Blaise",
+            "Durée de lecture estimée": "6 minutes"
+          },
+          "schema": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "@id": "https://perfsystemique.fr/?p=180#article",
+                "isPartOf": {
+                  "@id": "https://perfsystemique.fr/?p=180"
+                },
+                "author": {
+                  "name": "Jean-Michel Blaise",
+                  "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953"
+                },
+                "headline": "Être prêt face au COMEX ou au siège : figer les chiffres avant la réunion",
+                "datePublished": "2026-12-17T00:03:00+00:00",
+                "mainEntityOfPage": {
+                  "@id": "https://perfsystemique.fr/?p=180"
+                },
+                "wordCount": 1175,
+                "keywords": [
+                  "COMEX",
+                  "Gouvernance",
+                  "Performance",
+                  "Pilotage",
+                  "Reporting"
+                ],
+                "articleSection": [
+                  "Pilotage"
+                ],
+                "inLanguage": "fr-FR"
+              },
+              {
+                "@type": "WebPage",
+                "@id": "https://perfsystemique.fr/?p=180",
+                "url": "https://perfsystemique.fr/?p=180",
+                "name": "Être prêt face au COMEX ou au siège : figer les chiffres avant la réunion - Perfsystemique.fr",
+                "isPartOf": {
+                  "@id": "https://perfsystemique.fr/#website"
+                },
+                "datePublished": "2026-12-17T00:03:00+00:00",
+                "author": {
+                  "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953"
+                },
+                "breadcrumb": {
+                  "@id": "https://perfsystemique.fr/?p=180#breadcrumb"
+                },
+                "inLanguage": "fr-FR",
+                "potentialAction": [
+                  {
+                    "@type": "ReadAction",
+                    "target": [
+                      "https://perfsystemique.fr/?p=180"
+                    ]
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "@id": "https://perfsystemique.fr/?p=180#breadcrumb",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Accueil",
+                    "item": "https://perfsystemique.fr/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Être prêt face au COMEX ou au siège : figer les chiffres avant la réunion"
+                  }
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://perfsystemique.fr/#website",
+                "url": "https://perfsystemique.fr/",
+                "name": "Perfsystemique.fr",
+                "description": "Aligner stratégie, organisation, finance et opérations pour une performance durable",
+                "potentialAction": [
+                  {
+                    "@type": "SearchAction",
+                    "target": {
+                      "@type": "EntryPoint",
+                      "urlTemplate": "https://perfsystemique.fr/?s={search_term_string}"
+                    },
+                    "query-input": {
+                      "@type": "PropertyValueSpecification",
+                      "valueRequired": true,
+                      "valueName": "search_term_string"
+                    }
+                  }
+                ],
+                "inLanguage": "fr-FR"
+              },
+              {
+                "@type": "Person",
+                "@id": "https://perfsystemique.fr/#/schema/person/5be46e0612c4c78c02a7c71a00620953",
+                "name": "Jean-Michel Blaise",
+                "image": {
+                  "@type": "ImageObject",
+                  "inLanguage": "fr-FR",
+                  "@id": "https://secure.gravatar.com/avatar/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g",
+                  "url": "https://secure.gravatar.com/avatar/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g",
+                  "contentUrl": "https://secure.gravatar.com/avatar/947535a6c724efa955261000714e510cafada19d0b38f6ca401ef19b16c995e2?s=96&d=mm&r=g",
+                  "caption": "Jean-Michel Blaise"
+                },
+                "sameAs": [
+                  "http://perfsystemique.fr"
+                ],
+                "url": "https://perfsystemique.fr/author/admin7804/"
+              }
+            ]
+          }
+        },
+        "jetpack_publicize_connections": [
+          {
+            "id": "32089949",
+            "username": "Jean-Michel  Blaise",
+            "connection_id": "25897449",
+            "display_name": "Jean-Michel  Blaise",
+            "external_handle": "",
+            "external_id": "C7Z6Ry4olO",
+            "profile_link": "https://www.linkedin.com/in/jean-michel-blaise-2867a337b",
+            "profile_picture": "https://media.licdn.com/dms/image/v2/D5603AQFuhUnwnN4zyw/profile-displayphoto-shrink_100_100/B56ZjFQ5KLHAAU-/0/1755656197004?e=1784160000&v=beta&t=z4L4H1kLLPGpvEUC3fnGD_Uj16COBPlF3NJEszZZa_I",
+            "service_label": "LinkedIn",
+            "service_name": "linkedin",
+            "shared": true,
+            "template": "",
+            "wpcom_user_id": 0
+          },
+          {
+            "id": "32089959",
+            "username": "PerfEco Consulting NC",
+            "connection_id": "25897454",
+            "display_name": "PerfEco Consulting NC",
+            "external_handle": "",
+            "external_id": "552866114572775",
+            "profile_link": "https://www.facebook.com/552866114572775",
+            "profile_picture": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/474380228_122135251742542192_3652025823566324122_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=7G0js3hLOY0Q7kNvwEnTlil&_nc_oc=AdrPMRzBMixoClykHg3LPKaxooK3hLhV0Vd_doVwf_GYJk845-FpUw_n1w3CO6Wplyk&_nc_zt=24&_nc_ht=scontent-dfw5-1.xx&edm=AGaHXAAEAAAA&_nc_gid=A4cQLJWKt16pn4NH72NxVg&_nc_tpa=Q5bMBQKVgKEgFm6fj9RwIaITrJ-w-i4xpei7KTtrmTzwJpY8XMTDrVUWWJkoWZukU7AeXZVSzmZU&oh=00_AQXhhBocZ_Rp_gvB9bjOukiOi0m7hADm1tVl7dC7SeXjYA&oe=6B247E1B",
+            "service_label": "Facebook",
+            "service_name": "facebook",
+            "shared": true,
+            "template": "",
+            "wpcom_user_id": 0
+          }
+        ],
+        "jetpack_featured_media_url": "",
+        "jetpack-related-posts": [],
+        "_links": {
+          "self": [
+            {
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/180",
+              "targetHints": {
+                "allow": [
+                  "GET",
+                  "POST",
+                  "PUT",
+                  "PATCH",
+                  "DELETE"
+                ]
+              }
+            }
+          ],
+          "collection": [
+            {
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts"
+            }
+          ],
+          "about": [
+            {
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/types/post"
+            }
+          ],
+          "author": [
+            {
+              "embeddable": true,
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/users/1"
+            }
+          ],
+          "replies": [
+            {
+              "embeddable": true,
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/comments?post=180"
+            }
+          ],
+          "version-history": [
+            {
+              "count": 1,
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/180/revisions"
+            }
+          ],
+          "predecessor-version": [
+            {
+              "id": 181,
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/posts/180/revisions/181"
+            }
+          ],
+          "wp:attachment": [
+            {
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/media?parent=180"
+            }
+          ],
+          "wp:term": [
+            {
+              "taxonomy": "category",
+              "embeddable": true,
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/categories?post=180"
+            },
+            {
+              "taxonomy": "post_tag",
+              "embeddable": true,
+              "href": "https://perfsystemique.fr/wp-json/wp/v2/tags?post=180"
             }
           ],
           "curies": [
@@ -1289,16 +1321,11 @@
   },
   "ga4": {
     "ga4_perfeco": {
-      "sessions": 1,
-      "users": 1,
-      "pageviews": 1,
-      "bounce_rate": 100,
-      "top_pages": [
-        {
-          "path": "/slides/W51/",
-          "pageviews": 1
-        }
-      ]
+      "sessions": 0,
+      "users": 0,
+      "pageviews": 0,
+      "bounce_rate": 0,
+      "top_pages": []
     },
     "ga4_perfsystemique": {
       "sessions": 1,
