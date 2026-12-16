@@ -1,0 +1,173 @@
+{
+  "semaine_iso": "2026-W50",
+  "du": "2026-12-07",
+  "au": "2026-12-13",
+  "produit_par": "rapport-audience-mardi-cloud",
+  "produit_le_nc": "2026-12-15T08:39+11:00",
+  "note": "copie reduite du fichier de collecte : contenus HTML des articles et liens API retires (depot public, agregats seulement) ; collecte fraiche du 2026-12-15 demandee par la routine. Fenetre GA4 = 7daysAgo->yesterday au moment de la collecte (approx. 08/12->14/12).",
+  "collecte": {
+    "semaine_fichier": "2026-W51",
+    "collecte_le": "2026-12-15",
+    "wordpress": {
+      "articles_published": 2,
+      "comments_total": 0,
+      "publies": [
+        {
+          "id": 176,
+          "date": "2026-12-10T11:03:00",
+          "titre": "Aider les collaborateurs à produire un travail plus fiable : montrer le travail fini avant de le demander"
+        },
+        {
+          "id": 174,
+          "date": "2026-12-08T11:03:00",
+          "titre": "Après l&rsquo;accord du financeur : chaque dépense reste à prouver"
+        }
+      ],
+      "planifies": [
+        {
+          "id": 178,
+          "date": "2026-12-15T11:03:00",
+          "titre": "Installer le rythme durablement : un rythme qui tient en votre absence"
+        },
+        {
+          "id": 180,
+          "date": "2026-12-17T11:03:00",
+          "titre": "Être prêt face au COMEX ou au siège : figer les chiffres avant la réunion"
+        }
+      ]
+    },
+    "ga4": {
+      "ga4_perfeco": {
+        "sessions": 0,
+        "users": 0,
+        "pageviews": 0,
+        "bounce_rate": 0,
+        "top_pages": []
+      },
+      "ga4_perfsystemique": {
+        "sessions": 1,
+        "users": 1,
+        "pageviews": 1,
+        "bounce_rate": 0,
+        "top_pages": [
+          {
+            "path": "/[page auteur]/",
+            "pageviews": 1
+          }
+        ]
+      }
+    },
+    "facebook": {
+      "fan_count": 51,
+      "followers_count": 51,
+      "posts_semaine_nb": 0,
+      "page_post_engagements_week": 0,
+      "page_views_week": 0,
+      "erreurs": [
+        "posts : (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+      ]
+    }
+  },
+  "audience": {
+    "facebook_abonnes": 51,
+    "facebook_abonnes_semaine_precedente": 51,
+    "wordpress_articles_publies_semaine": 2,
+    "wordpress_articles_planifies": 2,
+    "ga4_perfeco_sessions": 0,
+    "ga4_perfeco_users": 0,
+    "ga4_perfeco_top_pages": [],
+    "ga4_perfeco_sessions_semaine_precedente": 1,
+    "ga4_perfsystemique_sessions": 1,
+    "ga4_perfsystemique_top_pages": [
+      {
+        "path": "/[page auteur]/",
+        "pageviews": 1
+      }
+    ],
+    "remarque_ga4": "perfeco.nc et perfsystemique.fr en mode consentement (analytics_storage denied par defaut) : chiffres = minimum (visiteurs ayant accepte les cookies)",
+    "anomalie": "GA4 perfeco.nc = 0 session sur une semaine complete posterieure au 01/12. CSP verifiee en ligne le 15/12 : googletagmanager/google-analytics autorises, balise G- presente sur la page d accueil -> pas de regression CSP visible ; cause a confirmer (aucun visiteur consentant ou collecte bloquee)."
+  },
+  "diffusion": [
+    {
+      "jour": "mardi 08/12",
+      "canaux": [
+        "linkedin_perso",
+        "facebook"
+      ],
+      "sujet": "Après la subvention : reste à charge, audit, justificatifs (Institutions 4/4)",
+      "classe": "macro/externe",
+      "statut": "publiee a l heure",
+      "heure_nc": "11h00",
+      "preuve": "tag pub-mardi-2026-12-08 ; run 47947576804 (etapes Facebook direct et LinkedIn perso PDF en succes a 00:00:35Z ; job en echec a cause de la Company Page)"
+    },
+    {
+      "jour": "mardi 08/12",
+      "canaux": [
+        "linkedin_company"
+      ],
+      "sujet": "Après la subvention (Institutions 4/4)",
+      "classe": "macro/externe",
+      "statut": "rattrapee",
+      "heure_nc": "11h32",
+      "preuve": "tag pub-rattrapage-company-2026-12-08 ; run 47954417268 success (secret MAKE_WEBHOOK recolle, issue #28 close)"
+    },
+    {
+      "jour": "mardi 08/12",
+      "canaux": [
+        "wordpress perfsystemique.fr"
+      ],
+      "sujet": "Article #174 Après l accord du financeur",
+      "statut": "publiee a l heure",
+      "heure_nc": "11h03"
+    },
+    {
+      "jour": "jeudi 10/12",
+      "canaux": [
+        "linkedin_company",
+        "linkedin_perso"
+      ],
+      "sujet": "Aider les collaborateurs à produire un travail plus fiable",
+      "classe": "management/comportemental",
+      "statut": "publiee a l heure",
+      "heure_nc": "11h00",
+      "preuve": "tag pub-jeudi-2026-12-10 ; declencheur 10h46 NC ; run 48433620116 success fin 00:00:08Z"
+    },
+    {
+      "jour": "jeudi 10/12",
+      "canaux": [
+        "wordpress perfsystemique.fr"
+      ],
+      "sujet": "Article #176 Aider les collaborateurs à produire un travail plus fiable",
+      "statut": "publiee a l heure",
+      "heure_nc": "11h03"
+    },
+    {
+      "jour": "vendredi 11/12",
+      "canaux": [
+        "linkedin_company",
+        "linkedin_perso",
+        "facebook"
+      ],
+      "sujet": "IEOM : défaillances d entreprises -14,4 % en un an en NC — sortir du mode crise",
+      "classe": "macro/externe (debouche managerial)",
+      "statut": "publiee a l heure",
+      "heure_nc": "11h00",
+      "preuve": "tag pub-vendredi-2026-12-11 ; Make 00:00:05Z statut=1 ; Facebook 00:00:07Z ; run 48675643086 success ; cloture run 48675646374"
+    },
+    {
+      "jour": "samedi 12/12",
+      "canaux": [
+        "facebook"
+      ],
+      "sujet": "Republication Facebook du jeudi (travail plus fiable)",
+      "classe": "management/comportemental",
+      "statut": "publiee a l heure",
+      "heure_nc": "11h00",
+      "preuve": "tag pub-samedi-2026-12-12 ; run 48900707601 success, etape Facebook direct 00:00:12Z"
+    }
+  ],
+  "mesures_provisoires_j7": [
+    "publications du 10/12 au 13/12 : moins de 7 jours au 15/12, aucune comparaison",
+    "aucune donnee d engagement par post (LinkedIn/Facebook) disponible"
+  ]
+}

@@ -1302,10 +1302,10 @@
                              "date_nc":  "2026-12-15",
                              "heure_nc":  "11:00",
                              "format":  "mardi",
-                             "statut":  "en_file",
+                             "statut":  "publie",
                              "source":  "automation-queue/mardi.json",
                              "bascule":  null,
-                             "preuve":  null,
+                             "preuve":  "Make 3 operations (LinkedIn Company + Facebook (profil perso servi hors Make, par l'API LinkedIn directe) \u2014 Facebook servi EN DIRECT (image carr\u00e9e), hors Make) a 2026-12-15T00:00:05.983Z statut=1 ; post Facebook confirme a 2026-12-15T00:00:07+0000 ; cloture automatique par check-apres-publication, run 49422813324",
                              "libelle":  "Post long / carrousel — Série 2, épisode 8/8 (fin de série)",
                              "sujet":  "Installer le rythme durablement (synthèse + CTA)",
                              "note":  "Rythme hebdomadaire NORMAL rétabli le 15/09/2026 (2e décision de Jean-Michel le même jour) : l\u0027alternance une semaine sur deux est SUPPRIMÉE. Chaque semaine est identique — mardi post long/série, jeudi post court/campagne dédiée, vendredi post court/veille éco. | 18/11/2026 (intervention-manuelle, décision de Jean-Michel, v-2026-11-13-01 option 1) : glissement — reprise au premier épisode non publié : 8/8 de la série 2 placé après I4 (24/11 I2, 01/12 I3, 08/12 I4, 15/12 8/8). | 07/12/2026 : produit par la routine cloud creation-mardi-cloud le 2026-12-07 (staging automation-queue/mardi-W51-pret.json, slides public/slides/W51, articles installer-le-rythme-durablement / keeping-the-rhythm-going).",
@@ -1443,18 +1443,18 @@
                              "heure_nc":  "11:00",
                              "format":  "vendredi",
                              "libelle":  "Veille économique NC — BASCULÉE AU SAMEDI (Noël férié)",
-                             "sujet":  "à définir",
-                             "semaine":  null,
+                             "sujet":  "IEOM : crédits d'équipement aux entreprises multipliés par 2,6 en un an (production de crédits, 3e trimestre 2026) — angle : avant de signer un achat d'équipement, nommer le chiffre qu'il doit faire bouger et le revoir en comité à 90 jours",
+                             "semaine":  "W52",
                              "canaux":  [
                                             "linkedin_company",
                                             "linkedin_perso",
                                             "facebook"
                                         ],
                              "statut":  "prevu",
-                             "source":  null,
+                             "source":  "automation-queue/vendredi-2026-12-26-pret.json",
                              "bascule":  null,
                              "preuve":  null,
-                             "note":  "Le vendredi 2026-12-25 est férié (Noel). RÈGLE GÉNÉRALE posée par Jean-Michel le 21/08/2026 : si le vendredi est férié, la veille économique bascule au SAMEDI. Cron samedi ajoute a publish-vendredi-veille-eco.yml. ATTENTION ce samedi-la : la republication Facebook du post court tourne a 15h30 NC — Facebook recevrait 2 posts le même jour. Suspendre la republication cette semaine-la, ou l\u0027assumer. | 23/11/2026 (intervention-manuelle-cloud, décision de Jean-Michel du 23/11/2026) : MAINTENUE pendant la pause (seule publication de la période). Pas de republication Facebook du samedi ce jour-là : aucun jeudi n\u0027est publié dans la semaine.",
+                             "note":  "Le vendredi 2026-12-25 est férié (Noel). RÈGLE GÉNÉRALE posée par Jean-Michel le 21/08/2026 : si le vendredi est férié, la veille économique bascule au SAMEDI. Cron samedi ajoute a publish-vendredi-veille-eco.yml. ATTENTION ce samedi-la : la republication Facebook du post court tourne a 15h30 NC — Facebook recevrait 2 posts le même jour. Suspendre la republication cette semaine-la, ou l\u0027assumer. | 23/11/2026 (intervention-manuelle-cloud, décision de Jean-Michel du 23/11/2026) : MAINTENUE pendant la pause (seule publication de la période). Pas de republication Facebook du samedi ce jour-là : aucun jeudi n\u0027est publié dans la semaine. | produit par la routine cloud creation-vendredi-cloud le 2026-12-16",
                              "arbitrage":  {
                                                "statut":  "pris",
                                                "question":  "Noël le vendredi 25/12",
@@ -3021,6 +3021,6 @@
                          }
                      ],
     "_derniere_revue":  "2026-09-22",
-    "derniere_maj":  "2026-12-13",
+    "derniere_maj":  "2026-12-15",
     "_horizon":  "2027-06-08"
 }
