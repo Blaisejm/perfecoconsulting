@@ -105,9 +105,16 @@ jobs:
           CONTROLE_MAINTENANT="2026-11-22T01:24:00+11:00" verifie "run de 01h24 dimanche → contrôle le samedi" "today_nc=2026-11-21" bash $F jour
           CONTROLE_MAINTENANT="2026-11-22T01:24:00+11:00" verifie "… jour 6"                             "dow=6"                bash $F jour
           CONTROLE_MAINTENANT="2026-11-21T18:43:00+11:00" verifie "run de 18h43 samedi → samedi"        "today_nc=2026-11-21" bash $F jour
-          CONTROLE_MAINTENANT="2026-11-19T15:00:00+11:00" verifie "jeudi 19/11 : publication terminée"  "etat_publication=terminee" bash $F publication publish-jeudi-post-court.yml 2026-11-19 2000
-          CONTROLE_MAINTENANT="2026-11-26T15:00:00+11:00" verifie "jeudi 26/11 à 15h, rien encore → attente" "attente=true"  bash $F publication publish-jeudi-post-court.yml 2026-11-26 2000
-          CONTROLE_MAINTENANT="2026-11-26T21:00:00+11:00" verifie "jeudi 26/11 à 21h, rien → verdict"   "attente=false" bash $F publication publish-jeudi-post-court.yml 2026-11-26 2000
+          # 16/12/2026 : dates CALCULÉES. Les dates figées (19/11, 26/11) ont pourri : le 26/11
+          # « pas encore publié » l'a été depuis, et le 19/11 est sorti de la fenêtre des 30 derniers
+          # runs → fausse anomalie (ticket #31). PASSE = dernier jeudi réellement publié (tag pub-),
+          # FUTUR = un jeudi dans 4 semaines, forcément sans run ni tag.
+          PASSE=$(git ls-remote --tags origin 'refs/tags/pub-jeudi-*' | sed -n 's|.*refs/tags/pub-jeudi-||p' | sort | tail -1)
+          FUTUR=$(date -d "+28 days" +%Y-%m-%d)
+          echo "Jeudi publié de référence : $PASSE — date future : $FUTUR"
+          CONTROLE_MAINTENANT="${PASSE}T21:00:00+11:00" verifie "jeudi $PASSE : publication terminée"  "etat_publication=terminee" bash $F publication publish-jeudi-post-court.yml "$PASSE" 2000
+          CONTROLE_MAINTENANT="${FUTUR}T15:00:00+11:00" verifie "$FUTUR à 15h, rien encore → attente" "attente=true"  bash $F publication publish-jeudi-post-court.yml "$FUTUR" 2000
+          CONTROLE_MAINTENANT="${FUTUR}T21:00:00+11:00" verifie "$FUTUR à 21h, rien → verdict"   "attente=false" bash $F publication publish-jeudi-post-court.yml "$FUTUR" 2000
           verifie "verdict pas encore rendu" "verdict_rendu=false" bash $F verdict essai 2026-01-01 existe
           bash $F verdict essai 2026-01-01 poser
           verifie "verdict rendu une seule fois" "verdict_rendu=true" bash $F verdict essai 2026-01-01 existe

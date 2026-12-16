@@ -322,7 +322,17 @@ for (const [nom, r] of Object.entries(calendrier.routines ?? {})) {
   if (e.resultat === 'echec') {
     alerter(`${nom} — son dernier traitement (${jour}) est un ÉCHEC : ${e.effet}${e.alerte ? ` — ${e.alerte}` : ''}`);
   } else if (e.alerte) {
-    alerter(`${nom} — alerte laissée le ${jour} : ${e.alerte}`);
+    // 16/12/2026 : alertes LEVÉES. Une routine semestrielle garde sa dernière alerte six mois ;
+    // un point réglé entre-temps (ex. « jeton LinkedIn expire le 2026-12-26 », jeton renouvelé
+    // le 11/12) reparaissait chaque nuit. calendrier.json → routines.<nom>.alertes_levees :
+    // [{ contient, le, raison }] retire le morceau d'alerte (séparé par « ; ») qui contient le
+    // texte, SEULEMENT pour une ligne de journal antérieure ou égale à « le » : si la routine
+    // relève à nouveau le problème plus tard, l'alerte revient.
+    const levees = [...(r.alertes_levees ?? []), ...((relais && e === relais ? calendrier.routines[r.remplacee_par]?.alertes_levees : null) ?? [])];
+    const morceaux = String(e.alerte).split(/\s*;\s*/).filter((m) =>
+      !levees.some((l) => m.includes(l.contient) && jour <= l.le));
+    if (morceaux.length) alerter(`${nom} — alerte laissée le ${jour} : ${morceaux.join(' ; ')}`);
+    else dire(`  ${nom} : alerte du ${jour} levée (calendrier.json, alertes_levees).`);
   }
 }
 dire('');

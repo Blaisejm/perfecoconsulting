@@ -162,12 +162,26 @@
     "perfeco-revue-semestrielle": {
       "cadence": "semestrielle (1er fevrier et 1er aout, 08h00)",
       "tolerance_jours": 190,
-      "remplacee_par": "perfeco-revue-semestrielle-cloud"
+      "remplacee_par": "perfeco-revue-semestrielle-cloud",
+      "alertes_levees": [
+        {
+          "contient": "jeton LinkedIn expire",
+          "le": "2026-12-16",
+          "raison": "Jeton renouvele le 11/12/2026, expire le 09/02/2027 (linkedin.token_expire_le) : l'alerte du 29/11 est perimee."
+        }
+      ]
     },
     "perfeco-revue-semestrielle-cloud": {
       "cadence": "semestrielle (1er fevrier et 1er aout, 09h00 NC, routine cloud claude.ai)",
       "tolerance_jours": 190,
-      "_note": "Version cloud de perfeco-revue-semestrielle (29/11/2026). Journal ecrit par scripts/journal-cloud.sh."
+      "_note": "Version cloud de perfeco-revue-semestrielle (29/11/2026). Journal ecrit par scripts/journal-cloud.sh.",
+      "alertes_levees": [
+        {
+          "contient": "jeton LinkedIn expire",
+          "le": "2026-12-16",
+          "raison": "Jeton renouvele le 11/12/2026, expire le 09/02/2027 (linkedin.token_expire_le) : l'alerte du 29/11 est perimee."
+        }
+      ]
     },
     "factures-mensuelles-broussan": {
       "cadence": "mensuelle (le 2 du mois, 09h30)",
