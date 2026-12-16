@@ -155,7 +155,10 @@ for (const [cle, f] of Object.entries(calendrier.formats)) {
   // Le filet indépendant aurait crié au loup précisément la semaine sensible — et
   // c'est ainsi qu'un filet cesse d'être lu.
   const registrePrevu = (regPub?.publications ?? [])
-    .filter((p) => p.format === cle && p.date_nc >= today && p.statut !== 'annule')
+    // 16/12/2026 : un creneau SUSPENDU (pause de l'ete austral) n'est pas une echeance.
+    // Le compter faisait crier « mardi.json perime, rien pour le 22/12 » alors que
+    // le 22/12 est volontairement suspendu (fausse alerte du run 49688025280).
+    .filter((p) => p.format === cle && p.date_nc >= today && !['annule', 'suspendu', 'non_publie'].includes(p.statut))
     .map((p) => p.date_nc)
     .sort()[0];
 
