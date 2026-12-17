@@ -1334,10 +1334,10 @@
                              "date_nc":  "2026-12-17",
                              "heure_nc":  "11:00",
                              "format":  "jeudi",
-                             "statut":  "en_file",
+                             "statut":  "publie",
                              "source":  "automation-queue/jeudi.json",
                              "bascule":  null,
-                             "preuve":  null,
+                             "preuve":  "Make 4 operations (LinkedIn Company + profil perso (Facebook exclu le jeudi par le suffixe -NOFB depuis le 15/09/2026 ; il recoit le meme contenu le samedi a 11h00 depuis le 21/11/2026)) a 2026-12-17T00:00:05.057Z statut=1 ; post Facebook confirme a  ; cloture automatique par check-apres-publication, run 49935006979",
                              "reprogramme_depuis":  "2026-09-17-jeudi",
                              "libelle":  "Campagne dédiée 8/10 — Piloter avec une information fiable",
                              "sujet":  "Être prêt face au COMEX ou au siège",
@@ -3061,6 +3061,6 @@
                          }
                      ],
     "_derniere_revue":  "2026-09-22",
-    "derniere_maj":  "2026-12-16",
+    "derniere_maj":  "2026-12-17",
     "_horizon":  "2027-06-16"
 }
