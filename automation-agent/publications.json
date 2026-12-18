@@ -1362,10 +1362,10 @@
                                             "linkedin_perso",
                                             "facebook"
                                         ],
-                             "statut":  "en_file",
+                             "statut":  "publie",
                              "source":  "automation-queue/vendredi.json",
                              "bascule":  null,
-                             "preuve":  null,
+                             "preuve":  "Make 4 operations (LinkedIn Company + profil perso + Facebook \u2014 Facebook servi EN DIRECT (image carr\u00e9e), hors Make) a 2026-12-18T00:00:07.630Z statut=1 ; post Facebook confirme a 2026-12-18T00:00:10+0000 ; cloture automatique par check-apres-publication, run 50188389859",
                              "note":  "produit par la routine cloud creation-vendredi-cloud le 2026-12-09",
                              "axe":  "performance"
                          },
@@ -3061,6 +3061,6 @@
                          }
                      ],
     "_derniere_revue":  "2026-09-22",
-    "derniere_maj":  "2026-12-17",
+    "derniere_maj":  "2026-12-18",
     "_horizon":  "2027-06-16"
 }
