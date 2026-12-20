@@ -1365,7 +1365,7 @@
                              "statut":  "publie",
                              "source":  "automation-queue/vendredi.json",
                              "bascule":  null,
-                             "preuve":  "Make 4 operations (LinkedIn Company + profil perso + Facebook \u2014 Facebook servi EN DIRECT (image carr\u00e9e), hors Make) a 2026-12-18T00:00:07.630Z statut=1 ; post Facebook confirme a 2026-12-18T00:00:10+0000 ; cloture automatique par check-apres-publication, run 50188389859",
+                             "preuve":  "Make 4 operations (LinkedIn Company + profil perso + Facebook — Facebook servi EN DIRECT (image carrée), hors Make) a 2026-12-18T00:00:07.630Z statut=1 ; post Facebook confirme a 2026-12-18T00:00:10+0000 ; cloture automatique par check-apres-publication, run 50188389859",
                              "note":  "produit par la routine cloud creation-vendredi-cloud le 2026-12-09",
                              "axe":  "performance"
                          },
@@ -1450,8 +1450,8 @@
                                             "linkedin_perso",
                                             "facebook"
                                         ],
-                             "statut":  "en_staging",
-                             "source":  "automation-queue/vendredi-2026-12-26-pret.json",
+                             "statut":  "en_file",
+                             "source":  "automation-queue/vendredi.json",
                              "bascule":  null,
                              "preuve":  null,
                              "note":  "Le vendredi 2026-12-25 est férié (Noel). RÈGLE GÉNÉRALE posée par Jean-Michel le 21/08/2026 : si le vendredi est férié, la veille économique bascule au SAMEDI. Cron samedi ajoute a publish-vendredi-veille-eco.yml. ATTENTION ce samedi-la : la republication Facebook du post court tourne a 15h30 NC — Facebook recevrait 2 posts le même jour. Suspendre la republication cette semaine-la, ou l\u0027assumer. | 23/11/2026 (intervention-manuelle-cloud, décision de Jean-Michel du 23/11/2026) : MAINTENUE pendant la pause (seule publication de la période). Pas de republication Facebook du samedi ce jour-là : aucun jeudi n\u0027est publié dans la semaine. | produit par la routine cloud creation-vendredi-cloud le 2026-12-16",
@@ -3061,6 +3061,6 @@
                          }
                      ],
     "_derniere_revue":  "2026-09-22",
-    "derniere_maj":  "2026-12-18",
+    "derniere_maj":  "2026-12-21",
     "_horizon":  "2027-06-16"
 }
