@@ -83,6 +83,12 @@ Suis `production/consignes/relecture-fr-perfeco.SKILL.md` :
   `production/images/banque/USAGE.json` et ajoute-y ta ligne `{"photo", "date_prevue", "format"}`
   sur ta branche. Regarde la photo choisie (outil Read) avant de l'utiliser. N'utilise jamais
   `production/images/personnages/` (portraits individuels : hors charte).
+- **Visuel LinkedIn 4:5 (`00-facebook-<slug>.png`, celui de `image_url`) — depuis le 21/12/2026** : produis-le
+  avec le générateur, même structure que le carré (photo SANS voile en haut, texte dessous) :
+  `python3 production/outils/carre-facebook.py --format 4:5 --photo ../../images/banque/<photo>.jpg --titre "…|…" --accent 1 [--libelle …] [--chiffre …] [--sous-titre …] --position "50% 30%" --sortie-html production/sorties/<date>/linkedin-45-<slug>.html`
+  puis `node production/outils/export-slides.cjs <ce html> sortie/public/slides/W<SS> 00-facebook-<slug>`.
+  L'ancienne `.slide-fb` (voile bleu et texte posés sur la moitié gauche de la photo) est RETIRÉE :
+  sur le 26/12 elle cachait 3 visages sur 5. Le HTML ci-dessous ne sert plus qu'à `01-couverture-<slug>`.
 - **HTML** : `sortie/visuel/carousel-veille-eco-<slug>.html`, sur le modèle exact de
   `production/gabarits/carousel-hs-pilotage-budgetaire.html` (`.slide-1` et `.slide-fb`), photo en
   chemin RELATIF depuis `sortie/visuel/`, logo `https://www.perfeco.nc/logo-perfeco.svg`.
@@ -96,8 +102,9 @@ Suis `production/consignes/relecture-fr-perfeco.SKILL.md` :
 - **Puppeteer** : s'il n'est pas installé, `npm install --no-save puppeteer` (une fois).
 - **Export** : `node production/outils/export-slides.cjs sortie/visuel/carousel-veille-eco-<slug>.html sortie/public/slides/W<SS> 01-couverture-<slug>,00-facebook-<slug>`
   où `<SS>` est la semaine ISO du vendredi cible (`date -d <date> +%V`).
-- **Relis les 2 PNG** (outil Read sur l'image) : lisibilité, aucun débordement, logo visible,
-  groupe visible. Corrige et réexporte si besoin.
+- **Relis les PNG** (outil Read sur l'image) : lisibilité, aucun débordement, logo visible.
+  **VISAGES (remarque de Jean-Michel, 21/12/2026 : « les visages ne sont pas toujours bien visibles ») : sur CHAQUE PNG, compte les visages de la photo et vérifie que CHACUN est entier et dégagé — ni sous le titre, l'encadré, le logo ou le voile bleu, ni dans le dégradé du bas de photo, ni coupé par un bord (front et menton compris). « Le groupe se distingue » ne suffit plus. Sinon : décale `--position` / `object-position` (visages dans le haut de la zone photo), change de photo ou de mise en page, réexporte et recompte. Écris le compte dans le compte rendu (« 5 visages / 5 dégagés »).**
+  Corrige et réexporte si besoin.
 
 ## Étape 5 — La file (dans sortie/, pas dans automation-queue/)
 
@@ -213,7 +220,7 @@ qui part sur Facebook (y compris la republication du samedi, qui reprend la file
    `python3 production/outils/carre-facebook.py --photo ../../images/banque/<photo>.jpg --titre "<ligne 1>|<ligne 2>" --accent 1 [--libelle "…"] [--chiffre "…"] [--sous-titre "…"] --position "50% 35%" --sortie-html production/sorties/<date>/carre-facebook-<slug>.html`
    puis `node production/outils/export-slides.cjs production/sorties/<date>/carre-facebook-<slug>.html public/slides/W<SS> 00-facebook-carre-<slug>`.
    Un seul titre dominant ; le chiffre, s'il y en a un, reste une ligne d'appui. Mêmes textes que le visuel
-   (relus par LanguageTool). Regarde le PNG : groupe visible, logo net, rien de coupé.
+   (relus par LanguageTool). Regarde le PNG : logo net, rien de coupé, et la règle VISAGES ci-dessus.
 2. Ajoute dans la file `social_post.facebook_image_url` = `https://www.perfeco.nc/slides/W<SS>/00-facebook-carre-<slug>.png`.
    LinkedIn garde `image_url` (4:5) ; Facebook prend le carré (publication directe, Make sans Facebook).
 3. **Logo** sur tous les visuels : au moins 18 % de la largeur (≈ 220 px sur 1200), dans la zone sûre ;

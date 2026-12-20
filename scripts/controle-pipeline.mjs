@@ -299,6 +299,14 @@ if (!existsSync(JOURNAL)) {
 
 for (const [nom, r] of Object.entries(calendrier.routines ?? {})) {
   if (nom.startsWith('_')) continue;
+  // 21/12/2026 : routines à journal PRIVÉ (comptabilité Broussan). Depuis le 22/11/2026 elles
+  // n'écrivent plus rien dans ce dépôt public (journal sur OneDrive, illisible ici) : leur silence
+  // n'est pas un symptôme. Sans ce cas, factures-mensuelles-broussan passait « silencieuse depuis
+  // 36 j » et faisait échouer le filet (run 50614178256) alors qu'elle avait tourné le 02/12.
+  if (r.journal === 'prive') {
+    dire(`  ${nom.padEnd(30)} 🔒 journal privé (OneDrive) — non contrôlé ici`);
+    continue;
+  }
   // remplacee_par (29/11/2026, migration cloud) : la plus récente des deux lignes fait foi,
   // pour qu'une routine locale désactivée ne passe pas pour silencieuse.
   const propre = dernieres.get(nom);

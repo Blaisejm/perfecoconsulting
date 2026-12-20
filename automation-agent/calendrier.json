@@ -185,10 +185,14 @@
     },
     "factures-mensuelles-broussan": {
       "cadence": "mensuelle (le 2 du mois, 09h30)",
+      "journal": "prive",
+      "_note_journal": "Journal PRIVE sur OneDrive depuis le 22/11/2026 (rien dans le depot public) : le controle de nuit ne peut pas le lire, il ne juge donc pas son silence.",
       "tolerance_jours": 35
     },
     "ir-semestriel-broussan": {
       "cadence": "semestrielle (15 fevrier et 15 aout, 09h30)",
+      "journal": "prive",
+      "_note_journal": "Journal PRIVE sur OneDrive depuis le 22/11/2026 (rien dans le depot public) : le controle de nuit ne peut pas le lire, il ne juge donc pas son silence.",
       "tolerance_jours": 190
     },
     "perfeco-revue-qualite-hebdo": {

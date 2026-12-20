@@ -10,6 +10,14 @@ Facebook affiche un 4:5 rétréci entre deux bandes, logo minuscule. Le carré o
   - moitié basse : bandeau bleu PerfEco, petit libellé or, TITRE centré, sous-titre, et le LOGO
     agrandi (≥ 18 % de la largeur, 240 px sur 1200), dans la zone sûre.
 
+FORMAT 4:5 (21/12/2026, remarque de Jean-Michel : « les visages ne sont pas toujours bien visibles »).
+  --format 4:5 produit le visuel LinkedIn 1200×1500 avec la MÊME structure : photo en haut SANS voile,
+  texte dans le bandeau en dessous. L'ancien 4:5 du vendredi posait un voile bleu et le texte sur la
+  moitié gauche de la photo : sur le visuel du 26/12, trois visages sur cinq étaient sous le voile.
+  RÈGLE : aucun visage sous le texte, le voile, le dégradé du bas de photo ou coupé par un bord.
+  Avec --position, placer les visages dans la partie haute de la photo (le dégradé occupe les
+  90 derniers pixels) ; relire le PNG et compter les visages entièrement visibles.
+
 Usage :
   python3 production/outils/carre-facebook.py --photo <chemin relatif depuis --sortie-html>
       --titre "Au retour de formation,|une décision sans vous" [--accent 2]
@@ -44,6 +52,7 @@ def main():
     a.add_argument("--chiffre", default="")
     a.add_argument("--sous-titre", default="")
     a.add_argument("--position", default="50% 35%")
+    a.add_argument("--format", choices=["carre", "4:5"], default="carre")
     a.add_argument("--sortie-html", required=True)
     o = a.parse_args()
 
@@ -56,17 +65,18 @@ def main():
     chiffre = f'<div class="chiffre">{esc(o.chiffre)}</div>' if o.chiffre else ""
     sous = f'<p class="sous-titre">{esc(o.sous_titre)}</p>' if o.sous_titre else ""
 
+    H, HP = (1500, 760) if o.format == "4:5" else (1200, 560)   # hauteur totale, hauteur photo
     page = f"""<!DOCTYPE html>
 <html lang="fr"><head><meta charset="UTF-8"><title>Facebook carré</title>
 <style>
   * {{ margin: 0; padding: 0; box-sizing: border-box; }}
   body {{ font-family: 'Arial', sans-serif; background: #d0d0d0; }}
-  .slide {{ width: 1200px; height: 1200px; position: relative; overflow: hidden; margin: 24px auto; background: #001D9F; }}
-  .photo {{ position: absolute; left: 0; top: 0; width: 1200px; height: 560px; }}
+  .slide {{ width: 1200px; height: {H}px; position: relative; overflow: hidden; margin: 24px auto; background: #001D9F; }}
+  .photo {{ position: absolute; left: 0; top: 0; width: 1200px; height: {HP}px; }}
   .photo img {{ width: 100%; height: 100%; object-fit: cover; object-position: {o.position}; display: block; }}
   .photo::after {{ content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 90px;
                    background: linear-gradient(180deg, rgba(0,29,159,0) 0%, rgba(0,29,159,1) 100%); }}
-  .bandeau {{ position: absolute; left: 0; top: 560px; width: 1200px; height: 640px;
+  .bandeau {{ position: absolute; left: 0; top: {HP}px; width: 1200px; height: {H - HP}px;
               padding: 34px 132px 56px; display: flex; flex-direction: column; align-items: center;
               text-align: center; background: #001D9F; }}
   .libelle {{ color: #FBAA16; font-size: 20px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; }}

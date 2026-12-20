@@ -987,6 +987,23 @@
           "detail": "Post de fin de série (15/12) : le récapitulatif des sept épisodes (« vous ont proposé, entre autres : ») précède le point fragile, qui est le vrai contenu ; « Si ce point a lieu, le rythme est installé » promet plus qu'un seul point ne prouve."
         }
       ]
+    },
+    {
+      "id": "A-2026-12-21-06",
+      "constate_le": "2026-12-21T09:55:00+11:00",
+      "par": "intervention-manuelle",
+      "publication": "2026-12-18-vendredi",
+      "canal": "tous",
+      "categorie": "visuel",
+      "priorite": "haute",
+      "formats": [
+        "mardi",
+        "jeudi",
+        "vendredi"
+      ],
+      "constat": "Remarque de Jean-Michel (21/12) : les visages ne sont pas toujours bien visibles. Carré Facebook du 18/12 : 2 visages sur 5 noyés dans le dégradé du bas de photo ; visuel LinkedIn 4:5 du 26/12 (en file) : 3 visages sur 5 sous le voile bleu et le texte (gabarit .slide-fb du vendredi).",
+      "recommandation": "Chaque visage entier et dégagé sur chaque PNG (ni texte, ni logo, ni voile, ni dégradé, ni bord) ; compter les visages et l'écrire dans le compte rendu. Vendredi : 4:5 produit par carre-facebook.py --format 4:5 (photo sans voile en haut). Le 4:5 du 26/12 a été refait ainsi le 21/12 (5 visages / 5).",
+      "statut": "ouvert"
     }
   ]
 }
