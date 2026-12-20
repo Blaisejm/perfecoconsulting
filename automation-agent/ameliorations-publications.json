@@ -705,7 +705,7 @@
       "preuve": "API REST wp/v2/posts/169 et 171, le 06/12/2026",
       "statut": "ouvert",
       "applique_dans": null,
-      "occurrences": 2,
+      "occurrences": 3,
       "historique": [
         {
           "le": "2026-12-06T09:10:29+11:00",
@@ -716,6 +716,11 @@
           "le": "2026-12-13T16:59:03+11:00",
           "evenement": "reconstate",
           "detail": "2026-12-10-jeudi / tous : Articles perfsystemique.fr des 01, 03, 08 et 10/12 (id 169, 171, 174, 176) : featured_media = 0 sur les quatre, aucune image dans le corps ; contact@perfeco.nc absent des articles 169 et 174."
+        },
+        {
+          "le": "2026-12-21T07:40:43+11:00",
+          "evenement": "reconstate",
+          "detail": "2026-12-17-jeudi / tous : Articles perfsystemique.fr 174, 176, 178, 180 (08/12 au 17/12) : featured_media = 0 sur les quatre, image à la une toujours absente ; point déjà ouvert le 06/12."
         }
       ]
     },
@@ -786,12 +791,17 @@
       "preuve": "v2-07-montrer-un-travail-reussi.png, 00-facebook-carre-travail-reussi.png, 01-couverture-apres-laccord.png",
       "statut": "ouvert",
       "applique_dans": null,
-      "occurrences": 1,
+      "occurrences": 2,
       "historique": [
         {
           "le": "2026-12-13T16:59:03+11:00",
           "evenement": "ouvert",
           "detail": "Visuels du 08/12 (couverture carrousel), du 10/12 (V2 4:5 et carré Facebook) : environ 12 à 15 % de la hauteur en aplat bleu vide sous le logo ou le titre. Le défaut est réduit depuis le 24/11 (photo 57 %, titre en graisse 700, logo blanc direct) mais pas éliminé."
+        },
+        {
+          "le": "2026-12-21T07:40:43+11:00",
+          "evenement": "reconstate",
+          "detail": "2026-12-18-vendredi / facebook : Visuel carré du 18/12 (Facebook) : environ 12 % de la hauteur en aplat bleu vide entre le sous-titre « Fixez le seuil. Nommez qui agit. » et le logo, plus une bande vide sous le logo ; le défaut du 08/12 et du 10/12 revient."
         }
       ]
     },
@@ -845,6 +855,136 @@
           "le": "2026-12-13T16:59:12+11:00",
           "evenement": "ouvert",
           "detail": "Mardi 08/12 Company : listes télégraphiques en « à + infinitif » sans sujet (« Sa part du budget : à trouver et à payer à temps »), « Il en écarte une dans quatre cas » lu comme une statistique (« une sur quatre »). Jeudi/vendredi : formules toutes faites « en bout de chaîne », « à la clé », « au plus près du terrain »."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-12-21-01",
+      "constate_le": "2026-12-21T07:40:42+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-12-18-vendredi",
+      "canal": "tous",
+      "categorie": "langue",
+      "priorite": "haute",
+      "formats": [
+        "vendredi",
+        "jeudi",
+        "mardi"
+      ],
+      "constat": "Même schéma dans les 3 posts de la semaine : on félicite, puis on pivote (« Chaque chiffre est juste. Simplement… » ; « Votre entreprise a tenu grâce à ces deux réflexes… Cette fois, le risque vient du calendrier » ; « l'essentiel est en place… Ce qui reste fragile »). Relecteur : prévisible, et « Votre entreprise a tenu » est un compliment invérifiable.",
+      "recommandation": "Ne plus ouvrir le corps du post par un compliment suivi d'un « mais » : nommer directement le risque ou le constat, et réserver la reconnaissance de l'effort déjà fait à une demi-phrase. Bannir « Simplement, » et « Cette fois, » en pivot.",
+      "preuve": "Textes publiés 15/12, 17/12, 18/12 ; relecteur indépendant, section TICS",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-21T07:40:42+11:00",
+          "evenement": "ouvert",
+          "detail": "Même schéma dans les 3 posts de la semaine : on félicite, puis on pivote (« Chaque chiffre est juste. Simplement… » ; « Votre entreprise a tenu grâce à ces deux réflexes… Cette fois, le risque vient du calendrier » ; « l'essentiel est en place… Ce qui reste fragile »). Relecteur : prévisible, et « Votre entreprise a tenu » est un compliment invérifiable."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-12-21-02",
+      "constate_le": "2026-12-21T07:40:42+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-12-18-vendredi",
+      "canal": "tous",
+      "categorie": "langue",
+      "priorite": "haute",
+      "formats": [
+        "vendredi"
+      ],
+      "constat": "Vendredi 18/12 : l'accroche « redoutent janvier » annonce plus que la source (IEOM : avis sur les mois à venir) ; la phrase « leur avis repasse sous zéro au 3e trimestre 2026 : -0,4 de solde d'opinion » mêle deux temps et un jargon que le lecteur doit relire trois fois (clarté 3/5, naturel 3/5).",
+      "recommandation": "Pour un indicateur de conjoncture : une phrase = un chiffre, traduit en clair (« -0,4 : plus de pessimistes que d'optimistes »), jamais deux repères de temps dans la même phrase ; l'accroche ne dit pas plus que la source.",
+      "preuve": "Texte publié le 18/12 ; relecteur indépendant",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-21T07:40:42+11:00",
+          "evenement": "ouvert",
+          "detail": "Vendredi 18/12 : l'accroche « redoutent janvier » annonce plus que la source (IEOM : avis sur les mois à venir) ; la phrase « leur avis repasse sous zéro au 3e trimestre 2026 : -0,4 de solde d'opinion » mêle deux temps et un jargon que le lecteur doit relire trois fois (clarté 3/5, naturel 3/5)."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-12-21-03",
+      "constate_le": "2026-12-21T07:40:42+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-12-17-jeudi",
+      "canal": "linkedin_perso",
+      "categorie": "adaptation_canal",
+      "priorite": "moyenne",
+      "formats": [
+        "jeudi",
+        "vendredi"
+      ],
+      "constat": "Jeudi 17/12 et vendredi 18/12 : le profil perso de Jean-Michel reçoit mot pour mot le texte de la Company (« Notre recommandation », « nous proposons »), alors que le mardi a une version perso à la première personne.",
+      "recommandation": "Pour jeudi et vendredi, écrire une variante linkedin_profil à la première personne (« je vous recommande », « je propose ») au lieu de réutiliser le texte Company.",
+      "preuve": "Profil perso en ligne le 17/12 : même texte que la Company ; file jeudi.json sans champ linkedin_profil",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-21T07:40:42+11:00",
+          "evenement": "ouvert",
+          "detail": "Jeudi 17/12 et vendredi 18/12 : le profil perso de Jean-Michel reçoit mot pour mot le texte de la Company (« Notre recommandation », « nous proposons »), alors que le mardi a une version perso à la première personne."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-12-21-04",
+      "constate_le": "2026-12-21T07:40:43+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-12-17-jeudi",
+      "canal": "tous",
+      "categorie": "langue",
+      "priorite": "moyenne",
+      "formats": [
+        "jeudi",
+        "vendredi",
+        "mardi"
+      ],
+      "constat": "Jargon en groupes nominaux là où un verbe suffit : « date d'arrêt des chiffres » (ambigu : clôture ou date limite ?), « solde d'opinion », « seuil d'alerte », « la coupure » ; et « le COMEX et le siège de votre groupe lisent les mêmes chiffres » (image abstraite, beaucoup de structures n'ont pas de siège).",
+      "recommandation": "Remplacer le groupe nominal de jargon par un verbe courant (« le jour où les chiffres sont figés », « tout le monde lit les mêmes chiffres autour de la table ») ; définir en 3 mots tout terme technique conservé.",
+      "preuve": "Textes publiés 17/12 et 18/12 ; relecteur indépendant",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-21T07:40:43+11:00",
+          "evenement": "ouvert",
+          "detail": "Jargon en groupes nominaux là où un verbe suffit : « date d'arrêt des chiffres » (ambigu : clôture ou date limite ?), « solde d'opinion », « seuil d'alerte », « la coupure » ; et « le COMEX et le siège de votre groupe lisent les mêmes chiffres » (image abstraite, beaucoup de structures n'ont pas de siège)."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-12-21-05",
+      "constate_le": "2026-12-21T07:40:43+11:00",
+      "par": "perfeco-revue-qualite-hebdo",
+      "publication": "2026-12-15-mardi",
+      "canal": "tous",
+      "categorie": "structure",
+      "priorite": "moyenne",
+      "formats": [
+        "mardi"
+      ],
+      "constat": "Post de fin de série (15/12) : le récapitulatif des sept épisodes (« vous ont proposé, entre autres : ») précède le point fragile, qui est le vrai contenu ; « Si ce point a lieu, le rythme est installé » promet plus qu'un seul point ne prouve.",
+      "recommandation": "Dernier épisode d'une série : mettre le constat nouveau avant le récapitulatif, limiter le récapitulatif à 3 puces, et ne jamais conclure qu'une seule réunion « installe » un rythme.",
+      "preuve": "Texte publié le 15/12 ; relecteur : À RETOUCHER",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-21T07:40:43+11:00",
+          "evenement": "ouvert",
+          "detail": "Post de fin de série (15/12) : le récapitulatif des sept épisodes (« vous ont proposé, entre autres : ») précède le point fragile, qui est le vrai contenu ; « Si ce point a lieu, le rythme est installé » promet plus qu'un seul point ne prouve."
         }
       ]
     }

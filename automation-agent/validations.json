@@ -1,7 +1,7 @@
 {
     "_lisez_moi":  "Registre des validations demandees a Jean-Michel. Delai standard 48 h, au-dela le systeme applique le defaut. Regle du 12/09/2026. Ne pas editer a la main : utiliser validations.ps1.",
     "delai_standard_heures":  48,
-    "derniere_maj":  "2026-12-16",
+    "derniere_maj":  "2026-12-21",
     "validations":  [
                         {
                             "id":  "v-2026-09-14-01",
@@ -136,6 +136,27 @@
                             "tranche_a":  "2026-12-16T15:18:36+11:00",
                             "par":  "systeme (48 h sans reponse - regle du 12/09/2026)",
                             "rappels":  0
+                        },
+                        {
+                            "id":  "v-2026-12-21-01",
+                            "routine":  "perfeco-revue-qualite-hebdo",
+                            "objet":  "regle-permanente-images-wp-et-aplat-vide",
+                            "question":  "Deux defauts reviennent : (A) 4 articles perfsystemique.fr sans image a la une (3 constats) ; (B) aplat bleu vide de plus de 8 pour cent sous le titre des visuels (2 constats). Les eriger en regles permanentes ?",
+                            "options":  [
+
+                                        ],
+                            "defaut":  "Option 1 : ajouter les deux regles a la memoire de la charte visuelle et a la checklist des routines de creation",
+                            "impact":  "",
+                            "publication":  "",
+                            "ouvert_a":  "2026-12-21T07:40:58+11:00",
+                            "repondre_avant":  "2026-12-23T07:40:58+11:00",
+                            "delai_heures":  48,
+                            "ecrete":  false,
+                            "statut":  "ouvert",
+                            "decision":  null,
+                            "tranche_a":  null,
+                            "par":  null,
+                            "rappels":  1
                         }
                     ]
 }
