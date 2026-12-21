@@ -1,0 +1,142 @@
+{
+ "semaine_iso": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "produit_par": "rapport-audience-mardi-cloud",
+ "produit_le_nc": "2026-12-22T08:45+11:00",
+ "note": "copie reduite du fichier de collecte : contenus HTML et liens API retires (depot public, agregats seulement) ; collecte fraiche du 2026-12-22 demandee par la routine (le fichier etait date du 2026-12-16). Fenetre GA4 = 7daysAgo->yesterday a la collecte (approx. 15/12->21/12).",
+ "collecte": {
+  "semaine_fichier": "2026-W52",
+  "collecte_le": "2026-12-22",
+  "wordpress": {
+   "articles_published": 2,
+   "comments_total": 0,
+   "publies": [
+    {
+     "id": 180,
+     "date": "2026-12-17T11:03:00",
+     "titre": "Être prêt face au COMEX ou au siège : figer les chiffres avant la réunion"
+    },
+    {
+     "id": 178,
+     "date": "2026-12-15T11:03:00",
+     "titre": "Installer le rythme durablement : un rythme qui tient en votre absence"
+    }
+   ],
+   "planifies": []
+  },
+  "ga4": {
+   "ga4_perfeco": {
+    "sessions": 0,
+    "users": 0,
+    "pageviews": 0,
+    "bounce_rate": 0,
+    "top_pages": []
+   },
+   "ga4_perfsystemique": {
+    "sessions": 0,
+    "users": 0,
+    "pageviews": 0,
+    "bounce_rate": 0,
+    "top_pages": []
+   }
+  },
+  "facebook": {
+   "fan_count": 51,
+   "followers_count": 51,
+   "posts_semaine": [],
+   "page_post_engagements_week": 1,
+   "page_views_week": 2,
+   "erreurs": [
+    "posts : (#10) pages_read_user_content manquante"
+   ]
+  }
+ },
+ "audience": {
+  "facebook_abonnes": 51,
+  "facebook_abonnes_semaine_precedente": 51,
+  "wordpress_articles_publies_semaine": 2,
+  "wordpress_articles_planifies": 0,
+  "ga4_perfeco_sessions": 0,
+  "ga4_perfeco_users": 0,
+  "ga4_perfeco_top_pages": [],
+  "ga4_perfeco_sessions_semaine_precedente": 0,
+  "ga4_perfsystemique_sessions": 0,
+  "ga4_perfsystemique_top_pages": [],
+  "remarque_ga4": "perfeco.nc et perfsystemique.fr en mode consentement (analytics_storage denied par defaut) : chiffres = minimum",
+  "anomalie": "GA4 perfeco.nc = 0 session pour la 2e semaine complete consecutive posterieure au 01/12. CSP de netlify.toml inchangee depuis le 11/12 et autorisant *.googletagmanager.com / *.google-analytics.com ; balise G- presente dans le layout -> pas de regression CSP visible dans le depot ; cause probable : mode consentement (seuls les visiteurs acceptant les cookies comptent) ou trafic tres faible ; a verifier dans GA4 Temps reel."
+ },
+ "diffusion": [
+  {
+   "jour": "mardi 15/12",
+   "canaux": [
+    "linkedin_company",
+    "linkedin_perso",
+    "facebook"
+   ],
+   "sujet": "Installer le rythme durablement (Série 2, 8/8, synthèse + CTA)",
+   "classe": "management/comportemental",
+   "statut": "publiee a l heure",
+   "heure_nc": "11h00",
+   "preuve": "tag pub-mardi-2026-12-15 ; declencheur 10h46 NC ; Make 00:00:05Z statut=1 ; Facebook 00:00:07Z ; run 49422810239 success"
+  },
+  {
+   "jour": "mardi 15/12",
+   "canaux": [
+    "wordpress perfsystemique.fr"
+   ],
+   "sujet": "Article #178 Installer le rythme durablement",
+   "statut": "publiee a l heure",
+   "heure_nc": "11h03"
+  },
+  {
+   "jour": "jeudi 17/12",
+   "canaux": [
+    "linkedin_company",
+    "linkedin_perso"
+   ],
+   "sujet": "Être prêt face au COMEX ou au siège (campagne Performance 8/10)",
+   "classe": "management/comportemental",
+   "statut": "publiee a l heure",
+   "heure_nc": "11h00",
+   "preuve": "tag pub-jeudi-2026-12-17 ; declencheur 10h46 NC ; Make 00:00:05Z statut=1 ; run 49935003876 success"
+  },
+  {
+   "jour": "jeudi 17/12",
+   "canaux": [
+    "wordpress perfsystemique.fr"
+   ],
+   "sujet": "Article #180 Être prêt face au COMEX ou au siège",
+   "statut": "publiee a l heure",
+   "heure_nc": "11h03"
+  },
+  {
+   "jour": "vendredi 18/12",
+   "canaux": [
+    "linkedin_company",
+    "linkedin_perso",
+    "facebook"
+   ],
+   "sujet": "IEOM : opinion des dirigeants sur leur trésorerie à venir sous zéro (-0,4) au T3 2026 — seuil d alerte avant les congés",
+   "classe": "macro/externe (debouche managerial)",
+   "statut": "publiee a l heure",
+   "heure_nc": "11h00",
+   "preuve": "tag pub-vendredi-2026-12-18 ; declencheur 10h46 NC ; Make 00:00:07Z statut=1 ; Facebook 00:00:10Z ; run 50186379555 success"
+  },
+  {
+   "jour": "samedi 19/12",
+   "canaux": [
+    "facebook"
+   ],
+   "sujet": "Republication Facebook du jeudi (COMEX / siège)",
+   "classe": "management/comportemental",
+   "statut": "publiee a l heure",
+   "heure_nc": "11h00",
+   "preuve": "tag pub-samedi-2026-12-19 ; run 50380963627 success, etape Facebook direct 00:00:16Z"
+  }
+ ],
+ "mesures_provisoires_j7": [
+  "publications du 17/12 au 20/12 : moins de 7 jours au 22/12, aucune comparaison",
+  "aucune donnee d engagement par post (LinkedIn/Facebook) disponible"
+ ]
+}
