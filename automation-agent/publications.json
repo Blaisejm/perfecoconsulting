@@ -3058,9 +3058,68 @@
                              "preuve":  null,
                              "note":  null,
                              "arbitrage":  null
+                         },
+                         {
+                             "id":  "2027-06-22-mardi",
+                             "date_nc":  "2027-06-22",
+                             "heure_nc":  "11:00",
+                             "format":  "mardi",
+                             "libelle":  "Post long / carrousel",
+                             "sujet":  "à définir",
+                             "semaine":  null,
+                             "canaux":  [
+                                            "linkedin_company",
+                                            "linkedin_perso",
+                                            "facebook"
+                                        ],
+                             "statut":  "prevu",
+                             "source":  null,
+                             "bascule":  null,
+                             "preuve":  null,
+                             "note":  null,
+                             "arbitrage":  null
+                         },
+                         {
+                             "id":  "2027-06-24-jeudi",
+                             "date_nc":  "2027-06-24",
+                             "heure_nc":  "11:00",
+                             "format":  "jeudi",
+                             "libelle":  "Post court",
+                             "sujet":  "à définir",
+                             "semaine":  null,
+                             "canaux":  [
+                                            "linkedin_company",
+                                            "facebook"
+                                        ],
+                             "statut":  "prevu",
+                             "source":  null,
+                             "bascule":  null,
+                             "preuve":  null,
+                             "note":  null,
+                             "arbitrage":  null
+                         },
+                         {
+                             "id":  "2027-06-25-vendredi",
+                             "date_nc":  "2027-06-25",
+                             "heure_nc":  "11:00",
+                             "format":  "vendredi",
+                             "libelle":  "Veille économique NC",
+                             "sujet":  "à définir",
+                             "semaine":  null,
+                             "canaux":  [
+                                            "linkedin_company",
+                                            "linkedin_perso",
+                                            "facebook"
+                                        ],
+                             "statut":  "prevu",
+                             "source":  null,
+                             "bascule":  null,
+                             "preuve":  null,
+                             "note":  null,
+                             "arbitrage":  null
                          }
                      ],
     "_derniere_revue":  "2026-09-22",
-    "derniere_maj":  "2026-12-21",
-    "_horizon":  "2027-06-16"
+    "derniere_maj":  "2026-12-22",
+    "_horizon":  "2027-06-22"
 }
