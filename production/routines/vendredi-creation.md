@@ -104,6 +104,7 @@ Suis `production/consignes/relecture-fr-perfeco.SKILL.md` :
   où `<SS>` est la semaine ISO du vendredi cible (`date -d <date> +%V`).
 - **Relis les PNG** (outil Read sur l'image) : lisibilité, aucun débordement, logo visible.
   **VISAGES (remarque de Jean-Michel, 21/12/2026 : « les visages ne sont pas toujours bien visibles ») : sur CHAQUE PNG, compte les visages de la photo et vérifie que CHACUN est entier et dégagé — ni sous le titre, l'encadré, le logo ou le voile bleu, ni dans le dégradé du bas de photo, ni coupé par un bord (front et menton compris). « Le groupe se distingue » ne suffit plus. Sinon : décale `--position` / `object-position` (visages dans le haut de la zone photo), change de photo ou de mise en page, réexporte et recompte. Écris le compte dans le compte rendu (« 5 visages / 5 dégagés »).**
+  **APLAT VIDE (règle permanente, validation v-2026-12-21-01, appliquée le 23/12/2026) : sur CHAQUE PNG, aucun aplat bleu vide de plus de 8 % de la hauteur sous le titre ou le sous-titre. Sinon : agrandis la photo ou recentre le bloc titre, puis réexporte.**
   Corrige et réexporte si besoin.
 
 ## Étape 5 — La file (dans sortie/, pas dans automation-queue/)

@@ -75,6 +75,7 @@
 - **Export** (Puppeteer ; s'il manque : `npm install --no-save puppeteer`) :
   `node production/outils/export-slides.cjs sortie/visuel/carousel-<slug>.html sortie/public/slides/W<SS> 01-couverture-<slug>,02-…,03-…,04-…,05-…,06-…,00-facebook-<slug>`
   (`<SS>` = semaine ISO du mardi cible ; adapte les noms à l'ordre des `.slide` du fichier).
+  **APLAT VIDE (règle permanente, validation v-2026-12-21-01, appliquée le 23/12/2026) : sur CHAQUE PNG, aucun aplat bleu vide de plus de 8 % de la hauteur sous le titre ou le sous-titre. Sinon : agrandis la photo ou recentre le bloc titre, puis réexporte.**
 - **Contrôles** : relis les 7 PNG (Read) ; puis `python3 -X utf8 automation-agent/apercu-recadrage.py
   <png> <dossier>` sur `01-couverture-…` et `00-facebook-…`, et relis les aperçus carré et mosaïque.
   Corrige et réexporte tant qu'un titre, un logo ou un sous-titre est coupé ou collé à un bord.
@@ -97,6 +98,8 @@
   `contenu_html` 800 à 1 200 mots en `<h2>`/`<p>`/`<ul>`, `categorie_id` 10 ou 11, `tags`). Si la consigne
   de ta routine dit que ce type d'article ne va pas sur perfsystemique.fr, produis-le quand même en ombre
   et signale l'écart en tête du rapport : la décision revient à Jean-Michel.
+
+- **IMAGE À LA UNE (règle permanente, validation v-2026-12-21-01, appliquée le 23/12/2026) : aucun article perfsystemique.fr ne doit paraître sans image à la une. `scripts/wordpress-article.sh` n'en pose PAS à ce jour : tant que c'est le cas, signale en tête du rapport le numéro et le titre de l'article à illustrer à la main.**
 
 ## Étape 3 — Relecture FR (tous les textes)
 

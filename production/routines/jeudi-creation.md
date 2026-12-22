@@ -77,6 +77,8 @@ indicateurs, rituels, tableaux de bord, décisions) ou `11` (Organisation : rôl
 coordination, causes des dysfonctionnements). Étiquettes : 3 à 6 noms. Vérifie que le slug est
 libre : `https://perfsystemique.fr/wp-json/wp/v2/posts?slug=<slug>` (WebFetch) doit renvoyer `[]`.
 
+- **IMAGE À LA UNE (règle permanente, validation v-2026-12-21-01, appliquée le 23/12/2026) : aucun article perfsystemique.fr ne doit paraître sans image à la une. `scripts/wordpress-article.sh` n'en pose PAS à ce jour : tant que c'est le cas, signale en tête du rapport le numéro et le titre de l'article à illustrer à la main.**
+
 ## Étape 3 — Relecture FR (obligatoire, post ET article)
 
 Suis `production/consignes/relecture-fr-perfeco.SKILL.md` :
@@ -106,6 +108,7 @@ Suis `production/consignes/relecture-fr-perfeco.SKILL.md` :
   (`<SS>` = semaine ISO du jeudi cible, `date -d <date> +%V` ; `<NN>` = numéro d'épisode sur 2 chiffres).
 - Relis le PNG (outil Read) : lisibilité, débordement, logo.
   **VISAGES (remarque de Jean-Michel, 21/12/2026 : « les visages ne sont pas toujours bien visibles ») : sur CHAQUE PNG, compte les visages de la photo et vérifie que CHACUN est entier et dégagé — ni sous le titre, l'encadré, le logo ou le voile bleu, ni dans le dégradé du bas de photo, ni coupé par un bord (front et menton compris). « Le groupe se distingue » ne suffit plus. Sinon : décale `--position` / `object-position` (visages dans le haut de la zone photo), change de photo ou de mise en page, réexporte et recompte. Écris le compte dans le compte rendu (« 5 visages / 5 dégagés »).**
+  **APLAT VIDE (règle permanente, validation v-2026-12-21-01, appliquée le 23/12/2026) : sur CHAQUE PNG, aucun aplat bleu vide de plus de 8 % de la hauteur sous le titre ou le sous-titre. Sinon : agrandis la photo ou recentre le bloc titre, puis réexporte.**
 
 ## Étape 5 — La file (dans sortie/)
 
