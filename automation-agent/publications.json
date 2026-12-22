@@ -1533,7 +1533,7 @@
                                             "linkedin_perso",
                                             "facebook"
                                         ],
-                             "statut":  "prevu",
+                             "statut":  "en_staging",
                              "source":  "automation-queue/vendredi-2027-01-02-pret.json",
                              "bascule":  null,
                              "preuve":  null,
@@ -3120,6 +3120,6 @@
                          }
                      ],
     "_derniere_revue":  "2026-09-22",
-    "derniere_maj":  "2026-12-22",
+    "derniere_maj":  "2026-12-23",
     "_horizon":  "2027-06-22"
 }

@@ -1,7 +1,7 @@
 {
     "_lisez_moi":  "Registre des validations demandees a Jean-Michel. Delai standard 48 h, au-dela le systeme applique le defaut. Regle du 12/09/2026. Ne pas editer a la main : utiliser validations.ps1.",
     "delai_standard_heures":  48,
-    "derniere_maj":  "2026-12-21",
+    "derniere_maj":  "2026-12-23",
     "validations":  [
                         {
                             "id":  "v-2026-09-14-01",
@@ -152,10 +152,10 @@
                             "repondre_avant":  "2026-12-23T07:40:58+11:00",
                             "delai_heures":  48,
                             "ecrete":  false,
-                            "statut":  "ouvert",
-                            "decision":  null,
-                            "tranche_a":  null,
-                            "par":  null,
+                            "statut":  "tranche_par_defaut",
+                            "decision":  "Option 1 : ajouter les deux regles a la memoire de la charte visuelle et a la checklist des routines de creation",
+                            "tranche_a":  "2026-12-23T10:43:02+11:00",
+                            "par":  "systeme (48 h sans reponse - regle du 12/09/2026)",
                             "rappels":  1
                         }
                     ]
