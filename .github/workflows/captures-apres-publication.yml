@@ -1,0 +1,55 @@
+name: PerfEco — Captures des posts en ligne (contrôle visuel après diffusion, PC éteint)
+
+# 23/12/2026 — Jean-Michel : « tout doit se traiter via le cloud et mon PC fermé ». La routine cloud
+# controle-visuel-cloud n'a pas accès à LinkedIn ni à Facebook : elle dépose
+# automation-agent/demandes-captures/<id>.json, ce workflow photographie les posts publics et range les
+# images dans automation-agent/captures-apres/<id>/, que la routine relit et juge.
+# Lecture seule : ne publie RIEN, ne se connecte à aucun compte. Détail : scripts/captures-apres.mjs.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'automation-agent/demandes-captures/*.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: captures-apres
+  cancel-in-progress: false
+
+jobs:
+  capturer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Outils (navigateur du runner, émojis)
+        run: |
+          npm install --no-save --no-audit --no-fund --prefix /tmp/outils puppeteer-core
+          ln -s /tmp/outils/node_modules node_modules
+          sudo apt-get install -y -q fonts-noto-color-emoji >/dev/null || echo "::warning::police émoji non installée"
+
+      - name: Photographier les posts
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: node scripts/captures-apres.mjs
+
+      - name: Pousser les captures
+        run: |
+          set -uo pipefail
+          git add -A automation-agent/demandes-captures automation-agent/captures-apres
+          if git diff --cached --quiet; then echo "Rien à pousser."; exit 0; fi
+          git config user.name "captures-apres-publication"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "captures-apres-publication : posts en ligne photographiés"
+          for i in 1 2 3 4; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && { echo "::notice title=Captures::poussées sur main"; exit 0; }
+            sleep $((i * 6))
+          done
+          echo "::error::captures non poussées"; exit 1
