@@ -246,8 +246,11 @@ Le connecteur Gmail refuse tout appel de plus de 4,2 Mo (≈ 3,1 Mo de fichiers)
 Facebook affiche mal le 4:5 (image rétrécie entre deux bandes, logo minuscule). Pour CHAQUE publication
 qui part sur Facebook (y compris la republication du samedi, qui reprend la file du jeudi) :
 1. Produis un carré 1200×1200 avec le générateur (photo de groupe en haut, bandeau bleu, logo à 300 px ; titre en 3 lignes au plus, 29 caractères par ligne) :
-   `python3 production/outils/carre-facebook.py --photo ../../images/banque/<photo>.jpg --titre "<ligne 1>|<ligne 2>" --accent 1 [--libelle "…"] [--chiffre "…"] [--sous-titre "…"] --position "50% 35%" --sortie-html production/sorties/<date>/carre-facebook-<slug>.html`
+   `python3 production/outils/carre-facebook.py --photo ../../images/banque/<photo>.jpg --titre "<ligne 1>|<ligne 2>" --accent 1 [--libelle "…"] [--chiffre "…"] [--sous-titre "…"] --visages "<haut>-<bas>" --sortie-html production/sorties/<date>/carre-facebook-<slug>.html`
    puis `node production/outils/export-slides.cjs production/sorties/<date>/carre-facebook-<slug>.html public/slides/W<SS> 00-facebook-carre-<slug>`.
+   **`--visages` est obligatoire** (23/12/2026) : regarde la photo et donne, en % de sa hauteur, le haut du
+   crâne le plus haut et le menton le plus bas (ex. `"16-62"`). Le script cadre et REFUSE si un visage serait
+   coupé : change alors de photo, n'élargis jamais les chiffres pour passer en force.
    Un seul titre dominant ; le chiffre, s'il y en a un, reste une ligne d'appui. Mêmes textes que le visuel
    (relus par LanguageTool). Regarde le PNG : logo net, rien de coupé, et la règle VISAGES (même compte que le 4:5).
 2. Ajoute dans la file `social_post.facebook_image_url` = `https://www.perfeco.nc/slides/W<SS>/00-facebook-carre-<slug>.png`.

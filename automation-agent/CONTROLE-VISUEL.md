@@ -24,7 +24,7 @@ Pour chaque image de la file (4:5, carré Facebook, chaque slide du carrousel), 
 | Cadrage | rien de coupé, rien de collé à un bord |
 | Équilibre | aucun aplat bleu vide de plus de 8 % de la hauteur |
 
-3. **Un défaut = tu corriges** : `--position`, autre photo de la banque, texte raccourci, réexport, puis
+3. **Un défaut = tu corriges** : `--visages`, autre photo de la banque, texte raccourci, réexport, puis
    retour au point 1. Ne valide jamais un défaut « mineur ».
 4. Enregistre :
    `controle-visuel.py valider --image public/slides/W<SS>/<nom>.png --visages 5 --degages 5 --logo-largeur 24 --textes ok --contraste ok --cadrage ok --par <routine>`

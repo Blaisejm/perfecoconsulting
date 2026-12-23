@@ -2,9 +2,9 @@
 # -*- coding: utf-8 -*-
 """Pose l'image à la une sur des articles perfsystemique.fr DÉJÀ publiés (23/12/2026).
 Lit automation-agent/images-a-la-une.json ({"articles": [{"id", "photo"}]}). Ne touche qu'au champ
-featured_media, jamais au texte ni à la date. Un article qui a déjà une image est laissé tel quel.
+featured_media, jamais au texte ni à la date (sauf « retirer_image_du_corps » : image en tête du texte). Un article qui a déjà une image est laissé tel quel.
 env WP_LOGIN, WP_APP_PASSWORD."""
-import base64, html, json, os, pathlib, subprocess, sys, tempfile, urllib.request
+import base64, html, json, os, pathlib, re, subprocess, sys, tempfile, urllib.request
 
 ICI = pathlib.Path(__file__).resolve().parent
 SITE = "https://perfsystemique.fr/wp-json/wp/v2"
@@ -36,8 +36,12 @@ for a in json.loads((ICI.parent / "automation-agent" / "images-a-la-une.json").r
                    "Content-Disposition": f'attachment; filename="une-{p["slug"]}.png"'})
         wp(f"/media/{m['id']}", {"alt_text": titre, "title": titre})
         wp(f"/posts/{p['id']}", {"featured_media": m["id"]})
+        corps = p["content"]["raw"]
+        if a.get("retirer_image_du_corps"):     # image placée en tête du texte : ferait double emploi
+            corps = re.sub(r"^\s*<p>\s*<img[^>]*>\s*</p>\s*", "", corps, count=1)
+            wp(f"/posts/{p['id']}", {"content": corps})
         lu = wp(f"/posts/{p['id']}?context=edit")
-        intact = all(lu[c] == p[c] for c in ("date", "slug", "status")) and lu["content"]["raw"] == p["content"]["raw"]
+        intact = all(lu[c] == p[c] for c in ("date", "slug", "status")) and lu["content"]["raw"].strip() == corps.strip()
         if lu["featured_media"] != m["id"] or not intact:
             raise ValueError("relecture non conforme")
         faits.append(p["id"])

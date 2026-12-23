@@ -79,10 +79,19 @@ h1{{color:#fff;font-weight:700;line-height:1.16;font-size:66px;text-wrap:balance
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
         f = pathlib.Path(d) / "page.html"
         f.write_text(page, encoding="utf-8")
-        subprocess.run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars", "--allow-file-access-from-files",
+        commande = [chrome, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars", "--allow-file-access-from-files",
                         f"--user-data-dir={d}/profil", "--window-size=1200,630", "--virtual-time-budget=3000",
-                        f"--screenshot={sortie}", f.as_uri()], check=True, timeout=60, capture_output=True)
-    b = sortie.read_bytes()
+                        f"--screenshot={sortie}", f.as_uri()]
+        # Chrome peut photographier la page avant la fin du tracé (photo tronquée, vu le 23/12/2026) :
+        # on n'accepte que deux rendus successifs strictement identiques.
+        b = b""
+        for _ in range(6):
+            subprocess.run(commande, check=True, timeout=60, capture_output=True)
+            avant, b = b, sortie.read_bytes()
+            if avant == b:
+                break
+        else:
+            sys.exit("rendu instable : image non produite.")
     if struct.unpack(">II", b[16:24]) != (1200, 630) or len(b) < 60000:
         sys.exit(f"image non conforme : {len(b)} octets")
     print(photo.name)

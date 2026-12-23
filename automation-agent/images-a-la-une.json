@@ -3,6 +3,115 @@
   {
    "id": 180,
    "photo": "v2-03-le-bon-chiffre-01.jpg"
+  },
+  {
+   "id": 178,
+   "photo": "w41-slide5-point-semaine-01.jpg",
+   "retirer_image_du_corps": true
+  },
+  {
+   "id": 176,
+   "photo": "veille-eco-w36-transmission-savoir-01.jpg"
+  },
+  {
+   "id": 174,
+   "photo": "veille-eco-w33-creances-nc-01.jpg"
+  },
+  {
+   "id": 171,
+   "photo": "w40-slide3-pile-de-rapports-01.jpg"
+  },
+  {
+   "id": 169,
+   "photo": "veille-eco-w36b-ipc-ecarts-01.jpg"
+  },
+  {
+   "id": 165,
+   "photo": "w37-slide3-sujet-revient-01.jpg"
+  },
+  {
+   "id": 167,
+   "photo": "veille-eco-w42-recrutement-01.jpg"
+  },
+  {
+   "id": 159,
+   "photo": "w33-slide3-revue-documents-01.jpg"
+  },
+  {
+   "id": 155,
+   "photo": "w41-cover-tableau-de-bord-vivant-01.jpg"
+  },
+  {
+   "id": 152,
+   "photo": "w40-cover-remonter-information-01.jpg"
+  },
+  {
+   "id": 147,
+   "photo": "w39-cover-point-hebdo-01.jpg"
+  },
+  {
+   "id": 142,
+   "photo": "w38-slide5-une-seule-priorite-01.jpg"
+  },
+  {
+   "id": 129,
+   "photo": "w37-cover-journal-decision-01.jpg"
+  },
+  {
+   "id": 127,
+   "photo": "w36-cover-choisir-indicateurs-01.jpg"
+  },
+  {
+   "id": 123,
+   "photo": "w35-cover-rythme-pilotage-01.jpg"
+  },
+  {
+   "id": 119,
+   "photo": "w34-cover-alignement-groupe-01.jpg"
+  },
+  {
+   "id": 117,
+   "photo": "veille-eco-w34-groupe-nc-01.jpg"
+  },
+  {
+   "id": 113,
+   "photo": "w33-cover-comex-ecran-01.jpg"
+  },
+  {
+   "id": 110,
+   "photo": "w40-slide5-dire-tot-01.jpg"
+  },
+  {
+   "id": 106,
+   "photo": "veille-eco-w37-echeances-reportees-01.jpg"
+  },
+  {
+   "id": 105,
+   "photo": "w28-slide5-diagnostic-decision-01.jpg"
+  },
+  {
+   "id": 97,
+   "photo": "w28-slide3-strategie-equipe-01.jpg"
+  },
+  {
+   "id": 78,
+   "photo": "v2-01-du-cap-aux-resultats-01.jpg"
+  },
+  {
+   "id": 75,
+   "photo": "w38-cover-priorites-comex-01.jpg"
+  },
+  {
+   "id": 42,
+   "photo": "w37-slide5-ecrire-decision-01.jpg"
+  },
+  {
+   "id": 41,
+   "photo": "w34-slide3-table-travail-01.jpg"
+  },
+  {
+   "id": 24,
+   "photo": "w39-slide5-trois-lignes-01.jpg"
   }
  ]
 }

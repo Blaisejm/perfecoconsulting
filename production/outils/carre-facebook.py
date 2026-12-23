@@ -14,15 +14,19 @@ FORMAT 4:5 (21/12/2026, remarque de Jean-Michel : « les visages ne sont pas tou
   --format 4:5 produit le visuel LinkedIn 1200×1500 avec la MÊME structure : photo en haut SANS voile,
   texte dans le bandeau en dessous. L'ancien 4:5 du vendredi posait un voile bleu et le texte sur la
   moitié gauche de la photo : sur le visuel du 26/12, trois visages sur cinq étaient sous le voile.
-  RÈGLE : aucun visage sous le texte, le voile, le dégradé du bas de photo ou coupé par un bord.
-  Avec --position, placer les visages dans la partie haute de la photo (le dégradé occupe les
-  90 derniers pixels) ; relire le PNG et compter les visages entièrement visibles.
+  RÈGLE : aucun visage sous le texte, un voile, un dégradé, ou coupé par un bord.
+
+--visages OBLIGATOIRE (23/12/2026, Jean-Michel a renvoyé le carré du 18/12 : deux visages noyés dans le
+  dégradé, des têtes coupées, le bas du bandeau vide). Regarder la photo et donner, en % de sa hauteur,
+  le haut du crâne le plus haut et le menton le plus bas : --visages "16-62". Le script cadre lui-même,
+  donne à la photo toute la place que le texte laisse, et REFUSE si tous les visages ne tiennent pas :
+  choisir alors une photo où ils sont à des hauteurs voisines. Le dégradé est supprimé.
 
 Usage :
   python3 production/outils/carre-facebook.py --photo <chemin relatif depuis --sortie-html>
       --titre "Au retour de formation,|une décision sans vous" [--accent 2]
       [--libelle "Nouvelle-Calédonie · CCI-NC"] [--chiffre "3 657"] [--sous-titre "…"]
-      [--position "50% 35%"] --sortie-html <dossier>/<nom>-carre.html
+      --visages "16-62" --sortie-html <dossier>/<nom>-carre.html
   puis : node production/outils/export-slides.cjs <html> <dossier> 00-facebook-carre-<slug>
 
   --titre : lignes séparées par « | » ; --accent N : les N dernières lignes en or.
@@ -43,6 +47,19 @@ def esc(t):
     return insecables(html.escape(t, quote=False))
 
 
+def dimensions(p):
+    """Largeur et hauteur d'un JPEG, sans dépendance."""
+    b, i = open(p, "rb").read(), 2
+    while i < len(b) - 9:
+        if b[i] != 0xFF:
+            i += 1
+            continue
+        if 0xC0 <= b[i + 1] <= 0xCF and b[i + 1] not in (0xC4, 0xC8, 0xCC):
+            return int.from_bytes(b[i + 7:i + 9], "big"), int.from_bytes(b[i + 5:i + 7], "big")
+        i += 2 + int.from_bytes(b[i + 2:i + 4], "big")
+    raise ValueError(f"JPEG illisible : {p}")
+
+
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("--photo", required=True)
@@ -51,7 +68,8 @@ def main():
     a.add_argument("--libelle", default="")
     a.add_argument("--chiffre", default="")
     a.add_argument("--sous-titre", default="")
-    a.add_argument("--position", default="50% 35%")
+    a.add_argument("--visages", required=True, help="haut-bas des visages en %% de la hauteur de la photo, ex. 16-62")
+    a.add_argument("--position", default="", help="ignoré : le cadrage est calculé à partir de --visages")
     a.add_argument("--format", choices=["carre", "4:5"], default="carre")
     a.add_argument("--sortie-html", required=True)
     o = a.parse_args()
@@ -65,7 +83,7 @@ def main():
     chiffre = f'<div class="chiffre">{esc(o.chiffre)}</div>' if o.chiffre else ""
     sous = f'<p class="sous-titre">{esc(o.sous_titre)}</p>' if o.sous_titre else ""
 
-    H, HP = (1500, 820) if o.format == "4:5" else (1200, 560)   # hauteur totale, hauteur photo
+    H, plafond = (1500, 960) if o.format == "4:5" else (1200, 700)   # hauteur totale, photo au plus
     # 23/12/2026 (Jean-Michel : « les logos ou textes sont trop petits ou pas assez lisibles ») : le titre
     # prend la plus grande taille qui garde chaque ligne ENTIÈRE sur 1008 px. En dessous de 62 px, la
     # ligne est trop longue : on refuse, il faut la couper avec « | » (jamais un mot seul à la ligne).
@@ -75,6 +93,23 @@ def main():
         a.error(f"ligne de titre trop longue ({long_max} caractères, 29 au plus) : coupe-la avec « | »")
     if len(lignes) > 3:
         a.error("titre de plus de 3 lignes : raccourcis-le")
+    # Hauteur de photo : tout ce que le texte laisse. Puis cadrage sur les visages, 24 px de marge.
+    texte = 94 + 111 + len(lignes) * taille * 1.14 + 40
+    texte += (34 if o.libelle else 0) + (51 if o.chiffre else 0) + (49 if o.sous_titre else 0)
+    chemin = os.path.join(os.path.dirname(os.path.abspath(o.sortie_html)), o.photo)
+    larg, haut = dimensions(chemin)
+    HP = int(min(plafond, H - texte, 1200 * haut / larg))
+    m = re.fullmatch(r"\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)\s*", o.visages)
+    if not m or not 0 <= float(m[1]) < float(m[2]) <= 100:
+        a.error("--visages : attendu « haut-bas » en %, par exemple 16-62")
+    hs = 1200 * haut / larg                       # hauteur de la photo affichée sur 1200 px de large
+    v1, v2 = float(m[1]) / 100 * hs, float(m[2]) / 100 * hs
+    if v2 - v1 > HP - 48:
+        a.error(f"les visages occupent {v2 - v1:.0f} px et la photo n'en offre que {HP - 48} : un visage serait "
+                "coupé. Prends une photo où les visages sont à des hauteurs voisines, ou raccourcis le texte")
+    # visages au tiers supérieur : 40 % de la place libre au-dessus, 60 % en dessous
+    decal = min(max(v1 - 24 - 0.4 * (HP - 48 - (v2 - v1)), 0), hs - HP)
+    o.position = f"50% {100 * decal / (hs - HP) if hs > HP else 0:.1f}%"
     page = f"""<!DOCTYPE html>
 <html lang="fr"><head><meta charset="UTF-8"><title>Facebook carré</title>
 <style>
@@ -83,8 +118,7 @@ def main():
   .slide {{ width: 1200px; height: {H}px; position: relative; overflow: hidden; margin: 24px auto; background: #001D9F; }}
   .photo {{ position: absolute; left: 0; top: 0; width: 1200px; height: {HP}px; }}
   .photo img {{ width: 100%; height: 100%; object-fit: cover; object-position: {o.position}; display: block; }}
-  .photo::after {{ content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 90px;
-                   background: linear-gradient(180deg, rgba(0,29,159,0) 0%, rgba(0,29,159,1) 100%); }}
+  .photo::after {{ content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 8px; background: #FBAA16; }}
   .bandeau {{ position: absolute; left: 0; top: {HP}px; width: 1200px; height: {H - HP}px;
               padding: 30px 96px 64px; display: flex; flex-direction: column; align-items: center; justify-content: space-between;
               text-align: center; background: #001D9F; }}
