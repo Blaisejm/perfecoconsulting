@@ -1,0 +1,51 @@
+name: "PerfEco — Post Facebook seul, programmé chez Facebook"
+
+# 23/12/2026 — Jean-Michel : « Oui, programme-le » (post trésorerie du mardi 29/12 à 11h00 NC, Facebook seul).
+# Un fichier déposé dans automation-queue/facebook-programme/<date>.json est programmé chez Facebook, qui le
+# publie lui-même. Le jour dit, vérification à 11h40 puis 14h20 NC. LinkedIn n'est pas concerné. Détail : scripts/facebook-programmer.sh.
+
+on:
+  push:
+    branches: [main]
+    paths: ['automation-queue/facebook-programme/*.json']
+  schedule:
+    - cron: '40 0 * * *'    # 11h40 NC
+    - cron: '20 3 * * *'    # 14h20 NC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: facebook-programme
+  cancel-in-progress: false
+
+jobs:
+  facebook:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Programmer, ou vérifier le jour dit
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          AUJ=$(TZ=Pacific/Noumea date +%Y-%m-%d)
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            F="automation-queue/facebook-programme/$AUJ.json"
+            [ -f "$F" ] || { echo "Aucun post programmé aujourd'hui."; exit 0; }
+            bash scripts/facebook-programmer.sh "$F" verifier; exit $?
+          fi
+          KO=0
+          for F in automation-queue/facebook-programme/*.json; do
+            [[ "$(basename "$F" .json)" > "$AUJ" ]] || continue
+            bash scripts/facebook-programmer.sh "$F" programmer || KO=1
+          done
+          exit $KO
+      - name: Issue « alerte » en cas d'échec
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          bash scripts/issue-alerte.sh "Post Facebook programmé en échec — $(TZ=Pacific/Noumea date +%Y-%m-%d)" "Vérifier la Page et Meta Business Suite AVANT tout nouvel envoi (pas de doublon). Détail dans les annotations du run."
