@@ -43,8 +43,17 @@ async function linkedin(nav, date, dossier) {
   const urn = posts[0].partage || posts[0].activite;
   const e = await page(nav, `https://www.linkedin.com/embed/feed/update/${urn}`, 552);
   const texte = await photo(e, `${dossier}/linkedin_company.jpg`);
+  // Le module d'intégration RECADRE l'image en hauteur ; la page LinkedIn la montre entière. L'image
+  // servie est donc gardée à part : c'est elle qui fait foi pour le cadrage, le logo et les visages.
+  const src = await e.evaluate(() => [...document.querySelectorAll('img')].filter((i) => i.naturalWidth >= 400)
+    .sort((a, b) => b.naturalWidth * b.naturalHeight - a.naturalWidth * a.naturalHeight)[0]?.currentSrc);
   await e.close();
-  return { nombre_posts_du_jour: posts.length, lien: `https://www.linkedin.com/feed/update/${posts[0].activite}`, texte };
+  let image_servie;
+  if (src) {
+    const i = await fetch(src, { signal: AbortSignal.timeout(20000) });
+    if (i.ok) { image_servie = 'linkedin_company-image.jpg'; writeFileSync(`${dossier}/${image_servie}`, Buffer.from(await i.arrayBuffer())); }
+  }
+  return { image_servie, nombre_posts_du_jour: posts.length, lien: `https://www.linkedin.com/feed/update/${posts[0].activite}`, texte };
 }
 
 async function facebook(nav, date, dossier, nom) {
@@ -75,18 +84,24 @@ if (existsSync(SOR)) for (const d of readdirSync(SOR)) {
 }
 const demandes = readdirSync(DEM).filter((f) => f.endsWith('.json'));
 if (!demandes.length) { console.log('Aucune demande.'); process.exit(0); }
-const nav = await puppeteer.launch({ headless: true, executablePath: process.env.CHROME || '/usr/bin/google-chrome', args: ['--no-sandbox', '--lang=fr-FR'] });
+// Un navigateur PAR canal : deux onglets d'un même navigateur se bloquent à la capture (constaté le 23/12/2026).
+async function avecNavigateur(f) {
+  const nav = await puppeteer.launch({ headless: true, protocolTimeout: 40000, executablePath: process.env.CHROME || '/usr/bin/google-chrome', args: ['--no-sandbox', '--lang=fr-FR'] });
+  let minuteur;
+  try { return await Promise.race([f(nav), new Promise((_, non) => { minuteur = setTimeout(() => non(new Error('délai de 75 s dépassé')), 75000); })]); }
+  finally { clearTimeout(minuteur); nav.process()?.kill('SIGKILL'); }
+}
 for (const f of demandes) {
   const id = f.replace(/\.json$/, ''), pub = registre.find((p) => p.id === id);
   if (!pub || !/^\d{4}-\d\d-\d\d-(mardi|jeudi|vendredi)$/.test(id)) { console.log(`::warning::demande ${id} : publication inconnue, ignorée`); rmSync(`${DEM}/${f}`); continue; }
   const dossier = `${SOR}/${id}`;
   mkdirSync(dossier, { recursive: true });
-  const taches = { linkedin_company: () => linkedin(nav, pub.date_nc, dossier) };
-  if (pub.canaux.includes('facebook')) taches.facebook = () => facebook(nav, pub.date_nc, dossier, 'facebook');
+  const taches = { linkedin_company: () => avecNavigateur((nav) => linkedin(nav, pub.date_nc, dossier)) };
+  if (pub.canaux.includes('facebook')) taches.facebook = () => avecNavigateur((nav) => facebook(nav, pub.date_nc, dossier, 'facebook'));
   if (pub.format === 'jeudi') {                       // Facebook reçoit le jeudi en reprise, le samedi
     const samedi = new Date(Date.parse(pub.date_nc) + 2 * 864e5).toISOString().slice(0, 10);
     delete taches.facebook;
-    if (jourNC(Date.now()) >= samedi) taches.facebook_samedi = () => facebook(nav, samedi, dossier, 'facebook_samedi');
+    if (jourNC(Date.now()) >= samedi) taches.facebook_samedi = () => avecNavigateur((nav) => facebook(nav, samedi, dossier, 'facebook_samedi'));
   }
   const canaux = Object.fromEntries(await Promise.all(Object.entries(taches).map(async ([c, t]) => {
     for (let essai = 1; ; essai++) {
@@ -98,4 +113,4 @@ for (const f of demandes) {
   rmSync(`${DEM}/${f}`);
   for (const [c, v] of Object.entries(canaux)) console.log(`::${v.etat === 'photographie' ? 'notice' : 'warning'} title=${id} ${c}::${v.etat}${v.erreur ? ' — ' + v.erreur : ' — ' + v.lien}`);
 }
-await nav.close();
+process.exit(0);

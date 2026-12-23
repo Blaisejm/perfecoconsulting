@@ -18,12 +18,13 @@ permissions:
 
 concurrency:
   group: captures-apres
-  cancel-in-progress: false
+  # Un run bloqué cède la place : les demandes non traitées restent dans le dépôt, le suivant les reprend.
+  cancel-in-progress: true
 
 jobs:
   capturer:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:

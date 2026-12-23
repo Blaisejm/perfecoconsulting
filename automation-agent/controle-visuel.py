@@ -10,7 +10,7 @@ les logos ou textes sont trop petits ou pas assez lisibles ». Mode d'emploi : C
   mesurer <png> [--sortie DIR]   mesures + aperçu à la taille d'un téléphone (360 px), à REGARDER (Read)
   valider --image <png> --visages N --degages N --logo-largeur PCT --textes ok --contraste ok
           --cadrage ok --par <routine> [--interieure] [--note "…"]
-  apres   --publication <id> --canal <canal> --verdict ok|defaut|inaccessible --par <routine>
+  apres   --publication <id> --canal <canal> --verdict ok|defaut|inaccessible|meme_visuel --par <routine>
           [--visages N --degages N] [--constat "…"]
 
 Un contrôle est attaché à l'EMPREINTE du fichier : une image réexportée doit être recontrôlée.
@@ -273,6 +273,12 @@ def apres(o):
         print("REFUSÉ : des visages sont masqués, le verdict est « defaut »")
         return 1
     f = fiche(o.publication)
+    if o.verdict == "meme_visuel":
+        # Le profil personnel LinkedIn n'est pas visible sans compte : une routine cloud s'appuie sur la
+        # page entreprise, qui porte la même image et le même texte, si elle l'a vraiment regardée.
+        if o.canal != "linkedin_perso" or f["apres"].get("linkedin_company", {}).get("verdict") not in ("ok", "defaut"):
+            print("REFUSÉ : « meme_visuel » ne vaut que pour linkedin_perso, après contrôle de linkedin_company")
+            return 2
     f["apres"][o.canal] = {"verdict": o.verdict, "le": nc().strftime("%Y-%m-%dT%H:%M:%S+11:00"), "par": o.par,
                            "visages": o.visages, "degages": o.degages, "constat": o.constat}
     ecrire(o.publication, f)
@@ -307,7 +313,7 @@ def main():
     p = s.add_parser("apres")
     p.add_argument("--publication", required=True)
     p.add_argument("--canal", required=True, choices=["linkedin_company", "linkedin_perso", "facebook", "facebook_samedi"])
-    p.add_argument("--verdict", required=True, choices=["ok", "defaut", "inaccessible"])
+    p.add_argument("--verdict", required=True, choices=["ok", "defaut", "inaccessible", "meme_visuel"])
     p.add_argument("--visages", type=int)
     p.add_argument("--degages", type=int)
     p.add_argument("--constat")

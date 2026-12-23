@@ -38,9 +38,21 @@ valable, et passe en alerte bloquante à 3 jours ou moins de la diffusion.
 
 ## 2. APRÈS diffusion : regarder la vraie page
 
-Le lendemain au plus tard, pour chaque canal prévu (LinkedIn Company, profil perso, Facebook) : ouvre la
-page avec Claude in Chrome, capture le post puis `zoom`, et rejuge les six critères **tels qu'affichés**
-(recadrage de la plateforme compris). Lecture seule : aucun clic sur J'aime, Modifier, Supprimer,
+**Fait dans le cloud, PC éteint** (23/12/2026) par la routine `controle-visuel-cloud`, chaque jour à 12h40 NC :
+
+1. Pour chaque publication à revoir, elle dépose `automation-agent/demandes-captures/<id du registre>.json`
+   et pousse. Le workflow `captures-apres-publication.yml` photographie les posts publics en 2 à 3 minutes
+   et range tout dans `automation-agent/captures-apres/<id>/` (`resultat.json` + images).
+2. Elle REGARDE (`Read`) les captures `linkedin_company.jpg` et `facebook.jpg`, puis les images servies
+   `linkedin_company-image.jpg` et `facebook-image.jpg`. Le module d'intégration recadre l'image en hauteur :
+   le cadrage, le logo et les visages se jugent sur l'image servie, pas sur la capture. Elle
+   compare le texte de `resultat.json` à celui de la file, et vérifie `nombre_posts_du_jour` = 1.
+3. Profil personnel : LinkedIn exige une connexion, on ne contourne pas. `--verdict meme_visuel
+   --constat "<preuve du départ>"` : même image et même texte que la page entreprise, départ prouvé par
+   le champ `preuve` du registre (opérations Make). Sans cette preuve : `inaccessible`.
+
+Une routine locale qui a Claude in Chrome peut aussi regarder la page réelle. Dans tous les cas, rejuge les
+six critères **tels qu'affichés** (recadrage de la plateforme compris). Lecture seule : aucun clic sur J'aime, Modifier, Supprimer,
 Republier. Puis :
 
 `controle-visuel.py apres --publication <id du registre> --canal <linkedin_company|linkedin_perso|facebook|facebook_samedi> --verdict ok --visages 5 --degages 5 --par <routine>`
@@ -51,7 +63,7 @@ Republier. Puis :
 - Un post déjà en ligne n'est **jamais** supprimé ni republié par une routine : si le défaut est grave
   (visages cachés, texte illisible), mets-le en tête du brouillon Gmail, Jean-Michel décide.
 - **Page inaccessible** : `--verdict inaccessible --constat "<raison>"`. Le contrôle reste dû.
-- Une routine cloud n'a pas de navigateur connecté : elle ne fait pas cette partie et n'écrit rien.
+- Les autres routines cloud (création) ne font pas cette partie : `controle-visuel-cloud` s'en charge.
 
 ## 3. Ce qui reste à faire
 
