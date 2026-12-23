@@ -40,7 +40,8 @@ valable, et passe en alerte bloquante à 3 jours ou moins de la diffusion.
 
 **Fait dans le cloud, PC éteint** (23/12/2026) par la routine `controle-visuel-cloud`, chaque jour à 12h40 NC :
 
-1. Pour chaque publication à revoir, elle dépose `automation-agent/demandes-captures/<id du registre>.json`
+1. Pour chaque publication à revoir (résultat absent, ancien, ou sans l'un des canaux dus, dont la reprise
+   `facebook_samedi` du jeudi), elle dépose `automation-agent/demandes-captures/<id du registre>.json`
    et pousse. Le workflow `captures-apres-publication.yml` photographie les posts publics en 2 à 3 minutes
    et range tout dans `automation-agent/captures-apres/<id>/` (`resultat.json` + images).
 2. Elle REGARDE (`Read`) les captures `linkedin_company.jpg` et `facebook.jpg`, puis les images servies

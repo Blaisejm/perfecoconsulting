@@ -9,7 +9,7 @@ Demande de Jean-Michel du 18/11/2026 : verifier ce qui a ete REELLEMENT publie
 point pour que les publications suivantes en tiennent compte.
 
 Le registre est automation-agent/ameliorations-publications.json.
-- La routine perfeco-revue-qualite-hebdo AJOUTE les constats (-Ajouter).
+- La routine perfeco-revue-qualite-hebdo (cloud depuis le 23/12/2026 : …-cloud) AJOUTE les constats (-Ajouter).
 - Les routines de creation LISENT les points ouverts avant de produire (lister)
   et declarent ceux qu'elles ont appliques (appliquer).
 - La revue suivante VERIFIE que le point applique a bien disparu de la

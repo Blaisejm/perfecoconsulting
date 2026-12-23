@@ -200,8 +200,14 @@
       "tolerance_jours": 2,
       "_note": "Creee le 23/12/2026 : regarde les visuels avant et apres diffusion, PC eteint (captures par captures-apres-publication.yml). Journal ecrit par scripts/journal-cloud.sh."
     },
+    "perfeco-revue-qualite-hebdo-cloud": {
+      "cadence": "hebdomadaire (dimanche 09h00 NC, routine cloud claude.ai)",
+      "tolerance_jours": 8,
+      "_note": "Version cloud de perfeco-revue-qualite-hebdo (23/12/2026), PC eteint. Consigne : production/routines/revue-qualite-dimanche.md. Journal ecrit par scripts/journal-cloud.sh."
+    },
     "perfeco-revue-qualite-hebdo": {
       "cadence": "hebdomadaire (dimanche 09h00)",
+      "remplacee_par": "perfeco-revue-qualite-hebdo-cloud",
       "tolerance_jours": 8,
       "_note": "Creee le 18/11/2026 a la demande de Jean-Michel : verifie ce qui est reellement publie sur LinkedIn perso, LinkedIn Company et Facebook, et alimente automation-agent/ameliorations-publications.json, lu par les routines de creation."
     }

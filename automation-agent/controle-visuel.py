@@ -118,13 +118,20 @@ def liste_json():
 
 def publications_a_revoir():
     auj = nc().strftime("%Y-%m-%d")
-    for p in lire(os.path.join(ICI, "publications.json"))["publications"]:
+    toutes = lire(os.path.join(ICI, "publications.json"))["publications"]
+    # Le jeudi est repris sur Facebook deux jours après, sauf si la veille éco (vendredi férié) prend ce samedi.
+    veilles = {p["date_nc"] for p in toutes if p.get("format") == "vendredi"}
+    for p in toutes:
         if p.get("format") not in FORMATS or not DEPUIS <= p["date_nc"] <= auj:
             continue
         if not str(p.get("statut")).startswith("publie"):
             continue
         faits = fiche(p["id"])["apres"]
-        manque = [c for c in p.get("canaux", []) if faits.get(c, {}).get("verdict") in (None, "inaccessible")]
+        canaux = list(p.get("canaux", []))
+        reprise = (datetime.date.fromisoformat(p["date_nc"]) + datetime.timedelta(days=2)).isoformat()
+        if p["format"] == "jeudi" and reprise <= auj and reprise not in veilles:
+            canaux = [c for c in canaux if c != "facebook"] + ["facebook_samedi"]
+        manque = [c for c in canaux if faits.get(c, {}).get("verdict") in (None, "inaccessible")]
         if manque:
             yield p["id"], manque
 
