@@ -1004,6 +1004,58 @@
       "constat": "Remarque de Jean-Michel (21/12) : les visages ne sont pas toujours bien visibles. Carré Facebook du 18/12 : 2 visages sur 5 noyés dans le dégradé du bas de photo ; visuel LinkedIn 4:5 du 26/12 (en file) : 3 visages sur 5 sous le voile bleu et le texte (gabarit .slide-fb du vendredi).",
       "recommandation": "Chaque visage entier et dégagé sur chaque PNG (ni texte, ni logo, ni voile, ni dégradé, ni bord) ; compter les visages et l'écrire dans le compte rendu. Vendredi : 4:5 produit par carre-facebook.py --format 4:5 (photo sans voile en haut). Le 4:5 du 26/12 a été refait ainsi le 21/12 (5 visages / 5).",
       "statut": "ouvert"
+    },
+    {
+      "id": "A-2026-12-23-01",
+      "constate_le": "2026-12-23T14:47:40+11:00",
+      "par": "controle-visuel-cloud",
+      "publication": "2026-12-18-vendredi",
+      "canal": "tous",
+      "categorie": "visuel",
+      "priorite": "haute",
+      "formats": [
+        "vendredi",
+        "jeudi",
+        "mardi"
+      ],
+      "constat": "Vendredi 18/12 : textes secondaires trop petits sur les visuels publiés. 4:5 LinkedIn : légende « — solde d'opinion, enquête de conjoncture IEOM » et bandeau « NOUVELLE-CALÉDONIE · IEOM · 3E TRIMESTRE » à environ 16 px sur 1200 ; carré Facebook : « Fixez le seuil. Nommez qui agit. » à environ 25 px sur 1200. Illisibles sur téléphone sans zoomer.",
+      "recommandation": "Aucun texte sous 28 px sur 1200 (légendes, sources, bandeaux et sous-titres compris) ; une source trop longue va dans le texte du post, pas sur l'image. Vérifier sur l'aperçu téléphone de controle-visuel.py mesurer.",
+      "preuve": "automation-agent/captures-apres/2026-12-18-vendredi/linkedin_company-image.jpg et facebook-image.jpg",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-23T14:47:40+11:00",
+          "evenement": "ouvert",
+          "detail": "Vendredi 18/12 : textes secondaires trop petits sur les visuels publiés. 4:5 LinkedIn : légende « — solde d'opinion, enquête de conjoncture IEOM » et bandeau « NOUVELLE-CALÉDONIE · IEOM · 3E TRIMESTRE » à environ 16 px sur 1200 ; carré Facebook : « Fixez le seuil. Nommez qui agit. » à environ 25 px sur 1200. Illisibles sur téléphone sans zoomer."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-12-23-02",
+      "constate_le": "2026-12-23T14:47:40+11:00",
+      "par": "controle-visuel-cloud",
+      "publication": "2026-12-18-vendredi",
+      "canal": "facebook",
+      "categorie": "visuel",
+      "priorite": "haute",
+      "formats": [
+        "tous"
+      ],
+      "constat": "Post Facebook du 18/12 servi en direct : visible_du_public = false, un visiteur sans compte voit « Cette publication Facebook n'est plus disponible ». Le visuel n'est vu par personne (application Meta « PerfEco Publisher » non publiée, cas de tous les posts en direct depuis le 22/11).",
+      "recommandation": "Ne repasser facebook-direct.json à autorise=true qu'après avoir publié l'application Meta ET vérifié sans compte qu'un post créé en direct est visible ; à chaque contrôle après diffusion, traiter visible_du_public = false comme défaut grave en tête du brouillon.",
+      "preuve": "automation-agent/captures-apres/2026-12-18-vendredi/facebook.jpg ; resultat.json visible_du_public=false",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-23T14:47:40+11:00",
+          "evenement": "ouvert",
+          "detail": "Post Facebook du 18/12 servi en direct : visible_du_public = false, un visiteur sans compte voit « Cette publication Facebook n'est plus disponible ». Le visuel n'est vu par personne (application Meta « PerfEco Publisher » non publiée, cas de tous les posts en direct depuis le 22/11)."
+        }
+      ]
     }
   ]
 }
