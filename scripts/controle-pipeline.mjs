@@ -28,7 +28,7 @@
 
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { basename, dirname } from 'node:path';
-import { execSync } from 'node:child_process';
+import { execSync, spawnSync } from 'node:child_process';
 
 const CALENDRIER = 'automation-agent/calendrier.json';
 const JOURS = { dimanche: 0, lundi: 1, mardi: 2, mercredi: 3, jeudi: 4, vendredi: 5, samedi: 6 };
@@ -268,6 +268,33 @@ for (const [cle, f] of Object.entries(calendrier.formats)) {
   echeances.push({ cle, prochaine, canaux: f.canaux, pret: datePrevue === prochaine, staging: couvertParStaging });
   dire('');
 }
+
+// ── CONTRÔLE VISUEL avant et après diffusion (Jean-Michel, 23/12/2026) ───────
+// Une image en file doit avoir été REGARDÉE par une routine (visages, logo, textes…), et l'empreinte
+// du fichier doit être celle qui a été validée. La règle vit dans automation-agent/controle-visuel.py ;
+// mode d'emploi : automation-agent/CONTROLE-VISUEL.md. Le contrôle après diffusion exige le navigateur
+// de Jean-Michel : PC éteint, il attend. C'est donc un avertissement, jamais un échec.
+dire('──── Contrôle visuel des publications ────');
+{
+  let sortie = null;
+  for (const py of ['python3', 'python']) {
+    const r = spawnSync(py, ['-I', '-X', 'utf8', 'automation-agent/controle-visuel.py', 'a-controler', '--json'], { encoding: 'utf8' });
+    if (r.status === 0) { sortie = r.stdout; break; }
+  }
+  if (sortie === null) {
+    alerter('Contrôle visuel — controle-visuel.py n\'a pas pu s\'exécuter : les images en file ne sont pas vérifiées.');
+  } else {
+    const v = JSON.parse(sortie);
+    for (const p of v.avant) {
+      const j = ecartJours(today, p.date);
+      if (p.sans_controle.length === 0) { dire(`  ✅ ${p.id} : ${p.images} image(s) contrôlée(s)`); continue; }
+      const msg = `Contrôle visuel — ${p.id} (dans ${j} j) : ${p.sans_controle.length} image(s) sur ${p.images} jamais contrôlée(s) ou modifiée(s) depuis : ${p.sans_controle.join(', ')}. Regarder, corriger, puis « controle-visuel.py valider » (automation-agent/CONTROLE-VISUEL.md).`;
+      if (j <= 3) bloquant(msg); else alerter(msg);
+    }
+    for (const p of v.apres) alerter(`Contrôle visuel — ${p.id} : publication jamais revue en ligne sur ${p.canaux.join(', ')}.`);
+  }
+}
+dire('');
 
 // ── JOURNAL : quel traitement en dernier, quand, avec quel résultat ─────────
 // Répond à la demande de Jean-Michel du 21/08/2026. Le `lastRunAt` de Cowork

@@ -1,0 +1,38 @@
+{
+  "publication": "2027-01-02-vendredi",
+  "avant": {
+    "slides/W53/00-facebook-delai-client-58-jours.png": {
+      "sha256": "969664f3a1ea68039dd1513b4efbc1ce2642724f44aa4f4f19ffbbd5120284ad",
+      "le": "2026-12-23T11:26:49+11:00",
+      "par": "intervention-manuelle",
+      "type": "visuel",
+      "visages": 3,
+      "degages": 3,
+      "logo_largeur_pct": 24.0,
+      "mesures": {
+        "largeur": 2400,
+        "hauteur": 3000,
+        "aplat_vide_pct": 4.5,
+        "dernier_bloc_pct": 24.0
+      },
+      "note": "Regardée le 23/12 (image et aperçu téléphone) ; réexportée : textes et logo agrandis, vide supprimé"
+    },
+    "slides/W53/00-facebook-carre-delai-client-58-jours.png": {
+      "sha256": "c586bea8f55db50453ab81917abf0d828037abba9e1e4e2fda0f35b302ac0a53",
+      "le": "2026-12-23T11:26:50+11:00",
+      "par": "intervention-manuelle",
+      "type": "visuel",
+      "visages": 3,
+      "degages": 3,
+      "logo_largeur_pct": 24.0,
+      "mesures": {
+        "largeur": 2400,
+        "hauteur": 2400,
+        "aplat_vide_pct": 5.7,
+        "dernier_bloc_pct": 24.0
+      },
+      "note": "Regardée le 23/12 (image et aperçu téléphone) ; réexportée : textes et logo agrandis, vide supprimé"
+    }
+  },
+  "apres": {}
+}

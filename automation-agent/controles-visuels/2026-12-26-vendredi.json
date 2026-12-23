@@ -1,0 +1,38 @@
+{
+  "publication": "2026-12-26-vendredi",
+  "avant": {
+    "slides/W52/00-facebook-equipement-90-jours.png": {
+      "sha256": "6b0910e4bf9f57eff3631a4f9f754a7c7c9232ea074652800fbe491a06ef3fb9",
+      "le": "2026-12-23T11:26:50+11:00",
+      "par": "intervention-manuelle",
+      "type": "visuel",
+      "visages": 5,
+      "degages": 5,
+      "logo_largeur_pct": 24.0,
+      "mesures": {
+        "largeur": 2400,
+        "hauteur": 3000,
+        "aplat_vide_pct": 4.5,
+        "dernier_bloc_pct": 24.0
+      },
+      "note": "Regardée le 23/12 (image et aperçu téléphone) ; réexportée : textes et logo agrandis, vide supprimé"
+    },
+    "slides/W52/00-facebook-carre-equipement-90-jours.png": {
+      "sha256": "9b78d1155d84f5fbb453edc1055040446b73f1df29fe22781255d6470b05d9d6",
+      "le": "2026-12-23T11:26:51+11:00",
+      "par": "intervention-manuelle",
+      "type": "visuel",
+      "visages": 5,
+      "degages": 5,
+      "logo_largeur_pct": 24.0,
+      "mesures": {
+        "largeur": 2400,
+        "hauteur": 2400,
+        "aplat_vide_pct": 5.7,
+        "dernier_bloc_pct": 24.0
+      },
+      "note": "Regardée le 23/12 (image et aperçu téléphone) ; réexportée : textes et logo agrandis, vide supprimé"
+    }
+  },
+  "apres": {}
+}

@@ -207,6 +207,14 @@ creation-jeudi-cloud le <date> ») : remplacements de texte dans le bloc de cett
 `json.loads` sur le fichier entier avant d'écrire. **Jamais** de `json.dump` du fichier entier.
 Ne touche pas au `statut` (recalculé depuis les fichiers).
 
+**CONTRÔLE VISUEL OBLIGATOIRE (Jean-Michel, 23/12/2026)** : une fois la file écrite et avant le commit,
+applique `automation-agent/CONTROLE-VISUEL.md` (partie 1) à CHAQUE image de la file : mesurer, regarder
+l'image et l'aperçu téléphone, corriger tout défaut (visage masqué, logo ou texte trop petit, contraste,
+cadrage, vide), puis `python3 automation-agent/controle-visuel.py valider … --par creation-jeudi-cloud`. Termine par
+`python3 automation-agent/controle-visuel.py a-controler` : aucune image de ta date ne doit rester en
+« >> ». Commite aussi `automation-agent/controles-visuels/`. Sans ce contrôle, la production n'est pas
+finie. Dans le rapport : visages dégagés, largeur du logo, corrections faites.
+
 **3. Relecteurs : minimum 4 partout.** Après tes retouches, relance le relecteur indépendant sur le
 post ET sur l'article. Tant qu'une note est inférieure à 4, retouche et relance (3 tours au plus ;
 au-delà, mets en file quand même mais signale-le en tête du rapport). Rappel : le titre de l'article
@@ -233,7 +241,7 @@ Le connecteur Gmail refuse tout appel de plus de 4,2 Mo (≈ 3,1 Mo de fichiers)
 
 Facebook affiche mal le 4:5 (image rétrécie entre deux bandes, logo minuscule). Pour CHAQUE publication
 qui part sur Facebook (y compris la republication du samedi, qui reprend la file du jeudi) :
-1. Produis un carré 1200×1200 avec le générateur (photo de groupe en haut, bandeau bleu, logo à 240 px) :
+1. Produis un carré 1200×1200 avec le générateur (photo de groupe en haut, bandeau bleu, logo à 300 px ; titre en 3 lignes au plus, 29 caractères par ligne) :
    `python3 production/outils/carre-facebook.py --photo ../../images/banque/<photo>.jpg --titre "<ligne 1>|<ligne 2>" --accent 1 [--libelle "…"] [--chiffre "…"] [--sous-titre "…"] --position "50% 35%" --sortie-html production/sorties/<date>/carre-facebook-<slug>.html`
    puis `node production/outils/export-slides.cjs production/sorties/<date>/carre-facebook-<slug>.html public/slides/W<SS> 00-facebook-carre-<slug>`.
    Un seul titre dominant ; le chiffre, s'il y en a un, reste une ligne d'appui. Mêmes textes que le visuel

@@ -182,6 +182,14 @@ ciblée, jamais réécriture du fichier) ; tes lignes de `production/images/banq
 remplacements de texte dans le bloc de cette entrée, puis `json.loads` sur le fichier entier avant
 d'écrire. **Jamais** de `json.dump` du fichier entier.
 
+**CONTRÔLE VISUEL OBLIGATOIRE (Jean-Michel, 23/12/2026)** : une fois la file écrite et avant le commit,
+applique `automation-agent/CONTROLE-VISUEL.md` (partie 1) à CHAQUE image de la file : mesurer, regarder
+l'image et l'aperçu téléphone, corriger tout défaut (visage masqué, logo ou texte trop petit, contraste,
+cadrage, vide), puis `python3 automation-agent/controle-visuel.py valider … --par creation-mardi-cloud`. Termine par
+`python3 automation-agent/controle-visuel.py a-controler` : aucune image de ta date ne doit rester en
+« >> ». Commite aussi `automation-agent/controles-visuels/`. Sans ce contrôle, la production n'est pas
+finie. Dans le rapport : visages dégagés, largeur du logo, corrections faites.
+
 **3. Champs propres au cloud.** `linkedin_profil.titre_document` (titre du PDF du profil perso, sans
 emoji, ≤ 60 caractères) et `social_post.facebook_image_url` (le carré). **Pas** de `wordpress_post_id` :
 l'article est planifié par `publish-mardi-article-wordpress.yml` quand la file arrive dans `mardi.json`,
@@ -215,7 +223,7 @@ qualité 80 (Pillow, ou `apercu-recadrage.py` puis conversion), et donne les lie
 
 Facebook affiche mal le 4:5 (image rétrécie entre deux bandes, logo minuscule). Pour CHAQUE publication
 qui part sur Facebook (y compris la republication du samedi, qui reprend la file du jeudi) :
-1. Produis un carré 1200×1200 avec le générateur (photo de groupe en haut, bandeau bleu, logo à 240 px) :
+1. Produis un carré 1200×1200 avec le générateur (photo de groupe en haut, bandeau bleu, logo à 300 px ; titre en 3 lignes au plus, 29 caractères par ligne) :
    `python3 production/outils/carre-facebook.py --photo ../../images/banque/<photo>.jpg --titre "<ligne 1>|<ligne 2>" --accent 1 [--libelle "…"] [--chiffre "…"] [--sous-titre "…"] --position "50% 35%" --sortie-html production/sorties/<date>/carre-facebook-<slug>.html`
    puis `node production/outils/export-slides.cjs production/sorties/<date>/carre-facebook-<slug>.html public/slides/W<SS> 00-facebook-carre-<slug>`.
    Un seul titre dominant ; le chiffre, s'il y en a un, reste une ligne d'appui. Mêmes textes que le visuel
