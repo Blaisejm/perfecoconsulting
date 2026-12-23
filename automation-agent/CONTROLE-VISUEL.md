@@ -49,7 +49,7 @@ valable, et passe en alerte bloquante à 3 jours ou moins de la diffusion.
    compare le texte de `resultat.json` à celui de la file, et vérifie `nombre_posts_du_jour` = 1.
    **`visible_du_public` = false est le défaut le plus grave** : le post existe mais aucun visiteur ne le voit.
    Verdict `defaut`, en tête du brouillon. (Du 22/11 au 23/12/2026, tous les posts Facebook envoyés en direct
-   étaient dans ce cas : application Meta « Non publiée ». Voir `automation-agent/facebook-direct.json`.)
+   étaient dans ce cas : application Meta « Non publiée », publiée depuis. Conduite à tenir : `automation-agent/facebook-direct.json`.)
 3. Profil personnel : LinkedIn exige une connexion, on ne contourne pas. `--verdict meme_visuel
    --constat "<preuve du départ>"` : même image et même texte que la page entreprise, départ prouvé par
    le champ `preuve` du registre (opérations Make). Sans cette preuve : `inaccessible`.

@@ -1,7 +1,8 @@
 {
   "_role": "Interrupteur de la publication Facebook EN DIRECT (scripts/facebook-photo.sh). autorise=false : Facebook passe par Make (suffixe -FBONLY, image carree conservee). Lu aussi par check-apres-publication.yml.",
-  "autorise": false,
+  "autorise": true,
   "depuis": "2026-12-23",
-  "raison": "L'application Meta « PerfEco Publisher » est « Non publiee » : tout post cree par elle n'est visible que des administrateurs. Posts Facebook invisibles du public depuis le 22/11/2026, constate le 23/12/2026 par une visite sans compte.",
-  "pour_reautoriser": "Publier l'application (developers.facebook.com, menu Publier ; URL de politique de confidentialite requise), verifier SANS COMPTE qu'un post cree en direct est visible, puis passer autorise a true."
+  "raison": "Application Meta « PerfEco Publisher » PUBLIEE le 23/12/2026 (accord de Jean-Michel). Verifie sans compte juste apres : les posts directs des 08/12, 18/12 et 19/12, invisibles jusque-la, sont redevenus publics.",
+  "historique": "Suspendu quelques heures le 23/12/2026 : application « Non publiee », posts directs vus des seuls administrateurs depuis le 22/11/2026.",
+  "si_visible_du_public_false": "Verifier que l'application est toujours publiee (developers.facebook.com, menu Publier), puis passer autorise a false : Facebook repasse par Make."
 }
