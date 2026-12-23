@@ -449,7 +449,15 @@ jobs:
           # (suffixe -NOFB) — une route Make de moins. La présence du post Facebook reste vérifiée plus haut.
           case "$FORMAT" in carrousel) FQ=automation-queue/mardi.json ;; veille) FQ=automation-queue/vendredi.json ;; *) FQ="" ;; esac
           if [ -n "$FQ" ] && [ -n "$(jq -r '.social_post.facebook_image_url // empty' "$FQ" 2>/dev/null)" ]; then
-            EXPECTED=$((EXPECTED - 1)); CANAUX="$CANAUX — Facebook servi EN DIRECT (image carrée), hors Make"
+            if grep -qE '"autorise": *false' automation-agent/facebook-direct.json 2>/dev/null; then
+              # 23/12/2026 : voie directe suspendue → DEUX exécutions Make dans la journée : LinkedIn
+              # (suffixe -NOFB) puis Facebook seul (-FBONLY, 3 opérations). On additionne celles du jour.
+              EXPECTED=$((EXPECTED - 1 + 3)); CANAUX="$CANAUX — en 2 envois Make (LinkedIn, puis Facebook avec l'image carrée)"
+              TOTAL=$(python3 scripts/ops-make-du-jour.py /tmp/li_logs.json "${{ steps.day.outputs.today_nc }}")
+              [ -n "$TOTAL" ] && read -r OPS STATUS <<< "$TOTAL"
+            else
+              EXPECTED=$((EXPECTED - 1)); CANAUX="$CANAUX — Facebook servi EN DIRECT (image carrée), hors Make"
+            fi
           fi
 
           echo "Dernière exécution : $TIMESTAMP — statut=$STATUS opérations=$OPS"

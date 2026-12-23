@@ -23,7 +23,7 @@ if [ "$RC" != "2" ]; then
   echo "::error title=Facebook direct::état incertain (code $RC) — PAS de repli, vérifier la Page avant tout nouvel envoi."
   exit 1
 fi
-echo "::warning title=Facebook direct::échec avant publication — repli sur Make (FBONLY, image carrée)."
+echo "::notice title=Facebook direct::non utilisé ou échec avant publication — envoi par Make (FBONLY, image carrée)."
 [ "$MODE" = "--dry-run" ] && { echo "(essai) le repli Make serait appelé ici — rien n'est envoyé."; exit 0; }
 [ -n "${MAKE_WEBHOOK:-}" ] || { echo "::error::MAKE_WEBHOOK absent : repli impossible."; exit 1; }
 MESSAGE=$(jq -r '.social_post.message' "$FILE")

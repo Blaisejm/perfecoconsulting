@@ -26,6 +26,11 @@ TMP="$(mktemp -d)"
 avant() { echo "::error title=Facebook direct::$1"; exit 2; }
 sortie() { [ -n "${GITHUB_OUTPUT:-}" ] && echo "$1" >> "$GITHUB_OUTPUT"; }
 
+# Interrupteur (23/12/2026) : application Meta non publiée = posts invisibles du public. Code 2 = repli Make.
+if [ "$MODE" != "--dry-run" ] && grep -qE '"autorise": *false' automation-agent/facebook-direct.json 2>/dev/null; then
+  echo "::notice title=Facebook direct::voie directe suspendue (automation-agent/facebook-direct.json) — Facebook passe par Make."
+  exit 2
+fi
 [ -n "${FB_PAGE_TOKEN:-}" ] || avant "FB_PAGE_TOKEN vide."
 MESSAGE=$(jq -r '.social_post.message // empty' "$FILE")
 # Image carrée Facebook (1200×1200) si la file en porte une, sinon l'image commune (22/11/2026, A-2026-11-22-09).

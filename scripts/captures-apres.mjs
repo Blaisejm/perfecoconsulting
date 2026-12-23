@@ -25,6 +25,7 @@ async function page(nav, url, largeur) {
   return p;
 }
 async function photo(p, fichier) {
+  await p.setViewport({ width: p.viewport().width, height: 300, deviceScaleFactor: 2 });
   const h = await p.evaluate(() => Math.ceil(Math.max(document.body.scrollHeight, document.documentElement.scrollHeight)));
   await p.setViewport({ width: p.viewport().width, height: Math.min(Math.max(h, 400), 3000), deviceScaleFactor: 2 });
   await pause(2500);
@@ -32,11 +33,19 @@ async function photo(p, fichier) {
   return (await p.evaluate(() => document.body.innerText)).trim().slice(0, 4000);
 }
 
-async function linkedin(nav, date, dossier) {
+// La page entreprise n'est ouverte qu'UNE fois par passage : le 23/12/2026, la 2e visite a reçu un refus
+// (HTTP 999). Un refus n'est pas contourné ni retenté : le canal reste dû, le passage du lendemain le reprend.
+let urnsVues;
+async function listePosts(nav) {
   const p = await page(nav, PAGE_LI, 1100);
   const urns = await p.evaluate(() => [...document.querySelectorAll('[data-activity-urn]')]
     .map((e) => ({ activite: e.dataset.activityUrn, partage: e.dataset.attributedUrn })));
   await p.close();
+  return urns;
+}
+async function linkedin(nav, date, dossier) {
+  urnsVues ??= await listePosts(nav);
+  const urns = urnsVues;
   const vus = urns.map((u) => ({ ...u, jour: jourNC(Number(BigInt(u.activite.split(':').pop()) >> 22n)) }));
   const posts = vus.filter((u) => u.jour === date);
   if (!posts.length) throw new Error(`aucun post du ${date} sur la page publique (vus : ${vus.map((u) => u.jour).join(', ') || 'aucun'})`);
@@ -71,7 +80,10 @@ async function facebook(nav, date, dossier, nom) {
   }
   try {
     const p = await page(nav, `https://www.facebook.com/plugins/post.php?href=${encodeURIComponent(x.permalink_url)}&show_text=true&width=500&locale=fr_FR`, 520);
-    await photo(p, `${dossier}/${nom}.jpg`);
+    const vu = await photo(p, `${dossier}/${nom}.jpg`);
+    // Le jeton de la Page voit TOUT ; un visiteur, non. Du 22/11 au 23/12/2026, les posts créés par notre
+    // application Meta « Non publiée » étaient invisibles du public alors que tous les contrôles étaient verts.
+    res.visible_du_public = !/n.est plus disponible|no longer available|n.est pas disponible|isn.t available/i.test(vu);
     await p.close();
   } catch (e) { res.capture_erreur = e.message; }
   if (!res.image_servie && res.capture_erreur) throw new Error(`ni image ni capture : ${res.capture_erreur}`);
@@ -106,11 +118,11 @@ for (const f of demandes) {
   const canaux = Object.fromEntries(await Promise.all(Object.entries(taches).map(async ([c, t]) => {
     for (let essai = 1; ; essai++) {
       try { return [c, { etat: 'photographie', ...(await t()) }]; }
-      catch (e) { if (essai === 2) return [c, { etat: 'inaccessible', erreur: String(e.message).slice(0, 300) }]; await pause(8000); }
+      catch (e) { if (essai === 2 || /HTTP 999/.test(e.message)) return [c, { etat: 'inaccessible', erreur: String(e.message).slice(0, 300) }]; await pause(8000); }
     }
   })));
   writeFileSync(`${dossier}/resultat.json`, JSON.stringify({ publication: id, date_nc: pub.date_nc, pris_le: new Date().toISOString(), canaux }, null, 2) + '\n');
   rmSync(`${DEM}/${f}`);
-  for (const [c, v] of Object.entries(canaux)) console.log(`::${v.etat === 'photographie' ? 'notice' : 'warning'} title=${id} ${c}::${v.etat}${v.erreur ? ' — ' + v.erreur : ' — ' + v.lien}`);
+  for (const [c, v] of Object.entries(canaux)) console.log(`::${v.visible_du_public === false ? 'error' : v.etat === 'photographie' ? 'notice' : 'warning'} title=${id} ${c}::${v.visible_du_public === false ? 'INVISIBLE DU PUBLIC' : v.etat}${v.erreur ? ' — ' + v.erreur : ' — ' + v.lien}`);
 }
 process.exit(0);
