@@ -67,7 +67,7 @@ async function linkedin(nav, date, dossier) {
 
 async function facebook(nav, date, dossier, nom) {
   if (!process.env.FB_PAGE_TOKEN) throw new Error('secret FB_PAGE_TOKEN absent');
-  const r = await fetch(`https://graph.facebook.com/v19.0/${PAGE_FB}/posts?fields=created_time,message,permalink_url,full_picture&limit=15`,
+  const r = await fetch(`https://graph.facebook.com/v19.0/${PAGE_FB}/posts?fields=created_time,message,permalink_url,full_picture&limit=30`,
     { headers: { Authorization: `Bearer ${process.env.FB_PAGE_TOKEN}` }, signal: AbortSignal.timeout(20000) });
   const d = await r.json();
   if (!r.ok) throw new Error(`API Facebook HTTP ${r.status} : ${d.error?.message ?? 'erreur inconnue'}`);
