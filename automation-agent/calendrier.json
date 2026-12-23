@@ -125,8 +125,14 @@
       "désactivée ne passe donc jamais pour silencieuse tant que sa version cloud écrit.",
       "Les versions cloud écrivent leur ligne avec scripts/journal-cloud.sh (\"moteur\": \"cloud\")."
     ],
+    "perfeco-rappel-quotidien-cloud": {
+      "cadence": "quotidienne (08h00 NC, routine cloud claude.ai)",
+      "tolerance_jours": 2,
+      "_note": "Version cloud de perfeco-rappel-quotidien (23/12/2026), PC eteint. Consigne : production/routines/rappel-quotidien.md. Journal ecrit par scripts/journal-cloud.sh."
+    },
     "perfeco-rappel-quotidien": {
       "cadence": "quotidienne (17h00)",
+      "remplacee_par": "perfeco-rappel-quotidien-cloud",
       "tolerance_jours": 2
     },
     "perfeco-verif-github-actions": {

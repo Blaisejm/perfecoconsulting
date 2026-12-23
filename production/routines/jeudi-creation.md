@@ -196,7 +196,7 @@ REMPLACÉE par celle-ci. Tout le reste (étapes 0 à 6) est inchangé.
 date du jeudi). N'écris donc `jeudi.json` directement QUE si sa `date_prevue` + 2 jours (le samedi)
 est déjà passée ; sinon écris le staging `automation-queue/jeudi-W<SS>-pret.json` avec un champ
 `_comment` en tête (« FICHIER DE STAGING — diffusion jeudi <date> ; à basculer après la publication du
-jeudi en cours ET sa republication du samedi, jamais un samedi ; bascule par perfeco-rappel-quotidien,
+jeudi en cours ET sa republication du samedi, jamais un samedi ; bascule par bascule-stagings.yml,
 étape 1quinquies »). Jamais par-dessus une file dont la date est à venir.
 
 **2. Quoi ajouter dans le commit.** La file ; `public/slides/W<SS>/v2-<NN>-<slug>.png` ; le HTML dans

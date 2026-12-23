@@ -114,7 +114,7 @@ des articles et l'article WordPress ; **retouche et remesure jusqu'à 4 partout*
 
 ```json
 {
-  "_comment": "FICHIER DE STAGING — diffusion mardi <date>. À basculer dans mardi.json après la publication du mardi en cours (perfeco-rappel-quotidien, étape 1quinquies).",
+  "_comment": "FICHIER DE STAGING — diffusion mardi <date>. À basculer dans mardi.json après la publication du mardi en cours (bascule-stagings.yml).",
   "semaine": "W<SS>",
   "date_prevue": "AAAA-MM-JJ",
   "perfeco_nc_url_fr": "https://www.perfeco.nc/ressources/<slug-fr>",

@@ -1,0 +1,12 @@
+{
+  "_lisez_moi": "Actions manuelles en attente, version cloud (23/12/2026) du tableau de SUIVI-AUTOMATISATION.md. Tenue par perfeco-rappel-quotidien-cloud. Une action n'est rappelée qu'à partir de relancer_le ; après un rappel, relancer_le avance de 7 jours. Dépôt PUBLIC : aucune donnée privée.",
+  "actions": [
+    {
+      "id": "image-a-la-une-wordpress",
+      "depuis": "2026-12-23",
+      "qui": "Claude",
+      "action": "Faire poser une image à la une par scripts/wordpress-article.sh sur les articles perfsystemique.fr (règle adoptée le 23/12/2026, le script ne sait pas encore le faire).",
+      "relancer_le": "2027-01-11"
+    }
+  ]
+}
