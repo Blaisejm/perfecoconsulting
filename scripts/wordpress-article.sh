@@ -13,7 +13,11 @@
 #               complète, puis SUPPRESSION DÉFINITIVE (force=true). Rien n'est publié.
 #
 # Lit le bloc .wordpress de la file :
-#   titre, slug, extrait, contenu_html, categorie_id (10 Pilotage | 11 Organisation), tags[] (noms)
+#   titre, slug, extrait, contenu_html, categorie_id (10 Pilotage | 11 Organisation), tags[] (noms),
+#   photo (facultatif : nom d'un fichier de production/images/banque/)
+# IMAGE À LA UNE (23/12/2026) : fabriquée par scripts/image-a-la-une.py, envoyée dans la
+# médiathèque et posée AVANT la planification. Sans elle, l'article reste en brouillon et le
+# passage suivant (07h30 NC) réessaie : aucun article ne paraît sans image.
 # env WP_LOGIN, WP_APP_PASSWORD
 #
 # PIÈGES CONNUS (mémoire) :
@@ -113,6 +117,26 @@ if [ -z "${DEJA:-}" ]; then
   echo "Brouillon #$POST_ID créé."
 fi
 
+# 3bis. IMAGE À LA UNE, si l'article n'en a pas déjà une.
+UNE=$(wp "$SITE/posts/$POST_ID?context=edit" | jq -r '.featured_media // 0')
+if [ "$UNE" = "0" ]; then
+  python3 "$(dirname "$0")/image-a-la-une.py" --titre "$TITRE" --slug "$SLUG" --date "$(jq -r '.date_prevue // ""' "$FILE")" \
+    --photo "$(W photo)" --sortie "$TMP/une.png" > "$TMP/photo.txt" || echo "::warning::image à la une non fabriquée."
+  if [ -s "$TMP/une.png" ]; then
+    CODE=$(wp -o "$TMP/media.json" -w "%{http_code}" -X POST "$SITE/media" -H "Content-Type: image/png" \
+      -H "Content-Disposition: attachment; filename=\"une-$SLUG_CREE.png\"" --data-binary @"$TMP/une.png")
+    MEDIA_ID=$(jq -r '.id // empty' "$TMP/media.json" 2>/dev/null)
+    if [ "$CODE" = "201" ] && [ -n "$MEDIA_ID" ]; then
+      jq -n --arg t "$TITRE" '{alt_text:$t, title:$t}' > "$TMP/alt.json"
+      wp -o /dev/null -X POST "$SITE/media/$MEDIA_ID" -H "Content-Type: application/json; charset=utf-8" --data-binary @"$TMP/alt.json"
+      wp -o /dev/null -X POST "$SITE/posts/$POST_ID" -H "Content-Type: application/json" --data-binary "{\"featured_media\":$MEDIA_ID}"
+      echo "Image à la une #$MEDIA_ID posée (photo $(cat "$TMP/photo.txt"))."
+    else
+      echo "::warning::envoi de l'image à la une — HTTP $CODE $(jq -c '{code,message}' "$TMP/media.json" 2>/dev/null)"
+    fi
+  fi
+fi
+
 # 4. RELECTURE de ce que WordPress a réellement stocké (piège de l'article vide en 201).
 verifier() {
   wp -o "$TMP/lu.json" "$SITE/posts/$POST_ID?context=edit"
@@ -131,17 +155,26 @@ verifier() {
   [ "$C" = "[$CAT]" ] || { echo "::error title=Article WordPress::catégories $C ≠ [$CAT]."; KO=1; }
   [ "$X" = "$EXTRAIT" ] || { echo "::error title=Article WordPress::extrait altéré (accents ?) : « $(echo "$X" | head -c 120) »."; KO=1; }
   [ "$M1" = "false" ] && [ "$M2" = "true" ] || { echo "::error title=Article WordPress::metas Jetpack $M1/$M2 (attendu false/true) — l'article serait auto-partagé sur LinkedIn et Facebook."; KO=1; }
+  local U=$(jq -r '.featured_media // 0' "$TMP/lu.json")
+  local UC=$(wp -o "$TMP/une.json" -w "%{http_code}" "$SITE/media/$U?context=edit")
+  local UL=$(jq -r '.source_url // empty' "$TMP/une.json" 2>/dev/null)
+  local UH=$([ -n "$UL" ] && curl -s -o /dev/null -w "%{http_code}" "$UL")
+  echo "Image à la une #$U : HTTP $UH, $(jq -r '"\(.media_details.width)x\(.media_details.height), texte alternatif : \(.alt_text)"' "$TMP/une.json" 2>/dev/null)"
+  [ "$U" != "0" ] && [ "$UC" = "200" ] && [ "$UH" = "200" ] || { echo "::error title=Article WordPress::pas d'image à la une (média $U, HTTP $UC/$UH)."; KO=1; }
   return $KO
 }
+supprimer_image() { [ -z "${MEDIA_ID:-}" ] || wp -o /dev/null -w "Image d'essai #$MEDIA_ID supprimée : HTTP %{http_code}\n" -X DELETE "$SITE/media/$MEDIA_ID?force=true"; }
 if ! verifier; then
+  [ "$MODE" = "essai" ] && supprimer_image
   [ -z "${DEJA:-}" ] && [ "$MODE" = "essai" ] && wp -o /dev/null -X DELETE "$SITE/posts/$POST_ID?force=true"
   err "article #$POST_ID non conforme — laissé en brouillon, rien n'est planifié."
 fi
 
 # 5. Fin : essai → suppression définitive ; planifier → passage en « future ».
 if [ "$MODE" = "essai" ]; then
+  supprimer_image
   CODE=$(wp -o "$TMP/del.json" -w "%{http_code}" -X DELETE "$SITE/posts/$POST_ID?force=true")
-  [ "$CODE" = "200" ] && echo "::notice title=Article WordPress (essai)::brouillon #$POST_ID créé, relu conforme ($MOTS mots, metas Jetpack correctes, accents intacts), puis supprimé définitivement." \
+  [ "$CODE" = "200" ] && echo "::notice title=Article WordPress (essai)::brouillon #$POST_ID créé, relu conforme ($MOTS mots, image à la une posée, metas Jetpack correctes, accents intacts), puis supprimé définitivement." \
     || err "essai réussi mais suppression du brouillon #$POST_ID — HTTP $CODE (à supprimer à la main)."
   exit 0
 fi

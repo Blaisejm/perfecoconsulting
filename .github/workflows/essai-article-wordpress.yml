@@ -21,6 +21,7 @@ on:
     paths:
       - '.github/workflows/essai-article-wordpress.yml'
       - 'scripts/wordpress-article.sh'
+      - 'scripts/image-a-la-une.py'
       - 'scripts/temoins/article-jeudi-essai.json'
 
 permissions:

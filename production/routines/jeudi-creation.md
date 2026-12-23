@@ -77,7 +77,10 @@ indicateurs, rituels, tableaux de bord, décisions) ou `11` (Organisation : rôl
 coordination, causes des dysfonctionnements). Étiquettes : 3 à 6 noms. Vérifie que le slug est
 libre : `https://perfsystemique.fr/wp-json/wp/v2/posts?slug=<slug>` (WebFetch) doit renvoyer `[]`.
 
-- **IMAGE À LA UNE (règle permanente, validation v-2026-12-21-01, appliquée le 23/12/2026) : aucun article perfsystemique.fr ne doit paraître sans image à la une. `scripts/wordpress-article.sh` n'en pose PAS à ce jour : tant que c'est le cas, signale en tête du rapport le numéro et le titre de l'article à illustrer à la main.**
+- **IMAGE À LA UNE (règle permanente du 23/12/2026)** : posée automatiquement à la planification
+  (`scripts/image-a-la-une.py` : titre, logo, photo entière). Ajoute au bloc `wordpress` le champ `"photo"` : le
+  nom du fichier de `production/images/banque/` choisi pour cette publication, en PORTRAIT, visages bien
+  visibles. Ne mets **aucune image dans `contenu_html`** : elle ferait double emploi avec l'image à la une.
 
 ## Étape 3 — Relecture FR (obligatoire, post ET article)
 
@@ -129,6 +132,7 @@ Suis `production/consignes/relecture-fr-perfeco.SKILL.md` :
     "extrait": "<1 à 2 phrases accentuées>",
     "contenu_html": "<h2>La situation</h2><p>…</p>…",
     "categorie_id": 10,
+    "photo": "<photo de la banque, en portrait>",
     "tags": ["Performance", "Pilotage"]
   }
 }

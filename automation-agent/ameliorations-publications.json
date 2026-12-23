@@ -1046,14 +1046,19 @@
       "constat": "Post Facebook du 18/12 servi en direct : visible_du_public = false, un visiteur sans compte voit « Cette publication Facebook n'est plus disponible ». Le visuel n'est vu par personne (application Meta « PerfEco Publisher » non publiée, cas de tous les posts en direct depuis le 22/11).",
       "recommandation": "Ne repasser facebook-direct.json à autorise=true qu'après avoir publié l'application Meta ET vérifié sans compte qu'un post créé en direct est visible ; à chaque contrôle après diffusion, traiter visible_du_public = false comme défaut grave en tête du brouillon.",
       "preuve": "automation-agent/captures-apres/2026-12-18-vendredi/facebook.jpg ; resultat.json visible_du_public=false",
-      "statut": "ouvert",
-      "applique_dans": null,
+      "statut": "applique",
+      "applique_dans": "2026-12-18-vendredi",
       "occurrences": 1,
       "historique": [
         {
           "le": "2026-12-23T14:47:40+11:00",
           "evenement": "ouvert",
           "detail": "Post Facebook du 18/12 servi en direct : visible_du_public = false, un visiteur sans compte voit « Cette publication Facebook n'est plus disponible ». Le visuel n'est vu par personne (application Meta « PerfEco Publisher » non publiée, cas de tous les posts en direct depuis le 22/11)."
+        },
+        {
+          "le": "2026-12-23T15:50:34+11:00",
+          "evenement": "applique",
+          "detail": "2026-12-18-vendredi : Application Meta publiee le 23/12/2026 ; post du 18/12 relu en entier sans compte a 15h47 NC ; envoi direct retabli."
         }
       ]
     }

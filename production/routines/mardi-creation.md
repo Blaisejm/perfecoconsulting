@@ -99,7 +99,10 @@
   de ta routine dit que ce type d'article ne va pas sur perfsystemique.fr, produis-le quand même en ombre
   et signale l'écart en tête du rapport : la décision revient à Jean-Michel.
 
-- **IMAGE À LA UNE (règle permanente, validation v-2026-12-21-01, appliquée le 23/12/2026) : aucun article perfsystemique.fr ne doit paraître sans image à la une. `scripts/wordpress-article.sh` n'en pose PAS à ce jour : tant que c'est le cas, signale en tête du rapport le numéro et le titre de l'article à illustrer à la main.**
+- **IMAGE À LA UNE (règle permanente du 23/12/2026)** : posée automatiquement à la planification
+  (`scripts/image-a-la-une.py` : titre, logo, photo entière). Ajoute au bloc `wordpress` le champ `"photo"` : le
+  nom du fichier de `production/images/banque/` choisi pour cette publication, en PORTRAIT, visages bien
+  visibles. Ne mets **aucune image dans `contenu_html`** : elle ferait double emploi avec l'image à la une.
 
 ## Étape 3 — Relecture FR (tous les textes)
 
@@ -121,7 +124,7 @@ des articles et l'article WordPress ; **retouche et remesure jusqu'à 4 partout*
   "perfeco_nc_url_en": "https://www.perfeco.nc/en/resources/<slug-en>",
   "social_post": { "message": "<post Company + Facebook>", "image_url": "https://www.perfeco.nc/slides/W<SS>/00-facebook-<slug>.png" },
   "linkedin_profil": { "type": "carousel", "message": "<post perso>", "image_urls": ["https://www.perfeco.nc/slides/W<SS>/01-…png", "… 6 URL, dans l'ordre"] },
-  "wordpress": { "titre": "…", "slug": "…", "extrait": "…", "contenu_html": "…", "categorie_id": 11, "tags": ["…"] }
+  "wordpress": { "titre": "…", "slug": "…", "extrait": "…", "contenu_html": "…", "categorie_id": 11, "photo": "<photo de la banque, en portrait>", "tags": ["…"] }
 }
 ```
 
