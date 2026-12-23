@@ -1,0 +1,30 @@
+name: "PerfEco — Image à la une des articles déjà en ligne (perfsystemique.fr)"
+
+# 23/12/2026 — Jean-Michel : « Corrige aussi l'image à la une des articles ». Les nouveaux articles la
+# reçoivent à la planification (scripts/wordpress-article.sh) ; ceci traite les anciens, listés dans
+# automation-agent/images-a-la-une.json. Seule l'image change, un article déjà illustré n'est pas touché.
+
+on:
+  push:
+    branches: [main]
+    paths: ['automation-agent/images-a-la-une.json']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: article-wordpress
+  cancel-in-progress: false
+
+jobs:
+  illustrer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Poser les images manquantes
+        env:
+          WP_LOGIN: ${{ secrets.WP_LOGIN }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: python3 scripts/illustrer-articles.py
