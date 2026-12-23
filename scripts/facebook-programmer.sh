@@ -27,18 +27,31 @@ jq -e .data "$T/publies.json" >/dev/null && jq -e .data "$T/prevus.json" >/dev/n
 meme() { jq -c --rawfile m "$T/message.txt" '[.data[] | select(((.message // "") | gsub("\\s+";" ")) == ($m | gsub("\\s+";" ")))][0] // empty | del(.message)' "$1"; }
 PUBLIE=$(meme "$T/publies.json"); PREVU=$(meme "$T/prevus.json")
 
+# Vu par un visiteur sans compte ? Vrai navigateur obligatoire : curl reçoit une page d'erreur même pour un post visible.
+visible() {
+  local M H; M=$(jq -rn --arg m "$2" '[$m | match("[A-Za-zÀ-ÿ]+( [A-Za-zÀ-ÿ]+){2}").string][0] // ""'); H=$(jq -rn --arg u "$1" '$u|@uri')
+  timeout 60 google-chrome --headless=new --no-sandbox --disable-gpu --lang=fr-FR --user-data-dir="$T/chrome" --virtual-time-budget=15000 \
+    --dump-dom "https://www.facebook.com/plugins/post.php?href=$H&show_text=true&width=500&locale=fr_FR" > "$T/public.html" 2>/dev/null
+  echo "Contrôle public : $(wc -c < "$T/public.html") octets, recherche « $M »"
+  [ -n "$M" ] && grep -q "$M" "$T/public.html" && ! grep -q "plus disponible" "$T/public.html"
+}
+
 if [ "$MODE" = "verifier" ]; then
   [ -n "$PUBLIE" ] || err "le post du $DATE $HEURE n'est PAS en ligne (encore programmé : ${PREVU:-non})."
   LIEN=$(jq -r .permalink_url <<< "$PUBLIE")
-  curl -s -L --max-time 60 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130 Safari/537.36" -G "https://www.facebook.com/plugins/post.php" \
-    --data-urlencode "href=$LIEN" --data-urlencode "show_text=true" --data-urlencode "locale=fr_FR" > "$T/public.html"
-  grep -q "dirigeants\|PerfEco" "$T/public.html" && ! grep -q "n.est plus disponible\|n&#039;est plus disponible" "$T/public.html" \
-    || err "post publié mais PAS visible sans compte : $LIEN"
+  visible "$LIEN" "$(cat "$T/message.txt")" || err "post publié mais PAS visible sans compte : $LIEN"
   echo "::notice title=Facebook programmé::en ligne et visible de tous — $PUBLIE"; exit 0
 fi
 
 [ -z "$PUBLIE" ] || { echo "::notice title=Facebook programmé::déjà PUBLIÉ, rien à faire — $PUBLIE"; exit 0; }
-[ -z "$PREVU" ] || { echo "::notice title=Facebook programmé::déjà PROGRAMMÉ, rien à faire — $PREVU"; exit 0; }
+if [ -n "$PREVU" ]; then
+  echo "::notice title=Facebook programmé::déjà PROGRAMMÉ, rien à faire — $PREVU"
+  # Répétition du contrôle public sur le dernier post en ligne, pour savoir AVANT le jour dit qu'il fonctionne.
+  D=$(jq -r '[.data[] | select(.message)][0]' "$T/publies.json")
+  visible "$(jq -r .permalink_url <<< "$D")" "$(jq -r .message <<< "$D")" && echo "::notice title=Contrôle public::fonctionne (dernier post du $(jq -r '.created_time[0:10]' <<< "$D") visible sans compte)." \
+    || echo "::warning title=Contrôle public::dernier post non vu sans compte : à examiner avant le $DATE."
+  exit 0
+fi
 RESTE=$(( QUAND - $(date +%s) ))
 [ "$RESTE" -gt 1200 ] && [ "$RESTE" -lt 2500000 ] || err "heure hors des limites de Facebook (20 minutes à 28 jours) : dans $RESTE s."
 [ "$(head -c 8 "$IMAGE" | od -An -tx1 | tr -d ' \n')" = "89504e470d0a1a0a" ] || err "image PNG absente ou illisible : $IMAGE"
