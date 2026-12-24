@@ -252,6 +252,18 @@
       "cadence": "quotidienne (05h30 et 13h30 NC) : bascule un staging *-pret.json vers la file de publication",
       "publie": false
     },
+    "captures-apres-publication.yml": {
+      "cadence": "a la demande (push dans automation-agent/demandes-captures/) : photographie les posts en ligne pour le controle visuel",
+      "publie": false
+    },
+    "facebook-programme.yml": {
+      "cadence": "push dans automation-queue/facebook-programme/ (programme le post chez Facebook) ; quotidienne a 11h40 et 14h20 NC (verification le jour dit, sinon rien)",
+      "publie": true
+    },
+    "illustrer-articles.yml": {
+      "cadence": "ponctuelle (push de automation-agent/images-a-la-une.json) : image a la une des articles deja en ligne",
+      "publie": false
+    },
     "generer-image.yml": {
       "cadence": "a la demande (push dans automation-agent/demandes-images/), images des routines cloud",
       "publie": false
