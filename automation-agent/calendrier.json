@@ -193,13 +193,15 @@
       "cadence": "mensuelle (le 2 du mois, 09h30)",
       "journal": "prive",
       "_note_journal": "Journal PRIVE sur OneDrive depuis le 22/11/2026 (rien dans le depot public) : le controle de nuit ne peut pas le lire, il ne juge donc pas son silence.",
-      "tolerance_jours": 35
+      "tolerance_jours": 35,
+      "remplacee_par": "factures-mensuelles-broussan-cloud"
     },
     "ir-semestriel-broussan": {
       "cadence": "semestrielle (15 fevrier et 15 aout, 09h30)",
       "journal": "prive",
       "_note_journal": "Journal PRIVE sur OneDrive depuis le 22/11/2026 (rien dans le depot public) : le controle de nuit ne peut pas le lire, il ne juge donc pas son silence.",
-      "tolerance_jours": 190
+      "tolerance_jours": 190,
+      "remplacee_par": "ir-semestriel-broussan-cloud"
     },
     "verif-mails-github-cloud": {
       "cadence": "quotidienne (13h15 NC, routine cloud claude.ai)",
@@ -221,6 +223,90 @@
       "remplacee_par": "perfeco-revue-qualite-hebdo-cloud",
       "tolerance_jours": 8,
       "_note": "Creee le 18/11/2026 a la demande de Jean-Michel : verifie ce qui est reellement publie sur LinkedIn perso, LinkedIn Company et Facebook, et alimente automation-agent/ameliorations-publications.json, lu par les routines de creation."
+    },
+    "rotary-rs-protocole-cloud": {
+      "cadence": "quotidienne 06h30 NC, routine cloud claude.ai",
+      "tolerance_jours": 2,
+      "journal": "prive",
+      "_note": "Migration cloud du 25/12/2026. Journal dans le depot prive (journal/routines.jsonl), surveille par brief-quotidien-cloud."
+    },
+    "rotary-evenements-club-cloud": {
+      "cadence": "quotidienne 06h42 NC, routine cloud claude.ai",
+      "tolerance_jours": 2,
+      "journal": "prive",
+      "_note": "Migration cloud du 25/12/2026. Journal dans le depot prive (journal/routines.jsonl), surveille par brief-quotidien-cloud."
+    },
+    "rotary-protocole-rotation-cloud": {
+      "cadence": "quotidienne 07h00 NC, routine cloud claude.ai",
+      "tolerance_jours": 2,
+      "journal": "prive",
+      "_note": "Migration cloud du 25/12/2026. Journal dans le depot prive (journal/routines.jsonl), surveille par brief-quotidien-cloud."
+    },
+    "rotary-presidents-menu-cloud": {
+      "cadence": "quotidienne 07h05 NC, routine cloud claude.ai",
+      "tolerance_jours": 2,
+      "journal": "prive",
+      "_note": "Migration cloud du 25/12/2026. Journal dans le depot prive (journal/routines.jsonl), surveille par brief-quotidien-cloud."
+    },
+    "rotary-dejeuner-lancement-cloud": {
+      "cadence": "le 1er du mois 07h10 NC, routine cloud claude.ai",
+      "tolerance_jours": 33,
+      "journal": "prive",
+      "_note": "Migration cloud du 25/12/2026. Journal dans le depot prive (journal/routines.jsonl), surveille par brief-quotidien-cloud."
+    },
+    "rotary-suivi-interclubs-cloud": {
+      "cadence": "le 1er du mois 07h20 NC, routine cloud claude.ai",
+      "tolerance_jours": 33,
+      "journal": "prive",
+      "_note": "Migration cloud du 25/12/2026. Journal dans le depot prive (journal/routines.jsonl), surveille par brief-quotidien-cloud."
+    },
+    "prospection-suivi-quotidien-cloud": {
+      "cadence": "lundi-vendredi 07h20 NC, routine cloud claude.ai",
+      "tolerance_jours": 4,
+      "journal": "prive",
+      "_note": "Migration cloud du 25/12/2026. Journal dans le depot prive (journal/routines.jsonl), surveille par brief-quotidien-cloud."
+    },
+    "veille-prospects-nc-pf-cloud": {
+      "cadence": "mardi et jeudi 08h00 NC, routine cloud claude.ai",
+      "tolerance_jours": 7,
+      "journal": "prive",
+      "_note": "Migration cloud du 25/12/2026. Journal dans le depot prive (journal/routines.jsonl), surveille par brief-quotidien-cloud."
+    },
+    "brief-quotidien-cloud": {
+      "cadence": "quotidienne 07h00 NC, routine cloud claude.ai",
+      "tolerance_jours": 2,
+      "journal": "prive",
+      "_note": "Migration cloud du 25/12/2026. Journal dans le depot prive (journal/routines.jsonl), surveille par brief-quotidien-cloud."
+    },
+    "bascule-quinzaine-cloud": {
+      "cadence": "1er et 15 du mois 07h15 NC, routine cloud claude.ai",
+      "tolerance_jours": 18,
+      "journal": "prive",
+      "_note": "Migration cloud du 25/12/2026. Journal dans le depot prive (journal/routines.jsonl), surveille par brief-quotidien-cloud."
+    },
+    "suivi-courrier-dossier-cloud": {
+      "cadence": "quotidienne 07h00 et 14h00 NC, routine cloud claude.ai",
+      "tolerance_jours": 2,
+      "journal": "prive",
+      "_note": "Migration cloud du 25/12/2026. Journal dans le depot prive (journal/routines.jsonl), surveille par brief-quotidien-cloud."
+    },
+    "factures-mensuelles-broussan-cloud": {
+      "cadence": "le 2 du mois 09h30 NC, routine cloud claude.ai",
+      "tolerance_jours": 33,
+      "journal": "prive",
+      "_note": "Migration cloud du 25/12/2026. Journal dans le depot prive (journal/routines.jsonl), surveille par brief-quotidien-cloud."
+    },
+    "ir-semestriel-broussan-cloud": {
+      "cadence": "15 fevrier et 15 aout 09h30 NC, routine cloud claude.ai",
+      "tolerance_jours": 190,
+      "journal": "prive",
+      "_note": "Migration cloud du 25/12/2026. Journal dans le depot prive (journal/routines.jsonl), surveille par brief-quotidien-cloud."
+    },
+    "rachat-nc-cible-hebdo-cloud": {
+      "cadence": "lundi 07h00 NC, routine cloud claude.ai",
+      "tolerance_jours": 8,
+      "journal": "prive",
+      "_note": "Migration cloud du 25/12/2026. Journal dans le depot prive (journal/routines.jsonl), surveille par brief-quotidien-cloud."
     }
   },
   "workflows_surveilles": {
@@ -245,7 +331,9 @@
     ],
     "publish-mardi-carrousel.yml": {
       "cadence": "hebdomadaire (mardi 11h00 NC) + run lundi sans publication (decalages feries)",
-      "acquitte_runs": [47947576804],
+      "acquitte_runs": [
+        47947576804
+      ],
       "acquitte_note": "08/12/2026 Company Page manquante (secret MAKE_WEBHOOK), rattrapee par rattrapage-company.yml, issue #28 close",
       "publie": true
     },
@@ -277,7 +365,10 @@
       "cadence": "ponctuelle (push de automation-agent/rattrapage-facebook.json) : rattrapage de la republication Facebook du samedi",
       "publie": true
     },
-    "rattrapage-company.yml": {"cadence": "ponctuelle (push de automation-agent/rattrapage-company.json) : rattrapage de la Company Page seule via Make (issue #28, 08/12/2026)", "publie": true},
+    "rattrapage-company.yml": {
+      "cadence": "ponctuelle (push de automation-agent/rattrapage-company.json) : rattrapage de la Company Page seule via Make (issue #28, 08/12/2026)",
+      "publie": true
+    },
     "publish-vendredi-veille-eco.yml": {
       "cadence": "hebdomadaire (vendredi 11h00 NC)",
       "publie": true
@@ -286,7 +377,9 @@
       "cadence": "hebdomadaire (samedi, cron 30 4 * * 6)",
       "publie": true,
       "note": "reprise Facebook du jeudi, filtre Make FBONLY - surveille depuis le 21/08/2026",
-      "acquitte_runs": [46142349143],
+      "acquitte_runs": [
+        46142349143
+      ],
       "acquitte_note": "samedi 28/11 : crons partis trop tard, republication rattrapee le 29/11 (rattrapage-facebook.json) ; disparait au premier samedi reussi (05/12)."
     },
     "check-avant-publication.yml": {
