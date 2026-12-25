@@ -307,6 +307,12 @@
       "tolerance_jours": 8,
       "journal": "prive",
       "_note": "Migration cloud du 25/12/2026. Journal dans le depot prive (journal/routines.jsonl), surveille par brief-quotidien-cloud."
+    },
+    "veille-marches-publics-complete-cloud": {
+      "cadence": "un jour sur deux 07h30 NC, routine cloud claude.ai",
+      "tolerance_jours": 4,
+      "journal": "prive",
+      "_note": "7 sources. Journal dans le depot prive."
     }
   },
   "workflows_surveilles": {
