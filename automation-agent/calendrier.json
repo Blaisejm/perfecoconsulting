@@ -201,6 +201,11 @@
       "_note_journal": "Journal PRIVE sur OneDrive depuis le 22/11/2026 (rien dans le depot public) : le controle de nuit ne peut pas le lire, il ne juge donc pas son silence.",
       "tolerance_jours": 190
     },
+    "verif-mails-github-cloud": {
+      "cadence": "quotidienne (13h15 NC, routine cloud claude.ai)",
+      "tolerance_jours": 2,
+      "_note": "Creee le 25/12/2026 : controle des mails et des alertes GitHub, PC eteint, brouillon Gmail quotidien. Journal ecrit par scripts/journal-cloud.sh, sans aucun contenu de mail (depot public)."
+    },
     "controle-visuel-cloud": {
       "cadence": "quotidienne (12h40 NC, routine cloud claude.ai)",
       "tolerance_jours": 2,
