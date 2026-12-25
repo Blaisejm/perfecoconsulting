@@ -3,15 +3,16 @@
 # POST FACEBOOK SEUL, PROGRAMMÉ CHEZ FACEBOOK (23/12/2026, accord de Jean-Michel). Facebook garde le post
 # et le publie lui-même à l'heure dite : ni cron, ni Make, ni PC. Visible et annulable dans Meta Business Suite.
 #
-# Usage : scripts/facebook-programmer.sh <file.json> <essai|programmer|verifier>
+# Usage : scripts/facebook-programmer.sh <file.json> <essai|programmer|verifier|etat>
 #   file.json : date_prevue, heure_nc (HH:MM), image (chemin dans le dépôt), message
 #   essai      : tous les contrôles, rien n'est envoyé
 #   programmer : dépose le post. SANS DOUBLON : refuse si le même texte est déjà programmé ou publié.
+#   etat       : LECTURE SEULE avant le jour dit : le post est-il toujours programmé ? Erreur sinon (25/12/2026).
 #   verifier   : le jour même après l'heure, le post est-il en ligne et visible sans compte ?
 # env FB_PAGE_TOKEN
 # ---------------------------------------------------------------------------
 set -uo pipefail
-F="${1:?fichier}"; MODE="${2:?essai, programmer ou verifier}"
+F="${1:?fichier}"; MODE="${2:?essai, programmer, verifier ou etat}"
 PAGE=552866114572775; G="https://graph.facebook.com/v19.0"; T="$(mktemp -d)"
 err() { echo "::error title=Facebook programmé::$1"; exit 1; }
 [ -n "${FB_PAGE_TOKEN:-}" ] || err "FB_PAGE_TOKEN vide."
@@ -41,6 +42,13 @@ if [ "$MODE" = "verifier" ]; then
   LIEN=$(jq -r .permalink_url <<< "$PUBLIE")
   visible "$LIEN" "$(cat "$T/message.txt")" || err "post publié mais PAS visible sans compte : $LIEN"
   echo "::notice title=Facebook programmé::en ligne et visible de tous — $PUBLIE"; exit 0
+fi
+
+if [ "$MODE" = "etat" ]; then
+  echo "::notice title=Posts programmés chez Facebook::$(jq -r '"\(.data | length) au total : " + ([.data[] | "\(.id) à \(.scheduled_publish_time + 39600 | todate | .[0:16]) NC"] | join(" ; "))' "$T/prevus.json")"
+  [ -n "$PREVU" ] || [ -n "$PUBLIE" ] || err "le post du $DATE $HEURE n'est PLUS programmé chez Facebook (annulé, ou perdu)."
+  LU=$(jq -r '.scheduled_publish_time // empty' <<< "$PREVU"); [ -z "$LU" ] || [ "$LU" = "$QUAND" ] || err "programmé à $LU au lieu de $QUAND."
+  echo "::notice title=Facebook programmé::état bon — programmé : ${PREVU:-non} — publié : ${PUBLIE:-non}"; exit 0
 fi
 
 [ -z "$PUBLIE" ] || { echo "::notice title=Facebook programmé::déjà PUBLIÉ, rien à faire — $PUBLIE"; exit 0; }

@@ -11,7 +11,7 @@ on:
   schedule:
     - cron: '40 0 * * *'    # 11h40 NC
     - cron: '20 3 * * *'    # 14h20 NC
-  workflow_dispatch:
+  workflow_dispatch:           # à la main : lecture de l'état seulement, ne programme rien
 
 permissions:
   contents: read
@@ -32,10 +32,16 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: |
           AUJ=$(TZ=Pacific/Noumea date +%Y-%m-%d)
-          if [ "${{ github.event_name }}" = "schedule" ]; then
+          if [ "${{ github.event_name }}" != "push" ]; then
             F="automation-queue/facebook-programme/$AUJ.json"
-            [ -f "$F" ] || { echo "Aucun post programmé aujourd'hui."; exit 0; }
-            bash scripts/facebook-programmer.sh "$F" verifier; exit $?
+            if [ -f "$F" ]; then bash scripts/facebook-programmer.sh "$F" verifier; exit $?; fi
+            # Avant le jour dit : toujours programmé chez Facebook ? (25/12/2026)
+            KO=0
+            for F in automation-queue/facebook-programme/*.json; do
+              [[ "$(basename "$F" .json)" > "$AUJ" ]] || continue
+              bash scripts/facebook-programmer.sh "$F" etat || KO=1
+            done
+            exit $KO
           fi
           KO=0
           for F in automation-queue/facebook-programme/*.json; do
