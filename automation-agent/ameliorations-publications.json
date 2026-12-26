@@ -741,12 +741,17 @@
       "preuve": "page LinkedIn perso du 13/12 : « 🔑 Ce que nous recommandons : pour chaque dossier… » (jeudi) et « Ce que nous vous recommandons » (vendredi)",
       "statut": "ouvert",
       "applique_dans": null,
-      "occurrences": 1,
+      "occurrences": 2,
       "historique": [
         {
           "le": "2026-12-13T16:59:02+11:00",
           "evenement": "ouvert",
           "detail": "Jeudi 10/12 et vendredi 11/12 : le correctif Company « nous » a été recopié tel quel sur le profil perso. Perso et Company sont de nouveau identiques mot pour mot, et le profil de Jean-Michel dit « Ce que nous vous recommandons » au lieu de « Je vous recommande »."
+        },
+        {
+          "le": "2026-12-27T09:11:10+11:00",
+          "evenement": "reconstate",
+          "detail": "2026-12-26-vendredi / linkedin_perso : Samedi 26/12 (veille éco) : le profil perso reçoit encore le texte Company mot pour mot, « 🔑 Notre recommandation : avant de signer, demandez… » ; aucune variante linkedin_profil dans la file."
         }
       ]
     },
@@ -876,12 +881,17 @@
       "preuve": "Textes publiés 15/12, 17/12, 18/12 ; relecteur indépendant, section TICS",
       "statut": "ouvert",
       "applique_dans": null,
-      "occurrences": 1,
+      "occurrences": 2,
       "historique": [
         {
           "le": "2026-12-21T07:40:42+11:00",
           "evenement": "ouvert",
           "detail": "Même schéma dans les 3 posts de la semaine : on félicite, puis on pivote (« Chaque chiffre est juste. Simplement… » ; « Votre entreprise a tenu grâce à ces deux réflexes… Cette fois, le risque vient du calendrier » ; « l'essentiel est en place… Ce qui reste fragile »). Relecteur : prévisible, et « Votre entreprise a tenu » est un compliment invérifiable."
+        },
+        {
+          "le": "2026-12-27T09:11:10+11:00",
+          "evenement": "reconstate",
+          "detail": "2026-12-26-vendredi / tous : Samedi 26/12 : « ✅ Cet engin, ce véhicule ou ce logiciel, vous l'avez chiffré, comparé, négocié. Ce travail en amont protège votre trésorerie. » puis « ⚠️ Une fois l'équipement livré, l'attention passe au dossier suivant. » : même schéma compliment puis pivot que la semaine précédente."
         }
       ]
     },
@@ -1046,7 +1056,7 @@
       "constat": "Post Facebook du 18/12 servi en direct : visible_du_public = false, un visiteur sans compte voit « Cette publication Facebook n'est plus disponible ». Le visuel n'est vu par personne (application Meta « PerfEco Publisher » non publiée, cas de tous les posts en direct depuis le 22/11).",
       "recommandation": "Ne repasser facebook-direct.json à autorise=true qu'après avoir publié l'application Meta ET vérifié sans compte qu'un post créé en direct est visible ; à chaque contrôle après diffusion, traiter visible_du_public = false comme défaut grave en tête du brouillon.",
       "preuve": "automation-agent/captures-apres/2026-12-18-vendredi/facebook.jpg ; resultat.json visible_du_public=false",
-      "statut": "applique",
+      "statut": "clos",
       "applique_dans": "2026-12-18-vendredi",
       "occurrences": 1,
       "historique": [
@@ -1059,6 +1069,63 @@
           "le": "2026-12-23T15:50:34+11:00",
           "evenement": "applique",
           "detail": "2026-12-18-vendredi : Application Meta publiee le 23/12/2026 ; post du 18/12 relu en entier sans compte a 15h47 NC ; envoi direct retabli."
+        },
+        {
+          "le": "2026-12-27T09:11:11+11:00",
+          "evenement": "verifie_corrige",
+          "detail": "Post Facebook en direct du 26/12 (122209993310748730) : visible_du_public = true dans captures-apres/2026-12-26-vendredi/resultat.json (pris le 26/12 12h42 NC), comme le 18/12 revu le 23/12"
+        }
+      ],
+      "clos_le": "2026-12-27T09:11:11+11:00"
+    },
+    {
+      "id": "A-2026-12-27-01",
+      "constate_le": "2026-12-27T09:11:11+11:00",
+      "par": "perfeco-revue-qualite-hebdo-cloud",
+      "publication": "2026-12-26-vendredi",
+      "canal": "tous",
+      "categorie": "langue",
+      "priorite": "haute",
+      "formats": [
+        "vendredi"
+      ],
+      "constat": "Samedi 26/12 : l'accroche dit « ont emprunté 2,6 fois plus qu'il y a un an pour s'équiper », deux lignes plus bas « C'est +82 % en un an ». Le relecteur indépendant lit +82 % = 1,8 fois et croit à une erreur : le premier chiffre porte sur les crédits d'équipement, le second sur tous les crédits aux sociétés, mais le texte ne le dit pas (clarté 3/5).",
+      "recommandation": "Quand un post cite deux évolutions chiffrées, nommer le périmètre de chacune dans la phrase même (« crédits d'équipement : × 2,6 » ; « tous crédits aux sociétés, hors découverts : +82 % ») et ne jamais exprimer la même grandeur en « fois » puis en « % » ; l'accroche ne garde qu'un seul chiffre.",
+      "preuve": "captures-apres/2026-12-26-vendredi/resultat.json ; relecteur indépendant du 27/12",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-27T09:11:11+11:00",
+          "evenement": "ouvert",
+          "detail": "Samedi 26/12 : l'accroche dit « ont emprunté 2,6 fois plus qu'il y a un an pour s'équiper », deux lignes plus bas « C'est +82 % en un an ». Le relecteur indépendant lit +82 % = 1,8 fois et croit à une erreur : le premier chiffre porte sur les crédits d'équipement, le second sur tous les crédits aux sociétés, mais le texte ne le dit pas (clarté 3/5)."
+        }
+      ]
+    },
+    {
+      "id": "A-2026-12-27-02",
+      "constate_le": "2026-12-27T09:11:11+11:00",
+      "par": "perfeco-revue-qualite-hebdo-cloud",
+      "publication": "2026-12-26-vendredi",
+      "canal": "tous",
+      "categorie": "langue",
+      "priorite": "moyenne",
+      "formats": [
+        "vendredi",
+        "jeudi"
+      ],
+      "constat": "Samedi 26/12 : phrases-bilans qui ne disent rien de vérifiable (« Le mouvement repart. », « Ce travail en amont protège votre trésorerie. ») et pronom au référent flou (« 👉 Notez sa valeur d'aujourd'hui. » : la valeur du chiffre ou du porteur du projet ?). Naturel 4/5 (relecteur indépendant).",
+      "recommandation": "Supprimer la phrase de conclusion d'un paragraphe chiffré si elle ne fait que commenter (« Le mouvement repart ») ou dire ce qu'elle désigne concrètement ; en tête d'un paragraphe, reprendre le nom (« Notez ce chiffre tel qu'il est aujourd'hui ») au lieu d'un possessif renvoyant au paragraphe précédent.",
+      "preuve": "captures-apres/2026-12-26-vendredi/resultat.json ; relecteur indépendant du 27/12",
+      "statut": "ouvert",
+      "applique_dans": null,
+      "occurrences": 1,
+      "historique": [
+        {
+          "le": "2026-12-27T09:11:11+11:00",
+          "evenement": "ouvert",
+          "detail": "Samedi 26/12 : phrases-bilans qui ne disent rien de vérifiable (« Le mouvement repart. », « Ce travail en amont protège votre trésorerie. ») et pronom au référent flou (« 👉 Notez sa valeur d'aujourd'hui. » : la valeur du chiffre ou du porteur du projet ?). Naturel 4/5 (relecteur indépendant)."
         }
       ]
     }
