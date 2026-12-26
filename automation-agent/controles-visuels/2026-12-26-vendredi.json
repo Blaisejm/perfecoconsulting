@@ -34,5 +34,30 @@
       "note": "Regardée le 23/12 (image et aperçu téléphone) ; réexportée : textes et logo agrandis, vide supprimé"
     }
   },
-  "apres": {}
+  "apres": {
+    "linkedin_company": {
+      "verdict": "ok",
+      "le": "2026-12-26T12:42:49+11:00",
+      "par": "controle-visuel-cloud",
+      "visages": 5,
+      "degages": 5,
+      "constat": "Image servie 4:5 entière : 5 visages entiers et dégagés, logo ~24 % net, textes lisibles, blanc/or sur bleu, rien de coupé ; texte identique à la file, 1 post du jour"
+    },
+    "facebook": {
+      "verdict": "ok",
+      "le": "2026-12-26T12:42:49+11:00",
+      "par": "controle-visuel-cloud",
+      "visages": 5,
+      "degages": 5,
+      "constat": "Image carrée servie : 5 visages entiers et dégagés, logo ~24 %, textes lisibles, contraste ok, cadrage ok ; texte identique à la file, 1 post du jour, visible du public"
+    },
+    "linkedin_perso": {
+      "verdict": "meme_visuel",
+      "le": "2026-12-26T12:42:49+11:00",
+      "par": "controle-visuel-cloud",
+      "visages": null,
+      "degages": null,
+      "constat": "Même image et même texte que la page entreprise ; départ prouvé par le registre : Make 4 opérations à 2026-12-26T00:00:06Z statut=1 (run 51866418634). Profil non regardé directement (connexion LinkedIn exigée)"
+    }
+  }
 }
