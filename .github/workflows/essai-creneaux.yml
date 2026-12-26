@@ -15,6 +15,7 @@ on:
       - '.github/workflows/essai-creneaux.yml'
       - 'scripts/creneau-publication.sh'
       - 'scripts/fenetre-controle.sh'
+      - 'scripts/samedi-rien-a-republier.sh'
 
 permissions:
   contents: write
@@ -118,6 +119,22 @@ jobs:
           verifie "verdict pas encore rendu" "verdict_rendu=false" bash $F verdict essai 2026-01-01 existe
           bash $F verdict essai 2026-01-01 poser
           verifie "verdict rendu une seule fois" "verdict_rendu=true" bash $F verdict essai 2026-01-01 existe
+          exit $KO
+
+      - name: Samedi sans republication (26/12/2026, ticket 34)
+        run: |
+          # Registre fabriqué dans un dossier à part : l'essai ne dépend pas des vraies dates.
+          T=$(mktemp -d); mkdir -p "$T/scripts" "$T/automation-agent" "$T/automation-queue"
+          cp scripts/samedi-rien-a-republier.sh scripts/creneau-suspendu.sh "$T/scripts/"; cd "$T"
+          echo '{"date_prevue":"2030-01-04"}' > automation-queue/vendredi.json
+          echo '{"publications":[{"id":"a","date_nc":"2030-01-05","format":"vendredi","statut":"publie"},{"id":"b","date_nc":"2030-01-10","format":"jeudi","statut":"suspendu"},{"id":"c","date_nc":"2030-01-17","format":"jeudi","statut":"publie"},{"id":"d","date_nc":"2030-01-19","format":"vendredi","statut":"annule"}]}' > automation-agent/publications.json
+          KO=0
+          code() { RC=0; bash scripts/samedi-rien-a-republier.sh "$2" || RC=$?
+            if [ "$RC" = "$3" ]; then echo "✅ $1"; else echo "::error title=Essai samedi::$1 — attendu $3, obtenu $RC"; KO=1; fi; }
+          code "veille éco reportée au samedi → rien à faire"  2030-01-05 0
+          code "jeudi suspendu → rien à faire"                 2030-01-12 0
+          code "samedi normal → republication attendue"        2030-01-19 1
+          code "vendredi → le veilleur continue"               2030-01-11 1
           exit $KO
 
       - name: Nettoyage des tags d'essai

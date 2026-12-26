@@ -66,8 +66,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # 26/12/2026 (ticket #34) : AVANT le contrôle de la limite de 17h00. Un samedi sans
+      # republication ne pose aucun tag : un cron en retard y voyait à tort un échec.
+      - name: Samedi sans republication ? alors sortie normale, quelle que soit l'heure
+        id: rien
+        run: |
+          if bash scripts/samedi-rien-a-republier.sh; then echo "rien=oui" >> "$GITHUB_OUTPUT"
+          else echo "rien=non" >> "$GITHUB_OUTPUT"; fi
+
       - name: Créneau — déjà publié ? sinon attendre 11h00 NC (limite 17h00)
         id: creneau
+        if: steps.rien.outputs.rien != 'oui'
         env:
           CRENEAU_JOUR_SEMAINE: "6"
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
