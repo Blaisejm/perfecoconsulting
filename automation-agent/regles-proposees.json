@@ -1,0 +1,22 @@
+[
+  {
+    "id": "R-2026-12-27-1",
+    "regle": "Chaque article perfsystemique.fr porte une image à la une (featured_media), un lien vers l'article ou la page perfeco.nc correspondante et, en pied de texte, l'appel à l'action avec contact@perfeco.nc.",
+    "points": [
+      "A-2026-12-06-06"
+    ],
+    "proposee_le": "2026-12-27T09:40:00+11:00",
+    "statut": "proposee",
+    "echeance": "2026-12-29T09:40:00+11:00"
+  },
+  {
+    "id": "R-2026-12-27-2",
+    "regle": "Le corps d'un post ne s'ouvre pas sur un compliment suivi d'un pivot (« ✅ vous avez bien fait… » puis « ⚠️ mais… ») : il nomme directement le risque ou le constat ; la reconnaissance de l'effort déjà fait tient en une demi-phrase. « Simplement, » et « Cette fois, » ne servent pas de pivot.",
+    "points": [
+      "A-2026-12-21-01"
+    ],
+    "proposee_le": "2026-12-27T09:40:00+11:00",
+    "statut": "proposee",
+    "echeance": "2026-12-29T09:40:00+11:00"
+  }
+]
