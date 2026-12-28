@@ -1,0 +1,127 @@
+{
+ "semaine_iso": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "produit_par": "rapport-audience-mardi-cloud",
+ "produit_le_nc": "2026-12-29T08:45+11:00",
+ "note": "copie du fichier de collecte (aucun contenu HTML : WordPress vide cette semaine) ; collecte fraiche du 2026-12-29 demandee par la routine (le fichier etait date du 2026-12-22). Fenetre GA4 = 7daysAgo->yesterday a la collecte (approx. 22/12->28/12). Le champ semaine du fichier de collecte vaut 2026-W53 (semaine de collecte).",
+ "collecte": {
+  "semaine": "2026-W53",
+  "collecte_le": "2026-12-29",
+  "wordpress": {
+   "articles_published": 0,
+   "comments_total": 0,
+   "published": [],
+   "upcoming": []
+  },
+  "ga4": {
+   "ga4_perfeco": {
+    "sessions": 0,
+    "users": 0,
+    "pageviews": 0,
+    "bounce_rate": 0,
+    "top_pages": []
+   },
+   "ga4_perfsystemique": {
+    "sessions": 0,
+    "users": 0,
+    "pageviews": 0,
+    "bounce_rate": 0,
+    "top_pages": []
+   }
+  },
+  "facebook": {
+   "fan_count": 51,
+   "followers_count": 51,
+   "posts_semaine": [],
+   "page_post_engagements_week": 0,
+   "page_views_week": 1,
+   "erreurs": [
+    "posts : (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+   ]
+  }
+ },
+ "audience": {
+  "facebook_abonnes": 51,
+  "facebook_abonnes_semaine_precedente": 51,
+  "wordpress_articles_publies_semaine": 0,
+  "wordpress_articles_planifies": 0,
+  "ga4_perfeco_sessions": 0,
+  "ga4_perfeco_users": 0,
+  "ga4_perfeco_top_pages": [],
+  "ga4_perfeco_sessions_semaine_precedente": 0,
+  "ga4_perfsystemique_sessions": 0,
+  "ga4_perfsystemique_top_pages": [],
+  "remarque_ga4": "perfsystemique.fr en mode consentement refuse par defaut : chiffre = minimum",
+  "anomalie": "GA4 perfeco.nc = 0 session pour la 3e semaine complete consecutive depuis le 01/12 (W50, W51, W52). CSP netlify.toml autorise toujours *.googletagmanager.com / *.google-analytics.com et la balise G-FTR14WVM1B est dans Base.astro : pas de regression CSP visible. Semaine de pause editoriale et de fetes : trafic attendu tres faible, mais 0 absolu sur 3 semaines reste a verifier dans GA4 Temps reel."
+ },
+ "diffusion": [
+  {
+   "jour": "mardi 22/12",
+   "canaux": [
+    "linkedin_company",
+    "linkedin_perso",
+    "facebook"
+   ],
+   "sujet": "(pause ete austral)",
+   "statut": "suspendue (decision du 23/11, pause 22/12->15/01)"
+  },
+  {
+   "jour": "mardi 22/12",
+   "canaux": [
+    "wordpress perfsystemique.fr"
+   ],
+   "sujet": "aucun article",
+   "statut": "suspendue"
+  },
+  {
+   "jour": "jeudi 24/12",
+   "canaux": [
+    "linkedin_company",
+    "linkedin_perso"
+   ],
+   "sujet": "Relier les gains rapides a une amelioration durable",
+   "classe": "management/comportemental",
+   "statut": "suspendue (reportee apres la pause)"
+  },
+  {
+   "jour": "jeudi 24/12",
+   "canaux": [
+    "wordpress perfsystemique.fr"
+   ],
+   "sujet": "aucun article",
+   "statut": "suspendue"
+  },
+  {
+   "jour": "vendredi 25/12",
+   "canaux": [],
+   "sujet": "Noel ferie",
+   "statut": "annulee (veille basculee au samedi)"
+  },
+  {
+   "jour": "samedi 26/12",
+   "canaux": [
+    "linkedin_company",
+    "linkedin_perso",
+    "facebook"
+   ],
+   "sujet": "IEOM : credits d equipement aux entreprises x2,6 en un an (T3 2026) - nommer le chiffre qu un achat doit faire bouger, revue a 90 jours",
+   "classe": "macro/externe (debouche managerial)",
+   "statut": "publiee a l heure",
+   "heure_nc": "11h00",
+   "preuve": "tag pub-vendredi-2026-12-26 (commit 10h47 NC) ; Make 00:00:06Z statut=1 ; Facebook 00:00:07Z ; run 51866418634 success"
+  },
+  {
+   "jour": "samedi 26/12",
+   "canaux": [
+    "facebook"
+   ],
+   "sujet": "republication du jeudi",
+   "statut": "sans objet (aucun jeudi publie) - garde du workflow a conclu sans publier ; run 51914520355 en echec a l etape creneau (18h18 NC, hors fenetre 11h-17h), sans effet"
+  }
+ ],
+ "mesures_provisoires_j7": [
+  "publication du 26/12 : moins de 7 jours au 29/12, aucune comparaison",
+  "aucune donnee d engagement par post (LinkedIn/Facebook) disponible"
+ ]
+}
