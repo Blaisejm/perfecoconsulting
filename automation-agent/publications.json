@@ -3117,9 +3117,68 @@
                              "preuve":  null,
                              "note":  null,
                              "arbitrage":  null
+                         },
+                         {
+                             "id": "2027-06-29-mardi",
+                             "date_nc": "2027-06-29",
+                             "heure_nc": "11:00",
+                             "format": "mardi",
+                             "libelle": "Post long / carrousel",
+                             "sujet": "à définir",
+                             "semaine": null,
+                             "canaux": [
+                                 "linkedin_company",
+                                 "linkedin_perso",
+                                 "facebook"
+                             ],
+                             "statut": "prevu",
+                             "source": null,
+                             "bascule": null,
+                             "preuve": null,
+                             "note": null,
+                             "arbitrage": null
+                         },
+                         {
+                             "id": "2027-07-01-jeudi",
+                             "date_nc": "2027-07-01",
+                             "heure_nc": "11:00",
+                             "format": "jeudi",
+                             "libelle": "Post court",
+                             "sujet": "à définir",
+                             "semaine": null,
+                             "canaux": [
+                                 "linkedin_company",
+                                 "facebook"
+                             ],
+                             "statut": "prevu",
+                             "source": null,
+                             "bascule": null,
+                             "preuve": null,
+                             "note": null,
+                             "arbitrage": null
+                         },
+                         {
+                             "id": "2027-07-02-vendredi",
+                             "date_nc": "2027-07-02",
+                             "heure_nc": "11:00",
+                             "format": "vendredi",
+                             "libelle": "Veille économique NC",
+                             "sujet": "à définir",
+                             "semaine": null,
+                             "canaux": [
+                                 "linkedin_company",
+                                 "linkedin_perso",
+                                 "facebook"
+                             ],
+                             "statut": "prevu",
+                             "source": null,
+                             "bascule": null,
+                             "preuve": null,
+                             "note": null,
+                             "arbitrage": null
                          }
                      ],
     "_derniere_revue":  "2026-09-22",
-    "derniere_maj":  "2026-12-28",
-    "_horizon":  "2027-06-22"
+    "derniere_maj":  "2026-12-29",
+    "_horizon":  "2027-06-29"
 }
