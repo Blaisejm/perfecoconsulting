@@ -34,5 +34,30 @@
       "note": "Regardée le 23/12 (image et aperçu téléphone) ; réexportée : textes et logo agrandis, vide supprimé"
     }
   },
-  "apres": {}
+  "apres": {
+    "linkedin_company": {
+      "verdict": "ok",
+      "le": "2027-01-02T12:42:30+11:00",
+      "par": "controle-visuel-cloud",
+      "visages": 3,
+      "degages": 3,
+      "constat": "Capture et image servie 4:5 regardees : 3 visages entiers et degages, logo ~24 %, textes lisibles, blanc/or sur bleu, rien de coupe ; texte identique a la file ; 1 post du jour"
+    },
+    "facebook": {
+      "verdict": "ok",
+      "le": "2027-01-02T12:42:30+11:00",
+      "par": "controle-visuel-cloud",
+      "visages": 3,
+      "degages": 3,
+      "constat": "Capture et image carree servie regardees : 3 visages entiers et degages, logo ~24 %, textes lisibles, contraste ok ; visible du public ; texte identique a la file ; 1 post du jour"
+    },
+    "linkedin_perso": {
+      "verdict": "meme_visuel",
+      "le": "2027-01-02T12:42:31+11:00",
+      "par": "controle-visuel-cloud",
+      "visages": null,
+      "degages": null,
+      "constat": "Preuve registre : Make 4 operations (LinkedIn Company + profil perso) a 2027-01-02T00:00:04.501Z statut=1 ; meme image et meme texte que la page entreprise"
+    }
+  }
 }
